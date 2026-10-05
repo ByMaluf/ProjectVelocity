@@ -16,7 +16,9 @@ O objetivo é construir uma experiência digital de fabricante premium — não 
 - Stack técnica definida.
 - Quatro linhas e quatro modelos iniciais definidos.
 - Processo de Vehicle Bible definido.
-- **Vehicle Bible 01 — Velocity Aero Vector** em consolidação.
+- **Vehicle Bible 01 — Velocity Aero Vector v1.0 oficial.**
+- **Aero Vector — Side Profile Master aprovado e salvo no repositório.**
+- Próxima etapa: **Aero Vector — Front 3/4 Master**.
 
 ## Produtos da primeira versão
 
@@ -59,6 +61,14 @@ A primeira versão oficial terá **4 linhas + 4 modelos + 4 bicicletas**. Varian
 - [10 — Roadmap](docs/10-roadmap.md)
 - [11 — Decisions Log](docs/11-decisions-log.md)
 - [Vehicle Bible 01 — Aero Vector](docs/vehicle-bibles/aero-vector.md)
+- [Master Asset — Aero Vector Side Profile](docs/master-assets/aero-vector-side-profile-master.md)
+- [Prompt — Aero Vector Front 3/4 Master](docs/prompts/aero-vector-front-3-4-master.md)
+
+## Master Asset oficial atual
+
+- `assets/bikes/aero/vector/master/aero-vector-side-profile-master.webp`
+
+Esse asset é referência visual obrigatória para as próximas gerações da Aero Vector, junto da Vehicle Bible.
 
 ## Princípio de implementação responsiva
 
