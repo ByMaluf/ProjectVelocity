@@ -61,7 +61,8 @@ A possibilidade de variantes/famílias está aprovada conceitualmente, mas fica 
 - não gerar campanhas finais antes de congelar a Vehicle Bible;
 - criar Master Assets primeiro;
 - usar referências oficiais em gerações posteriores;
-- logo SVG oficial não deve ser reinventada por IA.
+- logo SVG oficial não deve ser reinventada por IA;
+- prompts de geração são documentos oficiais no GitHub: se um prompt precisar mudar, ele deve ser atualizado no repositório **antes** da nova geração.
 
 ## Aero Vector v1.0
 
@@ -86,22 +87,43 @@ Decisões principais:
 - drivetrain eletrônico road 2x12;
 - componentes brand-neutral e predominantemente escuros;
 - Carbon Graphite matte/satin como base;
-- logo Velocity oficial aplicada tonalmente em graphite gloss no down tube;
-- `VECTOR` pequeno em Velocity Lime no top tube, próximo ao seat tube;
-- Vector Line lime iniciando na junção head tube/down tube, percorrendo aproximadamente 70% do down tube e terminando antes do bottom bracket;
-- pequeno slash lime no garfo;
+- **logo completa oficial Velocity** aplicada tonalmente em dark/graphite no down tube;
+- `VECTOR` pequeno no top tube próximo ao seat tube;
+- Vector Line lime como assinatura gráfica direcional do frame;
+- pequeno accent lime no garfo;
 - canote aero e selim estreito de performance;
 - nenhum branding real de terceiros inventado.
 
-Toda mudança futura deve ser deliberada e versionada. Não alterar silenciosamente a bicicleta em novas gerações.
+### Hierarquia oficial de branding da bicicleta
 
-Próximo Master Asset obrigatório:
+1. **Logo completa Velocity:** down tube, aplicação principal da marca.
+2. **VECTOR:** identificação pequena do modelo no top tube.
+3. **Velocity Mark:** aplicações secundárias pequenas, principalmente componentes como rodas.
+4. **Vector Line:** assinatura gráfica exclusiva do modelo.
 
-> **Velocity Aero Vector — Side Profile Master**
+A logo completa não deve ser removida do design oficial apenas para facilitar geração por IA. Limitações de ferramenta não definem o produto.
+
+### Side Profile Master
+
+O **Velocity Aero Vector — Side Profile Master** foi aprovado oficialmente em 2026-10-05.
+
+Asset:
+
+`assets/bikes/aero/vector/master/aero-vector-side-profile-master.webp`
+
+Documentação:
+
+`docs/master-assets/aero-vector-side-profile-master.md`
+
+A partir desta aprovação, qualquer novo asset deve representar **a mesma bicicleta física**, usando simultaneamente a Vehicle Bible e o Side Profile Master como referências.
+
+### Próximo Master Asset
+
+> **Velocity Aero Vector — Front 3/4 Master**
 
 Prompt oficial:
 
-`docs/prompts/aero-vector-side-profile-master.md`
+`docs/prompts/aero-vector-front-3-4-master.md`
 
 ## Component System
 
