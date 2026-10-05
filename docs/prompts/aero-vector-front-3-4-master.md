@@ -2,7 +2,8 @@
 
 **Status:** Ready for generation  
 **Depends on:** `docs/vehicle-bibles/aero-vector.md`  
-**Primary visual reference:** `assets/bikes/aero/vector/master/aero-vector-side-profile-master.webp`  
+**Primary visual reference:** `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`  
+**Optimized derivative:** `assets/bikes/aero/vector/master/aero-vector-side-profile-master.webp`  
 **Official wordmark:** `assets/brand/velocity-logo.svg`  
 **Official standalone mark:** `assets/brand/velocity-mark.svg`
 
@@ -29,9 +30,11 @@ Este asset não deve redesenhar a Vector. O objetivo é mostrar **o mesmo produt
 A geração deve obedecer simultaneamente a:
 
 1. `docs/vehicle-bibles/aero-vector.md`;
-2. `assets/bikes/aero/vector/master/aero-vector-side-profile-master.webp`;
+2. `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`;
 3. `assets/brand/velocity-logo.svg`;
 4. `assets/brand/velocity-mark.svg`.
+
+O PNG é a referência visual principal e deve ser tratado como **fonte visual oficial**, não como inspiração solta.
 
 Em caso de ambiguidade textual, preservar prioritariamente a identidade física já aprovada no **Side Profile Master**, desde que não contradiga um invariant explícito da Vehicle Bible.
 
@@ -316,7 +319,7 @@ Rejeitar qualquer geração que:
 
 ## Generation instruction
 
-> Generate the **Velocity Aero Vector Front 3/4 Master** as a photorealistic premium product photograph of the exact same production bicycle shown in the approved Side Profile Master. The Side Profile is a strict identity reference, not loose inspiration. Rotate the established bicycle into a controlled front three-quarter drive-side view while preserving frame geometry, proportions, cockpit, 55 mm wheels, 2x12 electronic drivetrain, disc brakes, pedals, Carbon Graphite material system, Velocity Lime accents, Vector Line, VECTOR model marking, official Velocity down-tube wordmark geometry, and official wheel marks. Do not redesign or reinterpret the bicycle. Use a neutral dark studio, technically plausible components, clean controlled lighting, and complete product framing. The result must look like another official catalog photograph of the same physical bicycle.
+> Generate the **Velocity Aero Vector Front 3/4 Master** as a photorealistic premium product photograph of the exact same production bicycle shown in the approved PNG Side Profile Master. The Side Profile PNG is a strict identity reference, not loose inspiration. Rotate the established bicycle into a controlled front three-quarter drive-side view while preserving frame geometry, proportions, cockpit, 55 mm wheels, 2x12 electronic drivetrain, disc brakes, pedals, Carbon Graphite material system, Velocity Lime accents, Vector Line, VECTOR model marking, official Velocity down-tube wordmark geometry, and official wheel marks. Do not redesign or reinterpret the bicycle. Use a neutral dark studio, technically plausible components, clean controlled lighting, and complete product framing. The result must look like another official catalog photograph of the same physical bicycle.
 
 ---
 
