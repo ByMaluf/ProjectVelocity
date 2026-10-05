@@ -1,7 +1,12 @@
 # Vehicle Bible 01 — Velocity Aero Vector
 
-Status: **Draft oficial em consolidação**  
-Prioridade: **primeira bicicleta a ser finalizada**
+**Version:** `1.0`  
+**Status:** **Official / Frozen baseline**  
+**Product:** Velocity Aero Vector  
+**Line:** Velocity Aero  
+**Category:** Road / Performance
+
+> Esta Vehicle Bible é a fonte oficial de consistência visual da **Velocity Aero Vector**. Todo novo asset deste modelo deve obedecer a este documento e aos Master Assets aprovados. Mudanças futuras devem ser deliberadas e versionadas (`v1.1`, `v2.0` etc.); não devem acontecer silenciosamente durante uma nova geração de imagem.
 
 ---
 
@@ -14,27 +19,34 @@ Prioridade: **primeira bicicleta a ser finalizada**
 
 ### Naming
 
-`Vector` referencia vetor — direção e magnitude — e cria relação direta com `Velocity` enquanto conceito físico.
+`Vector` referencia um vetor — direção e magnitude — e cria relação direta com `Velocity` enquanto conceito físico.
+
+A identidade do modelo deve comunicar **movimento com direção**, precisão e velocidade controlada.
 
 ---
 
 ## 2. Positioning & Purpose
 
-Bicicleta premium de estrada orientada a:
+A Aero Vector é a road bike premium de performance da Velocity.
+
+Foi concebida visualmente para:
 
 - velocidade;
 - aerodinâmica;
 - eficiência;
 - competição;
-- longas distâncias em alta velocidade.
+- longas distâncias em alta velocidade;
+- posicionamento premium/high-performance.
 
-Não deve parecer:
+Ela **não deve parecer**:
 
 - urbana;
 - gravel;
 - MTB;
 - endurance relaxada;
-- bicicleta recreativa genérica.
+- bicicleta recreativa genérica;
+- e-bike;
+- bicicleta de entrada.
 
 ---
 
@@ -47,267 +59,481 @@ A Vector deve transmitir:
 - limpeza;
 - tecnologia;
 - aerodinâmica;
-- premium engineering.
+- sofisticação;
+- engenharia premium.
 
-A sensação predominante é de um produto baixo, alongado, veloz e tecnicamente refinado.
+### Sensação visual
+
+A bicicleta deve parecer **baixa, alongada, tensionada e veloz mesmo quando está parada**.
+
+A agressividade vem da geometria e da postura, e não de excesso de grafismos ou cores.
 
 ---
 
 ## 4. Frame & Geometry
 
-Direção aceita:
+### Construction
 
 - quadro monocoque de carbono;
-- geometria agressiva e baixa;
-- silhueta alongada;
-- top tube quase horizontal, com leve queda quando necessário;
-- down tube largo e aerodinâmico;
-- seat tube visualmente próximo/integrado à roda traseira;
-- seat stays baixos e esportivos;
-- head tube compacto;
-- garfo aero em carbono;
-- integração visual forte entre quadro, cockpit e garfo;
+- construção visual contínua e limpa;
+- ausência de soldas aparentes;
+- integração forte entre quadro, garfo, cockpit e canote;
 - cabeamento totalmente interno.
 
-### Intenção de silhueta
+### Geometry language
 
-A bicicleta deve parecer avançar mesmo quando está parada.
+- geometria baixa e agressiva;
+- reach visualmente longo;
+- front-end baixo;
+- silhueta horizontal e veloz;
+- top tube quase horizontal, com queda muito sutil em direção ao seat tube;
+- down tube largo, profundo e aerodinâmico;
+- head tube curto e compacto;
+- seat tube aero acompanhando visualmente a curvatura/posição da roda traseira;
+- dropped seat stays, conectados ao seat tube abaixo da junção com o top tube;
+- chain stays compactos;
+- garfo aero de carbono com lâminas largas no eixo longitudinal e visualmente finas de perfil.
+
+### Reference size
+
+Os Master Assets devem utilizar uma **proporção visual equivalente ao tamanho M** como referência de produto.
+
+Isso não representa desenho CAD ou tabela definitiva de geometria. O objetivo é manter a mesma proporção visual entre assets.
+
+### Silhouette rule
+
+A silhueta lateral deve ser reconhecível mesmo sem cor, logo ou detalhes gráficos.
 
 ---
 
 ## 5. Cockpit
 
-Direção aceita:
+- drop bar aero;
+- cockpit one-piece / totalmente integrado;
+- mesa integrada ao guidão;
+- perfil baixo e limpo;
+- cabeamento invisível;
+- nenhuma mangueira ou cabo externo;
+- acabamento preto/carbon graphite;
+- desenho coerente com a seção aero dos tubos do quadro.
 
-- drop bar;
-- cockpit totalmente integrado;
-- mesa integrada;
-- perfil baixo;
-- sem cabos aparentes;
-- acabamento predominantemente escuro.
+O cockpit deve parecer parte do produto, não um componente genérico anexado ao quadro.
 
 ---
 
 ## 6. Wheels & Tires
 
-### Wheels
+### Wheel standard
 
-- carbono;
-- perfil alto;
-- visual de competição;
-- aproximadamente 50–60 mm como referência inicial;
-- acabamento preto/carbono.
+- padrão visual road `700c`;
+- rodas de carbono;
+- **aro de 55 mm de profundidade**;
+- perfil aero;
+- acabamento predominantemente matte carbon/black;
+- cubos pretos;
+- raios pretos;
+- nenhuma faixa decorativa grande.
 
-O valor final deve ser congelado após validação do primeiro master asset.
+### Wheel branding
+
+- branding mínimo;
+- sem logotipos grandes ocupando o aro;
+- uma pequena aplicação tonal Velocity pode existir, desde que não concorra com o quadro.
 
 ### Tires
 
-- slick;
-- road;
-- alta performance;
-- proporção coerente com uma aero road moderna.
+- slick road;
+- aparência de aproximadamente `28 mm`;
+- pretos;
+- sem faixa lateral colorida;
+- proporção moderna de bicicleta aero de performance.
 
 ---
 
 ## 7. Brakes
 
 - hydraulic disc brakes;
-- aparência limpa;
-- sistema integrado visualmente ao conjunto.
+- discos discretos e tecnicamente realistas;
+- calipers escuros;
+- visual integrado;
+- nenhum cabo aparente.
+
+A frenagem não deve virar protagonista visual do produto.
 
 ---
 
 ## 8. Drivetrain
 
-- transmissão eletrônica;
-- componentes predominantemente pretos/escuros;
-- estética minimalista;
-- sem poluição visual de cabos.
+- transmissão eletrônica road;
+- configuração visual `2x12`;
+- componentes predominantemente pretos/carbono;
+- crankset de aparência premium e limpa;
+- cassette de relação visual fechada/performance;
+- rear derailleur eletrônico compacto;
+- nenhuma fiação externa visível;
+- nenhum branding real de terceiros deve ser inventado.
+
+### Brand neutrality
+
+Enquanto não criarmos uma submarca fictícia de componentes, drivetrain, freios, rodas e cockpit devem permanecer visualmente premium, porém **brand-neutral**.
 
 ---
 
 ## 9. Saddle & Seatpost
 
-- selim estreito de performance;
+### Saddle
+
+- estreito;
+- baixo volume;
+- perfil de performance;
+- acabamento preto;
+- sem grafismos chamativos.
+
+### Seatpost
+
 - canote aero proprietário;
-- integração coerente com o seat tube.
+- seção visual coerente com o seat tube;
+- Carbon Graphite;
+- integração limpa e minimalista.
 
 ---
 
-## 10. Color & Finish
+## 10. Color & Material System
 
-Direção aprovada:
+### Primary body color
 
-> **Carbon Graphite matte + detalhes gloss + Velocity Lime mínimo.**
+**Carbon Graphite** — quase preto, com leitura de material técnico dependendo da luz.
 
-### Base
+A bicicleta não deve parecer simplesmente pintada de preto chapado. A iluminação deve revelar volume, carbono e diferenças de acabamento.
 
-Carbon Graphite quase preto.
+### Main finish
 
-### Finish
+> **Carbon Graphite matte + detalhes graphite gloss + Velocity Lime mínimo.**
 
-- maior parte matte;
-- gloss aplicado em áreas estratégicas;
-- carbono pode surgir de forma sutil, sem padrão visual exagerado.
+- maior parte do frame: matte/satin carbon graphite;
+- branding principal: graphite gloss sobre graphite matte;
+- carbono pode aparecer de modo muito sutil;
+- evitar weave de carbono exagerado em todas as superfícies.
 
 ### Accent
 
-Velocity Lime `#D7FB04`, usado com extrema moderação.
+**Velocity Lime — `#D7FB04`**
 
-Possíveis aplicações:
-- detalhe no garfo;
-- linha gráfica fina;
-- nome `VECTOR`;
-- detalhe de aro;
-- pequeno accent no cockpit.
+Uso extremamente controlado.
 
-### Proibição
-
-Não transformar a Vector em uma bicicleta predominantemente lime.
+A Vector não é uma bicicleta lime. O lime funciona como assinatura técnica.
 
 ---
 
-## 11. Branding
+## 11. Official Branding Layout
 
-Direção aprovada:
+### Velocity wordmark
 
-- marca Velocity discreta e sofisticada;
-- graphite gloss sobre graphite matte é uma aplicação preferencial;
-- off-white pode ser utilizado em contexto específico;
-- lime deve permanecer reservado a accents.
+Usar sempre o asset oficial vigente:
 
-### Asset obrigatório
+`assets/brand/velocity-logo.svg`
 
-A marca deve usar o **SVG oficial vigente da Velocity**.
+Regras:
 
-A IA não deve tentar redesenhar, reescrever ou reinterpretar a logo.
+- aplicação principal no **down tube**;
+- orientação longitudinal acompanhando o eixo do down tube;
+- escala grande o suficiente para fazer parte da identidade do produto, mas com contraste baixo;
+- ocupar aproximadamente a região central/majoritária do comprimento visual disponível do down tube sem encostar nas extremidades;
+- acabamento **graphite gloss sobre Carbon Graphite matte**;
+- nunca redesenhar ou tentar recriar tipograficamente a logo;
+- nunca substituir o SVG oficial por texto gerado.
 
-A posição definitiva da logo no quadro ainda será congelada no Master Asset.
+### Model name — VECTOR
+
+- inscrição `VECTOR` em uppercase;
+- pequena;
+- posicionada no **top tube próximo à região do seat tube**;
+- alinhamento coerente com o sentido longitudinal do top tube;
+- aplicação em **Velocity Lime**;
+- deve funcionar como detalhe de identificação, não como headline visual.
 
 ---
 
 ## 12. Signature Feature — Vector Line
 
-Conceito aceito.
+A **Vector Line** é o principal elemento gráfico exclusivo da Aero Vector.
 
-A **Vector Line** será uma linha extremamente fina em Velocity Lime que acompanha uma direção estrutural do quadro.
-
-### Objetivo
+### Purpose
 
 Representar:
+
 - direção;
 - vetor;
-- movimento;
+- deslocamento;
+- continuidade;
 - velocidade.
 
-### Regras
+### Official geometry
 
-- deve ser discreta;
-- não pode dominar o quadro;
-- deve parecer parte do design industrial, não um adesivo aleatório;
-- deve ser repetível entre todos os assets.
+- linha única;
+- extremamente fina;
+- Velocity Lime `#D7FB04`;
+- começa na região da junção **head tube / down tube**;
+- acompanha longitudinalmente a face lateral-superior do down tube;
+- percorre aproximadamente **70% do comprimento visual do down tube**;
+- termina antes da região do bottom bracket/crankset;
+- não possui setas, texto ou efeitos glow;
+- termina de forma limpa e seca;
+- aplicação espelhada/coerente nos dois lados do frame.
 
-O desenho exato será congelado após aprovação do primeiro Side Profile Master.
+### Integration rule
 
----
-
-## 13. Visual Invariants
-
-Estes elementos **não podem mudar** entre assets do mesmo modelo:
-
-1. quadro monocoque de carbono;
-2. geometria aero baixa/agressiva;
-3. silhueta alongada;
-4. cockpit integrado;
-5. cabeamento invisível;
-6. rodas de carbono de perfil alto;
-7. freios a disco;
-8. transmissão eletrônica;
-9. Carbon Graphite como cor base;
-10. uso mínimo de Velocity Lime;
-11. acabamento matte + gloss;
-12. lógica de branding;
-13. presença da Vector Line;
-14. canote aero;
-15. selim estreito de performance;
-16. pneus slick road;
-17. linguagem visual premium/tecnológica.
+A Vector Line deve parecer parte do design industrial do quadro, não um adesivo decorativo colocado posteriormente.
 
 ---
 
-## 14. Allowed Variations
+## 13. Secondary Lime Accent
 
-Após a bicicleta ser congelada, podem variar:
+Além da Vector Line e do pequeno `VECTOR`, existe somente um accent secundário permitido no produto-base:
+
+- pequeno slash/segmento lime na face externa do garfo;
+- inclinação visual coerente com a Vector Line;
+- muito menor que a aplicação do down tube;
+- sem formar grandes blocos de cor.
+
+Não adicionar outros accents lime sem revisão desta Vehicle Bible.
+
+---
+
+## 14. Surface & Hardware Details
+
+### Frame
+
+- matte/satin Carbon Graphite;
+- transições suaves entre seções aero;
+- bordas suficientemente definidas para leitura de engenharia;
+- sem superfícies orgânicas excessivamente infladas.
+
+### Cockpit
+
+- carbon black / graphite;
+- pode ter leve gloss técnico em pequenas superfícies.
+
+### Crank / drivetrain
+
+- black / dark graphite;
+- sem anodização colorida.
+
+### Hardware
+
+- parafusos, eixos e pequenas ferragens em preto ou metal escurecido;
+- detalhes metálicos devem ser mínimos e funcionais.
+
+### Fork
+
+- mesma base Carbon Graphite do frame;
+- um único accent lime secundário conforme seção anterior.
+
+---
+
+## 15. Product Identity Fingerprint
+
+Uma Aero Vector correta deve ser reconhecível pela combinação abaixo:
+
+> **silhueta aero baixa + dropped seat stays + down tube profundo + cockpit one-piece + rodas 55 mm + Carbon Graphite matte + branding tonal gloss + Vector Line lime + VECTOR pequeno no top tube.**
+
+Se uma imagem perder essa combinação, ela não deve ser aceita como Master Asset da Aero Vector.
+
+---
+
+## 16. Visual Invariants — Frozen
+
+Os itens abaixo **não podem mudar entre assets da Aero Vector v1.x**, exceto mediante alteração deliberada desta Vehicle Bible:
+
+1. linguagem geral do frame;
+2. quadro monocoque de carbono;
+3. geometria aero baixa e agressiva;
+4. silhueta alongada;
+5. top tube quase horizontal;
+6. down tube profundo/aero;
+7. dropped seat stays;
+8. seat tube aero visualmente próximo à roda traseira;
+9. garfo aero;
+10. cockpit one-piece integrado;
+11. cabeamento totalmente invisível;
+12. rodas road 700c;
+13. aros de carbono com **55 mm**;
+14. pneus slick pretos de aparência ~28 mm;
+15. freios a disco hidráulicos;
+16. transmissão eletrônica 2x12;
+17. componentes escuros e brand-neutral;
+18. Carbon Graphite como base;
+19. acabamento matte/satin dominante;
+20. branding Velocity tonal em graphite gloss no down tube;
+21. uso do SVG oficial da Velocity;
+22. `VECTOR` pequeno em lime no top tube próximo ao seat tube;
+23. Vector Line conforme geometria definida;
+24. pequeno accent lime no garfo;
+25. uso mínimo de Velocity Lime;
+26. canote aero;
+27. selim estreito de performance;
+28. ausência de branding real de terceiros inventado;
+29. linguagem visual premium/tecnológica.
+
+---
+
+## 17. Forbidden Changes
+
+Não aceitar assets em que a Aero Vector apresente:
+
+- suspensão;
+- flat bar;
+- guidão gravel flare exagerado;
+- pneus gravel/off-road;
+- pneus com faixa colorida;
+- rim baixo;
+- rim significativamente diferente de 55 mm;
+- freio de aro;
+- cabos externos;
+- bateria/motor elétrico;
+- quadro predominantemente lime;
+- grandes decals lime;
+- logo Velocity redesenhada;
+- logos aleatórios de marcas reais;
+- seat stays altos convencionais;
+- geometria relaxada/endurance;
+- mudanças espontâneas de formato do frame;
+- mudança de quantidade/configuração de chainrings;
+- elementos futuristas sem função mecânica.
+
+---
+
+## 18. Allowed Variations
+
+Depois que os Master Assets forem aprovados, podem variar deliberadamente:
 
 - ambiente;
 - iluminação;
 - câmera;
 - distância focal;
+- depth of field;
 - motion blur;
 - clima;
-- presença de atleta;
+- presença de ciclista;
 - composição;
 - fundo;
-- campanha.
+- campanha;
+- sujeira/umidade quando o contexto exigir;
+- ângulo de esterço e posição de pedais quando coerentes com a cena.
 
-Essas variações não podem alterar a identidade física do produto.
-
----
-
-## 15. Master Assets previstos
-
-1. `Side Profile`
-2. `Front 3/4`
-3. `Rear 3/4`
-4. `Front View`
-5. `Frame Detail`
-6. `Cockpit Detail`
-7. `Wheel / Brake Detail`
-8. `Drivetrain Detail`
-
-### Primeiro asset
-
-O primeiro asset a ser gerado e aprovado será o **Side Profile Master**, pois ele servirá como principal fonte para validar:
-
-- geometria;
-- proporções;
-- branding;
-- rodas;
-- Vector Line;
-- silhueta geral.
+Essas variações **não podem alterar a identidade física do produto**.
 
 ---
 
-## 16. Photography Direction
+## 19. Official Master Asset Set
 
-Aero Vector combina especialmente com:
+Ordem de produção:
+
+1. `Side Profile Master`
+2. `Front 3/4 Master`
+3. `Rear 3/4 Master`
+4. `Front View Master`
+5. `Frame Detail Master`
+6. `Cockpit Detail Master`
+7. `Wheel / Brake Detail Master`
+8. `Drivetrain Detail Master`
+
+### Master rule
+
+Após a aprovação do primeiro Side Profile Master, ele passa a ser uma **referência visual obrigatória adicional** a esta Vehicle Bible.
+
+Para novas gerações, o ideal é fornecer:
+
+1. esta Vehicle Bible;
+2. o Side Profile Master;
+3. outros Master Assets aprovados relevantes ao ângulo solicitado;
+4. o SVG oficial da Velocity quando a aplicação da marca precisar ser reproduzida.
+
+---
+
+## 20. Side Profile Master Requirements
+
+O primeiro master deve:
+
+- mostrar a bicicleta inteira;
+- apresentar o **drive side** de forma consistente;
+- usar vista lateral limpa, praticamente ortográfica;
+- evitar perspectiva dramática;
+- manter as duas rodas visualmente no mesmo plano;
+- utilizar fundo de estúdio neutro/escuro que permita leitura completa da silhueta;
+- não incluir ciclista;
+- não incluir props;
+- não incluir cenário editorial complexo;
+- não usar motion blur;
+- deixar frame, branding, Vector Line, rodas e drivetrain claramente legíveis;
+- ser adequado para comparação visual com futuros assets.
+
+O objetivo do primeiro master é **definir o produto**, e não criar uma campanha publicitária.
+
+---
+
+## 21. Photography Direction
+
+Depois dos masters, a Aero Vector combina especialmente com:
 
 - estúdio escuro;
-- luz técnica controlada;
+- iluminação técnica controlada;
 - arquitetura brutalista;
-- túnel;
-- estrada limpa;
-- asfalto;
-- cenas de velocidade;
-- composições com forte direção horizontal/diagonal.
+- túneis;
+- estradas limpas;
+- asfalto escuro;
+- cenas de alta velocidade;
+- superfícies molhadas de forma controlada;
+- composições com linhas horizontais e diagonais fortes.
 
 Evitar:
-- cenário casual;
-- visual lifestyle excessivamente leve;
+
+- lifestyle casual excessivamente leve;
 - trilhas/off-road;
-- ficção científica genérica.
+- cidade congestionada como linguagem principal;
+- ficção científica genérica;
+- neon excessivo;
+- cenários que escondam o produto.
 
 ---
 
-## 17. Pending Freeze Decisions
+## 22. Prompting Rules
 
-Antes de declarar a Vehicle Bible `v1.0`, ainda devem ser congelados:
+Ao criar novos prompts para a Aero Vector:
 
-- desenho exato da Vector Line;
-- posição e escala exatas da logo no quadro;
-- profundidade final dos aros;
-- pequenas proporções do frame;
-- detalhe final de acabamento matte/gloss;
-- eventuais marcas/modelos fictícios ou neutros dos componentes.
+- mencionar explicitamente `Velocity Aero Vector`;
+- tratar a bicicleta como **produto já existente**, nunca como um novo design;
+- instruir a preservar exatamente o frame e os componentes dos Master Assets;
+- separar claramente o que pode variar do que é invariável;
+- não pedir à IA para “reinterpretar”, “redesign”, “improve the frame” ou criar uma nova versão;
+- usar referências visuais aprovadas sempre que a ferramenta permitir;
+- pedir ausência de logos de terceiros;
+- pedir fidelidade à logo oficial em vez de gerar lettering livre.
 
-Esses pontos devem ser resolvidos junto à criação e aprovação do **Side Profile Master**.
+---
+
+## 23. Versioning Policy
+
+### `v1.0`
+
+Esta versão congela a identidade visual base da Aero Vector antes do primeiro Side Profile Master.
+
+### Ajustes após o primeiro master
+
+Se a primeira geração revelar necessidade de pequenos ajustes de execução — por exemplo, largura visual de uma seção do tubo ou posicionamento milimétrico da Vector Line — eles devem ser registrados como `v1.1`, e não aplicados silenciosamente.
+
+Mudanças que alterem significativamente a silhueta, identidade ou conceito exigem uma versão maior (`v2.0`).
+
+---
+
+## 24. Current Status
+
+**Vehicle Bible 01 — Velocity Aero Vector v1.0: FROZEN BASELINE**
+
+Próxima etapa oficial:
+
+> **Gerar e aprovar o Velocity Aero Vector — Side Profile Master.**
+
+O prompt mestre correspondente deve ser mantido em:
+
+`docs/prompts/aero-vector-side-profile-master.md`
