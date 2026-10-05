@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="230 340 810 620" role="img" aria-labelledby="title">
+  <title id="title">Velocity Mark</title>
+  <defs>
+    <linearGradient id="gLime" gradientUnits="userSpaceOnUse" x1="673.7" y1="763.3" x2="912.2" y2="340.4">
+      <stop offset="0.04" stop-color="#c7f213"/>
+      <stop offset="0.11" stop-color="#c8f617"/>
+      <stop offset="0.18" stop-color="#c9f91b"/>
+      <stop offset="0.25" stop-color="#cbfa21"/>
+      <stop offset="0.32" stop-color="#cdfa26"/>
+      <stop offset="0.39" stop-color="#d0fa28"/>
+      <stop offset="0.46" stop-color="#d3fa2b"/>
+      <stop offset="0.54" stop-color="#d5f92b"/>
+      <stop offset="0.61" stop-color="#d6f92b"/>
+      <stop offset="0.68" stop-color="#d6f92b"/>
+      <stop offset="0.75" stop-color="#d7f92b"/>
+      <stop offset="0.82" stop-color="#d8f92b"/>
+      <stop offset="0.89" stop-color="#d9f92b"/>
+      <stop offset="0.96" stop-color="#d9f92a"/>
+    </linearGradient>
+    <linearGradient id="gWhite" gradientUnits="userSpaceOnUse" x1="388.7" y1="755.6" x2="522.4" y2="490.5">
+      <stop offset="0.06" stop-color="#ececec"/>
+      <stop offset="0.19" stop-color="#f1f0f1"/>
+      <stop offset="0.31" stop-color="#f5f5f5"/>
+      <stop offset="0.44" stop-color="#f8f7f8"/>
+      <stop offset="0.56" stop-color="#fafafa"/>
+      <stop offset="0.69" stop-color="#fcfcfc"/>
+      <stop offset="0.81" stop-color="#fdfdfd"/>
+      <stop offset="0.94" stop-color="#fdfdfd"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#gLime)" fill-rule="evenodd" d="M1019.6 357L657.5 837.3L648.9 842.4L592 739.5L592 728.2L596 735.9L823.4 426.5L676.4 358.8Z"/>
+  <path fill="url(#gWhite)" fill-rule="evenodd" d="M243.3 404.9L395.3 404.9L543.8 641.1L656.7 838.4L581.3 935.5L329.8 536Z"/>
+</svg>
