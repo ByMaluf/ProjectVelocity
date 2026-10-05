@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velocity — Layout System Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0A0A0A;--white:#F5F5F3;--lime:#D7FB04;--graphite:#181818;
+  --carbon:#242629;--steel:#8A8F93;--muted:#5C6166;--border:rgba(245,245,243,.10);
+  --r-sm:0.25rem;--r-md:0.5rem;--r-lg:0.75rem;--container:80rem;--wide:90rem;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--white);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+.page{background:radial-gradient(circle at 12% 0%,rgba(215,251,4,.08),transparent 32rem),var(--black)}
+.container{width:min(calc(100% - 3rem),var(--container));margin:auto}
+.wide{width:min(calc(100% - 3rem),var(--wide));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.86);backdrop-filter:blur(1.125rem);border-bottom:0.0625rem solid var(--border)}
+.header-inner{width:min(calc(100% - 3rem),var(--wide));margin:auto;height:4.5rem;display:flex;align-items:center;justify-content:space-between}
+.brand{font:700 1.75rem "Barlow Condensed",sans-serif;letter-spacing:.08em}.brand b{color:var(--lime)}
+nav{display:flex;gap:1.375rem;color:var(--steel);font-size:0.8125rem}
+section{padding:6rem 0;border-bottom:0.0625rem solid var(--border)}
+.hero{padding:8rem 0 7rem}
+.eyebrow{font-size:0.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:0.75rem}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;margin:0;line-height:.92}
+h1{font-size:clamp(4.25rem,9vw,9.375rem);letter-spacing:-.03em;max-width:62.5rem}
+h2{font-size:clamp(3rem,5.5vw,5.25rem);letter-spacing:-.02em}
+h3{font-size:1.875rem}
+p{margin:0;color:var(--steel);max-width:45rem}
+.lead{font-size:1.125rem;line-height:1.7;margin-top:1.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:0.625rem;margin-top:2.75rem}
+.chip{padding:0.5rem 0.75rem;border:0.0625rem solid var(--border);border-radius:999rem;color:var(--steel);font-size:0.75rem;background:rgba(255,255,255,.02)}
+.section-head{display:grid;grid-template-columns:1fr minmax(17.5rem,26.25rem);gap:3rem;align-items:end;margin-bottom:3.5rem}
+.grid-shell{position:relative;border:0.0625rem solid var(--border);border-radius:0.75rem;background:var(--graphite);padding:2rem;overflow:hidden}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;min-height:22.5rem}
+.col{background:linear-gradient(rgba(215,251,4,.12),rgba(215,251,4,.03));border-left:0.0625rem solid rgba(215,251,4,.14);border-right:0.0625rem solid rgba(215,251,4,.14)}
+.grid-content{position:absolute;inset:4.5rem 4rem;display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;align-items:center}
+.copy{grid-column:1/span 5}.visual{grid-column:8/span 5;height:13.125rem;border:0.0625rem solid var(--border);border-radius:0.5rem;background:linear-gradient(135deg,rgba(215,251,4,.18),rgba(255,255,255,.02)),var(--carbon);display:flex;align-items:flex-end;padding:1.5rem}
+.copy h3{font-size:3.125rem;margin-bottom:0.875rem}.label{font-size:0.75rem;color:var(--lime);letter-spacing:.14em;text-transform:uppercase;margin-bottom:0.5rem}
+.stack{display:grid;gap:1rem}
+.bar{min-height:4.25rem;padding:1rem;border:0.0625rem solid var(--border);border-radius:0.5rem;background:var(--graphite);display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.bar strong{font-size:0.8125rem;letter-spacing:.08em;text-transform:uppercase}.bar span{font-size:0.75rem;color:var(--steel)}
+.full{width:100%}.c1440{width:min(92%,90rem);margin:auto}.c1280{width:min(82%,80rem);margin:auto}
+.spacing{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem}
+.space-card{min-height:9.375rem;padding:1.25rem;border:0.0625rem solid var(--border);border-radius:0.5rem;background:var(--graphite)}
+.measure{height:0.75rem;background:var(--lime);border-radius:0.125rem;margin:1.5rem 0 0.75rem}.space-card code{font-size:0.75rem}.space-card small{display:block;color:var(--steel)}
+.radii{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.radius-card{aspect-ratio:1.25;padding:1.375rem;border:0.0625rem solid var(--border);background:linear-gradient(145deg,rgba(255,255,255,.02),rgba(215,251,4,.04)),var(--graphite);display:flex;flex-direction:column;justify-content:space-between}
+.radius-card strong{font:600 1.875rem "Barlow Condensed",sans-serif;text-transform:uppercase}.radius-card span{font-size:0.75rem;color:var(--steel)}
+.r4{border-radius:0.25rem}.r8{border-radius:0.5rem}.r12{border-radius:0.75rem}.pill{border-radius:999rem}
+.component-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem}
+.panel,.bike{border:0.0625rem solid var(--border);background:var(--graphite);border-radius:0.75rem;padding:2rem}
+.panel p{font-size:0.875rem;margin-top:0.75rem}.buttons{display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:1.75rem}
+.btn{border-radius:0.5rem;padding:0.8125rem 1.125rem;font:700 0.8125rem Inter,sans-serif;letter-spacing:.04em;border:0.0625rem solid transparent}
+.primary{background:var(--lime);color:var(--black)}.secondary{background:transparent;color:var(--white);border-color:var(--border)}
+.bike{min-height:20.625rem;background:radial-gradient(circle at 70% 25%,rgba(215,251,4,.1),transparent 10rem),var(--carbon);display:flex;flex-direction:column;justify-content:space-between}
+.bike-vis{height:10rem;display:grid;place-items:center;color:var(--lime);font:700 4.75rem "Barlow Condensed",sans-serif}
+.meta{display:flex;align-items:end;justify-content:space-between;gap:1rem}.meta p{font-size:0.8125rem;margin-top:0.3125rem}.price{font-weight:600;white-space:nowrap}
+.devices{display:grid;grid-template-columns:1.45fr .55fr;gap:1.5rem;align-items:start}
+.device{border:0.0625rem solid var(--border);background:var(--graphite);border-radius:0.75rem;overflow:hidden}
+.chrome{height:2.25rem;border-bottom:0.0625rem solid var(--border);display:flex;align-items:center;gap:0.375rem;padding:0 0.75rem}.dot{width:0.4375rem;height:0.4375rem;border-radius:50%;background:var(--muted)}
+.screen{padding:1.75rem}.desktop{display:grid;grid-template-columns:1fr 1.1fr;gap:1.5rem;align-items:center;min-height:17.5rem}.mobile{display:grid;gap:1rem}
+.mock{min-height:13.125rem;border:0.0625rem solid var(--border);border-radius:0.5rem;background:linear-gradient(135deg,rgba(215,251,4,.14),rgba(255,255,255,.02)),var(--carbon)}
+.desktop h3,.mobile h3{font-size:2.75rem;margin-bottom:0.75rem}.mobile h3{font-size:2.125rem}.mobile .mock{min-height:10.625rem}.mobile .btn{width:100%}
+.note{margin-top:2.5rem;padding:1.5rem;border-left:0.1875rem solid var(--lime);background:rgba(215,251,4,.04)}.note strong{display:block;margin-bottom:0.375rem}.note p{font-size:0.875rem}
+footer{padding:3.5rem 0 4.5rem}.foot{display:flex;justify-content:space-between;gap:2rem;align-items:end}.foot-title{font:600 3.625rem/0.9 "Barlow Condensed",sans-serif;text-transform:uppercase}.foot-title b{color:var(--lime)}.foot-meta{font-size:0.75rem;color:var(--steel);text-align:right}
+@media(max-width:64rem){.section-head,.component-grid,.devices{grid-template-columns:1fr}.spacing{grid-template-columns:repeat(3,1fr)}.radii{grid-template-columns:repeat(2,1fr)}.copy{grid-column:1/span 6}.visual{grid-column:7/span 6}}
+@media(max-width:48rem){.container,.wide,.header-inner{width:min(calc(100% - 2rem),var(--wide))}nav{display:none}section{padding:4.5rem 0}.hero{padding:5.5rem 0 4.5rem}.grid{grid-template-columns:repeat(4,1fr);gap:1rem}.grid .col:nth-child(n+5){display:none}.grid-content{grid-template-columns:repeat(4,1fr);gap:1rem;inset:1.75rem}.copy,.visual{grid-column:1/-1}.visual{height:8.75rem}.spacing{grid-template-columns:repeat(2,1fr)}.desktop{grid-template-columns:1fr}.foot{align-items:start;flex-direction:column}.foot-meta{text-align:left}}
+@media(max-width:32.5rem){.spacing,.radii{grid-template-columns:1fr}.screen{padding:1.25rem}}
+</style>
+</head>
+<body>
+<div class="page">
+<header><div class="header-inner"><div class="brand">VELOCITY<b>.</b></div><nav><span>Grid</span><span>Spacing</span><span>Radius</span><span>Responsive</span></nav></div></header>
+<main>
+<section class="hero"><div class="container"><div class="eyebrow">Design System / Layout</div><h1>Structure built for motion.</h1><p class="lead">Prévia visual da estrutura da Velocity: grid, containers, espaçamento, radius, bordas e comportamento responsivo.</p><div class="chips"><span class="chip">12 colunas / desktop</span><span class="chip">8 colunas / tablet</span><span class="chip">4 colunas / mobile</span><span class="chip">Container 80rem</span><span class="chip">Wide 90rem</span><span class="chip">Base spacing 0.25rem</span></div></div></section>
+<section><div class="wide"><div class="section-head"><div><div class="eyebrow">01 / Grid</div><h2>12 columns. More air.</h2></div><p>Precisão estrutural sem aparência de dashboard. O layout privilegia espaço negativo, imagens grandes e composições editoriais.</p></div><div class="grid-shell"><div class="grid"><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div></div><div class="grid-content"><div class="copy"><div class="label">Velocity Aero Vector</div><h3>Engineered for speed.</h3><p>Texto e imagem podem ocupar pesos diferentes, criando uma composição mais premium e assimétrica.</p></div><div class="visual"><span class="label">Product visual / 5 columns</span></div></div></div></div></section>
+<section><div class="container"><div class="section-head"><div><div class="eyebrow">02 / Containers</div><h2>Content vs. impact.</h2></div><p>Hero e campanhas podem ocupar toda a largura; conteúdo estrutural usa containers de 80rem ou 90rem.</p></div><div class="stack"><div class="bar full"><strong>Full bleed</strong><span>Hero / Campaign / Editorial</span></div><div class="bar c1440"><strong>90rem</strong><span>Catálogo / Galeria / Specs</span></div><div class="bar c1280"><strong>80rem</strong><span>Conteúdo principal</span></div></div></div></section>
+<section><div class="container"><div class="section-head"><div><div class="eyebrow">03 / Spacing</div><h2>Rhythm, not clutter.</h2></div><p>A escala parte de 0.25rem, mas a Velocity usa bastante 3rem, 4rem, 6rem e 8rem para preservar respiro visual.</p></div><div class="spacing"><div class="space-card"><code>0.25rem</code><div class="measure" style="width:0.25rem"></div><small>micro ajuste</small></div><div class="space-card"><code>0.5rem</code><div class="measure" style="width:0.5rem"></div><small>ícone + texto</small></div><div class="space-card"><code>1rem</code><div class="measure" style="width:1rem"></div><small>elementos próximos</small></div><div class="space-card"><code>1.5rem</code><div class="measure" style="width:1.5rem"></div><small>conteúdo interno</small></div><div class="space-card"><code>2rem</code><div class="measure" style="width:2rem"></div><small>blocos médios</small></div><div class="space-card"><code>3rem</code><div class="measure" style="width:3rem"></div><small>grupos</small></div><div class="space-card"><code>4rem</code><div class="measure" style="width:4rem"></div><small>seções internas</small></div><div class="space-card"><code>6rem</code><div class="measure" style="width:6rem"></div><small>seções principais</small></div><div class="space-card"><code>8rem</code><div class="measure" style="width:8rem"></div><small>quebra editorial</small></div><div class="space-card"><code>0.25rem → 8rem</code><div class="measure" style="width:100%"></div><small>escala completa</small></div></div></div></section>
+<section><div class="container"><div class="section-head"><div><div class="eyebrow">04 / Radius</div><h2>Sharp, not harsh.</h2></div><p>Cantos discretos deixam a interface mais mecânica e esportiva, evitando uma estética excessivamente “SaaS”.</p></div><div class="radii"><div class="radius-card r4"><strong>0.25rem</strong><span>detalhes compactos</span></div><div class="radius-card r8"><strong>0.5rem</strong><span>padrão: cards e botões</span></div><div class="radius-card r12"><strong>0.75rem</strong><span>painéis grandes</span></div><div class="radius-card pill"><strong>Pill</strong><span>chips e filtros</span></div></div></div></section>
+<section><div class="container"><div class="section-head"><div><div class="eyebrow">05 / Borders & Components</div><h2>Subtle separation.</h2></div><p>Bordas de 0.0625rem e contraste baixo separam elementos sem transformar a página em uma coleção de caixas.</p></div><div class="component-grid"><div class="panel"><div class="eyebrow">Interaction</div><h3>Buttons & actions</h3><p>Lime identifica a ação principal. Ações secundárias permanecem discretas.</p><div class="buttons"><button class="btn primary">Explore Aero Vector</button><button class="btn secondary">View specifications</button></div></div><article class="bike"><div class="bike-vis">AERO</div><div class="meta"><div><h3>Aero Vector</h3><p>Road / Carbon / Performance</p></div><div class="price">R$ 18.990</div></div></article></div></div></section>
+<section><div class="wide"><div class="section-head"><div><div class="eyebrow">06 / Responsive</div><h2>Recompose. Don't shrink.</h2></div><p>No mobile, ordem visual, conteúdo e CTA podem mudar de composição em vez de simplesmente encolher.</p></div><div class="devices"><div class="device"><div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><div class="screen"><div class="desktop"><div><div class="eyebrow">Desktop</div><h3>Velocity Aero Vector</h3><p>Texto e produto lado a lado, explorando assimetria e espaço negativo.</p><div class="buttons"><button class="btn primary">Discover</button></div></div><div class="mock"></div></div></div></div><div class="device"><div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><div class="screen"><div class="mobile"><div><div class="eyebrow">Mobile</div><h3>Aero Vector</h3></div><div class="mock"></div><p>Produto primeiro, conteúdo reorganizado e CTA ocupando a largura disponível.</p><button class="btn primary">Discover</button></div></div></div></div><div class="note"><strong>Breakpoints-base</strong><p>sm 40rem • md 48rem • lg 64rem • xl 80rem • 2xl 96rem.</p></div></div></section>
+</main>
+<footer><div class="container foot"><div class="foot-title">Velocity<b>.</b><br>Built for motion.</div><div class="foot-meta">Layout System Preview<br>Grid · Spacing · Radius · Responsive</div></div></footer>
+</div>
+</body>
+</html>
