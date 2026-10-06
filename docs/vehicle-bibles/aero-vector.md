@@ -1,12 +1,12 @@
 # Vehicle Bible 01 — Velocity Aero Vector
 
-**Version:** `1.1`  
+**Version:** `1.2`  
 **Status:** **Official / Frozen current baseline**  
 **Product:** Velocity Aero Vector  
 **Line:** Velocity Aero  
 **Category:** Road / Performance
 
-> Esta Vehicle Bible é a fonte oficial de consistência visual da **Velocity Aero Vector**. Todo novo asset deste modelo deve obedecer a este documento e aos Master Assets aprovados. Para detalhes visuais já resolvidos no Side Profile Master aprovado, o PNG oficial também é fonte de verdade. Mudanças futuras devem ser deliberadas e versionadas (`v1.2`, `v2.0` etc.); não devem acontecer silenciosamente durante uma nova geração de imagem.
+> Esta Vehicle Bible é a fonte oficial de consistência visual da **Velocity Aero Vector**. Todo novo asset deste modelo deve obedecer a este documento e aos Master Assets aprovados. Para detalhes visuais já resolvidos nos Masters aprovados, os PNGs oficiais também são fonte de verdade. Mudanças futuras devem ser deliberadas e versionadas (`v1.3`, `v2.0` etc.); não devem acontecer silenciosamente durante uma nova geração de imagem.
 
 ---
 
@@ -303,15 +303,22 @@ A Vector Line deve parecer parte do design industrial do quadro, não um adesivo
 
 ---
 
-## 13. Secondary Lime Accent
+## 13. Secondary Lime Accent — Fork
 
-Além da Vector Line e do pequeno `VECTOR`, existe somente um accent secundário permitido no produto-base:
+Além da Vector Line e do pequeno `VECTOR`, existe um único **padrão de accent secundário** permitido no produto-base: o slash lime do garfo.
 
-- pequeno slash/segmento lime na face externa do garfo;
+Regras oficiais v1.2:
+
+- pequeno slash/segmento Velocity Lime na **face externa de cada lâmina do garfo**;
+- aplicação **bilateral e simétrica** no produto físico;
+- em vistas laterais ou 3/4, apenas o accent do lado visível pode aparecer por efeito de perspectiva/oclusão;
+- em vista frontal, quando ambas as faces externas estiverem visíveis, os dois accents podem e devem aparecer de forma coerente;
 - inclinação visual coerente com a Vector Line;
 - muito menor que a aplicação principal;
 - sem formar grandes blocos de cor;
 - sem Velocity Mark adicional no garfo ou head tube.
+
+A presença bilateral dos slashes faz parte do mesmo padrão gráfico do garfo e **não deve ser interpretada como dois accents independentes ou como permissão para adicionar novos grafismos lime**.
 
 Não adicionar outros accents lime sem revisão desta Vehicle Bible.
 
@@ -344,7 +351,8 @@ Não adicionar outros accents lime sem revisão desta Vehicle Bible.
 ### Fork
 
 - mesma base Carbon Graphite do frame;
-- um único accent lime secundário conforme seção anterior.
+- slashes lime bilaterais/simétricos nas faces externas das lâminas, conforme seção anterior;
+- visibilidade dos dois slashes depende do ângulo da câmera e da oclusão natural.
 
 ---
 
@@ -387,7 +395,7 @@ Os itens abaixo **não podem mudar entre assets da Aero Vector v1.x**, exceto me
 23. uso do SVG oficial da Velocity;
 24. `VECTOR` pequeno em lime no top tube próximo ao seat tube;
 25. Vector Line conforme geometria v1.1 definida e Side Profile Master aprovado;
-26. pequeno accent lime no garfo;
+26. slashes lime bilaterais/simétricos nas faces externas do garfo, visíveis conforme o ângulo da câmera;
 27. uso mínimo de Velocity Lime;
 28. exatamente um Velocity Mark na parte inferior de cada aro;
 29. canote aero;
@@ -423,6 +431,7 @@ Não aceitar assets em que a Aero Vector apresente:
 - Velocity Marks duplicados nas rodas;
 - logo ou mark adicional no head tube;
 - lime adicionado aos stays;
+- accents lime extras além da Vector Line, `VECTOR` e do padrão bilateral oficial do garfo;
 - elementos futuristas sem função mecânica.
 
 ---
@@ -464,9 +473,7 @@ Ordem de produção:
 
 ### Master rule
 
-O **Side Profile Master PNG aprovado** é referência visual obrigatória adicional a esta Vehicle Bible:
-
-`assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`
+Os Master PNGs aprovados são referências visuais obrigatórias adicionais a esta Vehicle Bible.
 
 Para novas gerações de Master Assets, fornecer sempre que tecnicamente possível:
 
@@ -534,11 +541,11 @@ Ao criar novos prompts para a Aero Vector:
 - instruir a preservar exatamente o frame e os componentes dos Master Assets;
 - separar claramente o que pode variar do que é invariável;
 - não pedir à IA para “reinterpretar”, “redesign”, “improve the frame” ou criar uma nova versão;
-- usar o Side Profile Master PNG como input visual direto quando a ferramenta permitir;
+- usar os Master PNGs aprovados como inputs visuais diretos quando a ferramenta permitir;
 - se a ferramenta não puder receber a referência visual diretamente para uma nova vista Master, interromper a geração em vez de substituir a referência por descrição textual;
 - pedir ausência de logos de terceiros;
 - pedir fidelidade à logo oficial em vez de gerar lettering livre;
-- validar pedal, Vector Line, wheel marks e ausência de grafismos extras antes de propor aprovação.
+- validar pedal, Vector Line, wheel marks, padrão bilateral do garfo e ausência de grafismos extras antes de propor aprovação.
 
 ---
 
@@ -559,26 +566,36 @@ Alinha deliberadamente a Vehicle Bible ao **Side Profile Master aprovado** sem r
 - Side Profile Master PNG promovido a referência visual direta obrigatória para novos Masters sempre que tecnicamente possível;
 - geração text-only de novas vistas não é suficiente para aprovação como Master Asset.
 
+### `v1.2`
+
+Formaliza o comportamento tridimensional do accent lime do garfo após validação da Front View:
+
+- o slash do garfo passa a ser explicitamente **bilateral/simétrico**, um em cada face externa das lâminas;
+- vistas laterais e 3/4 podem mostrar apenas um deles por oclusão/perspectiva;
+- vista frontal pode mostrar ambos quando fisicamente visíveis;
+- a presença dos dois slashes não autoriza novos accents lime adicionais;
+- permanece proibido qualquer Velocity Mark ou logo no head tube.
+
 Mudanças futuras que alterem significativamente silhueta, identidade ou conceito exigem uma versão maior (`v2.0`).
 
 ---
 
 ## 24. Current Status
 
-**Vehicle Bible 01 — Velocity Aero Vector v1.1: OFFICIAL / FROZEN CURRENT BASELINE**
+**Vehicle Bible 01 — Velocity Aero Vector v1.2: OFFICIAL / FROZEN CURRENT BASELINE**
 
-Master aprovado:
+Masters oficiais já registrados no repositório:
 
-> **Velocity Aero Vector — Side Profile Master**
+1. **Side Profile Master** — `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`
+2. **Front 3/4 Master** — `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png`
+3. **Rear 3/4 Master** — `assets/bikes/aero/vector/master/aero-vector-rear-3-4-master.png`
 
-Arquivo oficial:
+A **Front View Master** foi aprovada visualmente na revisão atual e aguarda apenas o PNG source ser salvo no repositório para registro documental definitivo.
 
-`assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`
+Arquivo previsto:
 
-Próxima etapa oficial:
-
-> **Gerar e aprovar o Velocity Aero Vector — Front 3/4 Master usando o Side Profile Master PNG como referência visual direta.**
+`assets/bikes/aero/vector/master/aero-vector-front-view-master.png`
 
 Prompt correspondente:
 
-`docs/prompts/aero-vector-front-3-4-master.md`
+`docs/prompts/aero-vector-front-view-master.md`
