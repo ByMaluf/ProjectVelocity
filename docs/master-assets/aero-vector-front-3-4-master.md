@@ -56,7 +56,7 @@ A imagem aprovada confirma, em perspectiva Front 3/4:
 - logo Velocity tonal no down tube;
 - `VECTOR` pequeno em Velocity Lime no top tube;
 - Vector Line percorrendo o top tube e contornando a transição frontal;
-- um único slash lime no garfo;
+- um slash lime visível na face externa exposta do garfo, compatível com o padrão físico bilateral/simétrico formalizado na Vehicle Bible v1.2;
 - exatamente um Velocity Mark na parte inferior de cada aro;
 - ausência de logo no head tube;
 - ausência de lime nos stays;
