@@ -38,6 +38,21 @@ Documentação correspondente:
 - `docs/master-assets/aero-vector-front-3-4-master.md`
 - `docs/prompts/aero-vector-front-3-4-master.md`
 
+## Rear 3/4 Master
+
+### Source / Master original
+
+`aero-vector-rear-3-4-master.png`
+
+Este PNG original em resolução máxima é a **fonte visual oficial** da Aero Vector para a vista Rear 3/4.
+
+O asset foi aprovado em 2026-10-05 após validação contra os Masters anteriores e correção da tentativa que introduzia lime indevido no seat stay.
+
+Documentação correspondente:
+
+- `docs/master-assets/aero-vector-rear-3-4-master.md`
+- `docs/prompts/aero-vector-rear-3-4-master.md`
+
 ## Regra de consistência
 
 Novos masters devem representar a **mesma bicicleta física**, sem reinterpretar quadro, componentes, materiais, branding ou proporções.
@@ -46,6 +61,7 @@ Para futuras gerações, usar como referências visuais diretas, sempre que o â
 
 1. `aero-vector-side-profile-master.png`
 2. `aero-vector-front-3-4-master.png`
+3. `aero-vector-rear-3-4-master.png`
 
 Os PNGs aprovados têm prioridade visual sobre descrições abstratas quando um detalhe já estiver resolvido nos Masters.
 
