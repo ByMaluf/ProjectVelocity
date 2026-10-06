@@ -1,8 +1,9 @@
 # Prompt Master — Velocity Aero Vector — Cockpit Detail Master
 
-**Status:** Ready for fresh Master generation with approved visual references  
+**Status:** Completed / Official Master approved and committed  
 **Revision:** 3 — branded fresh-generation workflow  
 **Depends on:** `docs/vehicle-bibles/aero-vector.md`  
+**Official result:** `assets/bikes/aero/vector/master/aero-vector-cockpit-detail-master.png`  
 **Primary visual reference:** `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png`  
 **Validation references:**  
 - `assets/bikes/aero/vector/master/aero-vector-front-view-master.png`  
@@ -14,74 +15,68 @@
 
 ## Strategy — Revision 3
 
-The user explicitly rejected the deterministic-crop workflow as the final Cockpit Detail strategy. The Cockpit Detail Master must now be generated as a **new image from scratch**, but it must depict the same existing Velocity Aero Vector defined by the Vehicle Bible and approved Masters.
+The user explicitly rejected the deterministic-crop workflow as the final Cockpit Detail strategy. The approved Cockpit Detail was therefore produced as a newly composed image of the same existing Velocity Aero Vector, using the Vehicle Bible and approved Masters as authority.
 
-Fresh generation is allowed only if it remains visually faithful to the approved physical product. The approved Front 3/4 Master is the main visual reference for cockpit geometry; the Front View Master validates frontal width and symmetry; the Frame Detail Master validates front-frame material/branding behavior; the Side Profile Master validates the overall identity and official graphics.
+The approved Front 3/4 Master remained the main reference for cockpit geometry, the Front View Master for frontal width/symmetry, the Frame Detail Master for front-frame/material behavior, and the Side Profile Master for overall identity and graphics.
 
-Do not use any rejected Cockpit Detail attempt as the physical source of truth.
+Rejected Cockpit Detail attempts are not product authority.
 
 ---
 
 ## Objective
 
-Create the sixth official Master Asset of the **Velocity Aero Vector**: a premium technical close-up of the integrated cockpit that also preserves enough of the bicycle's branded frame to confirm unmistakable product identity.
+Create the sixth official Master Asset of the **Velocity Aero Vector**: a premium technical close-up of the integrated cockpit that preserves enough branded frame context to identify the model unmistakably.
 
-The image must clearly document:
+The image must document:
 
 - one-piece integrated aero drop bar + stem architecture;
 - low, compact cockpit profile;
-- both hoods/levers and both drops;
+- both hoods/levers and both drops where composition permits;
 - hidden cable routing;
 - cockpit-to-head-tube integration;
 - Carbon Graphite / black material treatment;
 - brand-neutral controls with no third-party text;
-- the official tonal `VELOCITY` wordmark on the down tube;
-- the small Velocity Lime `VECTOR` model name on the top tube near the seat-tube region;
-- the official Vector Line geometry where naturally visible.
+- tonal `VELOCITY` wordmark on the down tube;
+- small Velocity Lime `VECTOR` model name on the top tube;
+- official Vector Line behavior where visible.
 
-The cockpit remains the main subject, but branding must not be omitted.
+The cockpit is the primary subject.
 
 ---
 
 ## Composition lock
 
-Generate a **front-three-quarter technical product close-up** compatible with the approved Front 3/4 Master.
+Use a front-three-quarter technical product close-up compatible with the approved Aero Vector family.
 
-The camera may be newly composed, but it must preserve the same product proportions and physical identity.
-
-Required framing:
+Required visual intent:
 
 - cockpit dominates the image;
-- complete integrated center/stem section visible;
-- both hoods/levers visible;
-- enough of both drops visible to validate curvature and reach;
+- integrated center/stem section readable;
+- hoods/levers and drop geometry remain mechanically plausible;
 - head tube/headset junction visible;
-- enough top tube extending rearward to include the small lime `VECTOR` identifier near the seat-tube region;
-- enough down tube visible to show the **complete official `VELOCITY` wordmark**, not a cropped fragment;
-- a restrained amount of fork/front wheel for orientation;
-- frame and wheel remain secondary to the cockpit.
-
-Do not crop away either `VECTOR` or the `VELOCITY` wordmark.
+- enough top tube visible for the small `VECTOR` identifier;
+- enough down tube visible for the tonal `VELOCITY` application;
+- restrained fork/front-wheel context only;
+- dark neutral graphite studio;
+- tighter zoom is acceptable when it improves Cockpit Detail readability without changing product identity.
 
 ---
 
 ## Cockpit geometry lock
 
-The cockpit must match the approved Aero Vector identity:
+The cockpit must preserve:
 
 - aero drop bar;
 - **one-piece / fully integrated bar + stem**;
-- stem visually continuous with the handlebar center section;
-- no clamp-style conventional stem/bar joint;
-- low, clean profile;
-- source-like road width;
-- source-like compact drop curvature and reach;
+- visually continuous stem/bar architecture;
+- low, clean road profile;
+- compact road drop geometry;
 - no exaggerated gravel flare;
 - no clip-on extensions;
 - no flat-bar elements;
 - no exposed brake hoses or shift wires.
 
-The cockpit must look engineered as part of the bicycle, not like a generic aftermarket component.
+Reject any conventional clamp-style separate stem/bar appearance.
 
 ---
 
@@ -89,48 +84,32 @@ The cockpit must look engineered as part of the bicycle, not like a generic afte
 
 - premium road hydraulic/electronic control shape;
 - dark / black / Carbon Graphite;
-- mechanically plausible left/right controls;
+- mechanically plausible controls;
 - no duplicated controls;
 - no real-brand text or marks.
 
-Forbidden text includes `Shimano`, `SRAM`, `Campagnolo`, `Dura-Ace`, `Ultegra` and all other real component branding.
+Forbidden includes `Shimano`, `SRAM`, `Campagnolo`, `Dura-Ace`, `Ultegra` and any other real component branding.
 
 ---
 
-## Branding lock — rejection critical
+## Branding lock
 
 ### VELOCITY wordmark
 
-The down-tube branding is mandatory in this composition.
-
-Requirements:
-
-- show the **complete `VELOCITY` wordmark** on the down tube;
-- use the custom geometry defined by `assets/brand/velocity-logo.svg` as the visual authority;
-- longitudinal application following the down-tube axis;
-- graphite gloss over Carbon Graphite matte;
-- low contrast but clearly legible;
-- never substitute generic italic/racing typography;
-- never render it white, silver or lime;
-- never crop or omit it.
-
-A malformed, partial, missing or generic `VELOCITY` wordmark is automatic rejection.
+- down-tube application;
+- custom Velocity geometry should follow `assets/brand/velocity-logo.svg` as authority;
+- longitudinal placement along the down tube;
+- **graphite gloss / dark tonal treatment over Carbon Graphite matte**;
+- low contrast, not bright white/silver/lime;
+- no generic racing-font substitution.
 
 ### VECTOR model name
-
-The model identifier is also mandatory in this composition.
-
-Requirements:
 
 - uppercase `VECTOR`;
 - small technical identifier;
 - Velocity Lime `#D7FB04`;
-- positioned on the top tube near the seat-tube / rear-half region;
-- not near the head tube;
-- not enlarged or centered;
-- clearly visible but secondary.
-
-Missing or misplaced `VECTOR` is automatic rejection.
+- on the top tube near the seat-tube / rear-half region;
+- secondary to the cockpit.
 
 ### Cockpit / head tube branding
 
@@ -143,19 +122,17 @@ Missing or misplaced `VECTOR` is automatic rejection.
 
 ## Vector Line lock
 
-Preserve the official Vector Line identity from the Vehicle Bible and approved Masters:
+Preserve the official Vector Line identity:
 
 - one extremely thin Velocity Lime line;
 - begins around the middle/front half of the top tube;
-- runs forward toward the head tube;
-- bends tightly around the front-frame transition;
-- descends only a short distance near the upper down-tube/head-tube transition;
+- runs toward the head tube;
+- bends around the front-frame transition;
+- descends only a short upper-down-tube/head-tube segment;
 - terminates there;
 - no long descent down the down tube;
 - no line on stays;
 - no glow or duplicate stripe.
-
-Do not turn it into a thick neon band.
 
 ---
 
@@ -163,12 +140,12 @@ Do not turn it into a thick neon band.
 
 If visible:
 
-- preserve the approved aero fork proportions;
-- fork base Carbon Graphite;
-- only the approved small lime fork slash where physically visible;
-- slash must stay compact, not become a large panel;
-- front wheel remains a 700c / ~55 mm deep carbon aero wheel with black hub/spokes and slick tire;
-- no wheel graphics that are not already part of the approved identity.
+- approved aero fork proportions;
+- Carbon Graphite base;
+- compact approved lime fork slash only;
+- no large lime panel;
+- front wheel remains road 700c with ~55 mm deep carbon rim, slick tire, black hub/spokes;
+- no new wheel branding or third-party text.
 
 ---
 
@@ -178,9 +155,8 @@ If visible:
 - matte/satin dominant;
 - restrained graphite-gloss highlights;
 - subtle carbon material reading;
-- no loud checkerboard weave;
-- no chrome or metallic-paint redesign;
-- black/dark bar tape with realistic texture.
+- black/dark bar tape;
+- no loud weave, chrome or metallic-paint redesign.
 
 ---
 
@@ -188,70 +164,44 @@ If visible:
 
 - dark neutral graphite studio;
 - controlled premium product lighting;
-- technical/catalog feel rather than campaign drama;
-- no rider or hands;
+- technical/catalog feel;
+- no rider/hands;
 - no props;
 - no outdoor environment;
-- no smoke, rain or motion blur;
-- depth of field sufficient to keep cockpit, `VECTOR` and `VELOCITY` readable.
+- no smoke, rain or motion blur.
 
 ---
 
 ## Rejected attempts — lessons retained
 
-### Attempt 01 — rejected
+### Attempt 01
 
-- separate conventional stem/bar appearance;
-- real `ULTEGRA` branding;
-- cockpit geometry drift;
-- altered Vector Line;
-- oversized fork accent.
+Rejected for conventional separate stem/bar appearance, `ULTEGRA` branding, cockpit geometry drift, altered Vector Line and oversized fork accent.
 
-### Attempt 02 — rejected
+### Attempt 02
 
-- better identity, but subtle wordmark defect;
-- camera/perspective drift from the source.
+Rejected for subtle wordmark defect and camera/perspective drift.
 
-### Deterministic crop workflow — rejected as final strategy
+### Deterministic crop workflow
 
-The user explicitly requested that Cockpit Detail be generated as a new image rather than merely cropping an existing Master.
+Rejected by the user as the final concept because it did not satisfy the desired standalone Cockpit Detail image.
 
-### Fresh-generation candidate — incomplete
+### Later fresh-generation iterations
 
-The latest fresh-generation candidate was structurally more consistent, but omitted two mandatory identity elements:
-
-- official `VELOCITY` wordmark on the down tube;
-- small lime `VECTOR` model identifier on the top tube.
-
-Revision 3 makes both elements mandatory and rejection-critical.
+Further iterations corrected missing branding and the down-tube wordmark treatment. The final approved version used a tighter crop/zoom, which the user explicitly accepted as suitable for the Cockpit Detail role.
 
 ---
 
-## Generation instruction
+## Approved outcome
 
-> Generate a new Cockpit Detail Master of the existing Velocity Aero Vector from scratch, using the approved Aero Vector Masters and Vehicle Bible as product authority. Create a front-three-quarter technical close-up in the dark graphite studio. The exact same Aero Vector identity must be preserved: low compact one-piece integrated aero drop bar and stem, both dark brand-neutral hoods/levers, realistic black bar tape, fully hidden routing, compact plain Carbon Graphite head tube, approved front-frame proportions, subtle material finish, and no third-party branding. Compose slightly wider than a pure handlebar macro so the cockpit remains dominant while the branded frame remains identifiable: the complete custom `VELOCITY` wordmark must be visible longitudinally on the down tube in low-contrast graphite gloss, and the small uppercase Velocity Lime `VECTOR` identifier must be visible on the top tube near the seat-tube/rear-half region. Preserve the official thin Vector Line: begin around the middle/front half of the top tube, run forward to the head tube, bend tightly around the front transition, descend only a short upper-down-tube segment, then terminate. Do not add a head-tube mark, cockpit logo, third-party text, external cables, conventional separate stem/bar architecture, oversized fork graphics or new lime decorations. This is the same approved Aero Vector, photographed closer around its cockpit — not a redesign.
+Official source:
 
----
+`assets/bikes/aero/vector/master/aero-vector-cockpit-detail-master.png`
 
-## Validation checklist
+Repository blob SHA:
 
-Approve only if all are true:
+`a406aee070212cb0afbe5ab08fb216f95a2bebf1`
 
-- [ ] same Velocity Aero Vector identity as approved Masters;
-- [ ] cockpit is the visual subject;
-- [ ] true one-piece integrated bar/stem architecture;
-- [ ] both hoods/levers visible and mechanically plausible;
-- [ ] compact road drop shape with no gravel flare;
-- [ ] no external cables or hoses;
-- [ ] head tube remains plain and unbranded;
-- [ ] no third-party text or logos;
-- [ ] complete official-style `VELOCITY` wordmark visible on down tube;
-- [ ] `VELOCITY` is tonal graphite gloss, not white/lime/silver;
-- [ ] small lime `VECTOR` visible near seat-tube/rear-half of top tube;
-- [ ] Vector Line path is thin and correct;
-- [ ] fork accent remains small if visible;
-- [ ] Carbon Graphite material remains matte/satin dominant;
-- [ ] studio remains neutral and technical;
-- [ ] no new product geometry or branding is invented.
+The approved image passed user validation for overall Aero Vector consistency, cockpit integration, `VECTOR`, Vector Line, tonal `VELOCITY` treatment and the closer cockpit-focused composition.
 
-Any missing/malformed `VELOCITY`, missing/misplaced `VECTOR`, cockpit reconstruction drift, third-party branding or exposed routing requires rejection.
+**Cockpit Detail Master: APPROVED / OFFICIAL**
