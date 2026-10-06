@@ -60,7 +60,7 @@ A imagem aprovada confirma, em perspectiva Rear 3/4:
 - logo Velocity tonal no down tube;
 - `VECTOR` pequeno em Velocity Lime no top tube;
 - Vector Line preservada conforme v1.1;
-- um único slash lime no garfo;
+- um slash lime visível na face externa exposta do garfo quando o ângulo permite, compatível com o padrão físico bilateral/simétrico formalizado na Vehicle Bible v1.2;
 - ausência de lime nos seat stays e chain stays;
 - ausência de logo no head tube;
 - ausência de branding real de terceiros;
