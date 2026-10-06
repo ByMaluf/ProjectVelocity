@@ -1,7 +1,7 @@
 # Prompt Master — Velocity Aero Vector — Front 3/4 Master
 
 **Status:** Ready for direct-reference generation  
-**Revision:** 3 — strict visual reference lock  
+**Revision:** 4 — direct image input enforced + visually audited against approved master  
 **Depends on:** `docs/vehicle-bibles/aero-vector.md`  
 **Primary visual reference:** `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`  
 **Optimized derivative:** `assets/bikes/aero/vector/master/aero-vector-side-profile-master.webp`  
@@ -12,15 +12,15 @@
 
 ## Non-negotiable generation mode
 
-The approved PNG Side Profile Master must be supplied to the image model as a **direct image reference / image-to-image input**.
+The approved PNG Side Profile Master must be supplied to the image model as a **DIRECT image input / image-to-image reference**.
 
-Do **not** generate this asset from text alone.
+**Text-only generation is invalid for this asset.**
 
-Do **not** treat the Side Profile Master as loose inspiration.
+The approved PNG is not inspiration. It is the exact physical product to preserve.
 
-The task is to render the **same physical bicycle from another camera angle**, not to design another bicycle in the same style.
+The task is only to change the camera viewpoint from drive-side profile to restrained front three-quarter drive-side.
 
-If the generation tool cannot receive the approved PNG as a direct visual input, do not generate the asset.
+If the generation tool cannot receive the approved PNG as a direct image input, do not generate the asset.
 
 ---
 
@@ -28,9 +28,9 @@ If the generation tool cannot receive the approved PNG as a direct visual input,
 
 Create the second official master asset of the Velocity Aero Vector: a controlled **Front 3/4 drive-side view** of the exact bicycle shown in the approved Side Profile Master.
 
-The only intended structural change is camera viewpoint.
+The intended change is camera position only.
 
-Do not redesign, restyle, reinterpret, simplify, embellish, or substitute any visible product feature.
+Do not redesign, restyle, reinterpret, simplify, embellish, substitute, or add visible product features.
 
 ---
 
@@ -43,34 +43,36 @@ The generation must obey, in this order:
 3. `assets/brand/velocity-logo.svg` — official wordmark geometry;
 4. `assets/brand/velocity-mark.svg` — official standalone mark geometry.
 
-For any visible product detail already resolved in the approved PNG, the PNG is authoritative.
+For every product detail already visible in the PNG, the PNG is authoritative.
 
 ---
 
-## Exact visible identity taken from the approved master
+## Pixel-audited identity from the approved master
 
-The following features are directly visible in the approved source image and must remain the same product:
+These details were re-checked directly against the approved PNG and must be preserved.
 
 ### Frame
 
 - low, long aero road-bike silhouette;
-- near-horizontal top tube;
+- near-horizontal, slim top tube;
 - deep aerodynamic down tube;
-- short integrated head-tube region;
+- compact integrated head-tube transition;
 - aero seat tube close to the rear wheel;
-- dropped seat stays attaching low on the seat-tube area;
+- clearly dropped seat stays joining low on the seat-tube region;
 - compact dark chain stays;
-- monocoque carbon appearance with smooth joints;
+- smooth monocoque carbon construction;
+- no frame openings, vents or decorative cut-outs;
 - no exposed cables;
-- no suspension;
-- no frame openings or decorative cut-outs beyond what exists in the source.
+- no suspension.
 
 ### Cockpit
 
-- one-piece integrated aero drop-bar cockpit;
-- same stem length and visual proportions as the source;
-- no external cables or hoses;
-- no new cockpit logos or graphics.
+- compact one-piece integrated aero drop-bar cockpit;
+- short integrated stem proportion matching the approved source;
+- narrow performance-road appearance;
+- black bar tape;
+- no external hoses or cables;
+- no cockpit logos.
 
 ### Wheels and tires
 
@@ -78,10 +80,11 @@ The following features are directly visible in the approved source image and mus
 - deep carbon rims, approximately 55 mm;
 - slick black road tires around 28 mm visual width;
 - black hubs and spokes;
-- exactly **one small Velocity Mark per wheel**, positioned low on the rim in the approved source;
-- no extra rim logos;
-- no tire lettering;
-- no duplicated Velocity Marks.
+- exactly **one official Velocity Mark per wheel**, located at the bottom of the rim around the 6 o'clock position;
+- the approved rim mark reads visually as a light/white `V` with a small Velocity Lime triangular accent/notch;
+- no second mark on either wheel;
+- no large rim decals;
+- no tire lettering.
 
 ### Drivetrain and pedal
 
@@ -89,80 +92,85 @@ The following features are directly visible in the approved source image and mus
 - two front chainrings;
 - road cassette;
 - rear derailleur;
-- chain routing consistent with the approved source;
-- crankset dark and brand-neutral;
-- **drive-side road pedal is mandatory and must remain visibly attached to the crank**, matching the source;
+- front derailleur present as in the source;
+- mechanically coherent chain routing;
+- dark brand-neutral crankset;
+- **drive-side pedal is mandatory, black, visibly attached to the crank and clearly present in the final image**;
+- the approved source visibly shows the pedal near the forward/right crank position;
 - do not omit the pedal;
 - do not add Shimano, SRAM, Campagnolo, Ultegra, Dura-Ace or any other third-party branding.
 
 ### Brakes
 
 - hydraulic disc brakes;
-- realistic rotors and calipers;
+- realistic silver/dark rotors and dark calipers;
 - no rim brakes.
 
 ### Finish
 
 - Carbon Graphite, nearly black;
-- matte/satin dominant finish;
-- subtle graphite-gloss tonal variation;
+- matte/satin dominant;
+- subtle graphite-gloss tonal highlights;
 - restrained carbon texture;
-- no metallic paint, chrome, colored frame panels, or excessive gloss.
+- no metallic paint;
+- no chrome frame panels;
+- no excessive gloss.
 
 ---
 
 ## Exact branding and graphics lock
 
-The approved Side Profile Master contains a restrained branding system. Preserve it exactly.
-
 ### Down-tube wordmark
 
-- one complete Velocity wordmark on the down tube;
+- one complete official Velocity wordmark on the down tube;
+- exact official logo geometry, including the custom central mark/letter construction;
 - tonal near-black / graphite-gloss treatment;
 - low contrast against the Carbon Graphite frame;
 - same physical scale and placement as the approved source;
+- fully contained on the down tube;
 - no second wordmark anywhere else;
-- do not replace it with generic text;
-- do not alter its geometry;
-- do not create extra graphic shapes around it.
+- never replace it with generic typed `VELOCITY`;
+- never redraw or approximate the letters.
 
 ### VECTOR marking
 
-- small `VECTOR` marking on the top tube, near the seat-tube side;
+- small `VECTOR` marking on the top tube, toward the seat-tube/rear half;
 - Velocity Lime;
-- same scale and restrained placement as the approved source;
+- uppercase with restrained letter spacing;
+- same scale and physical placement as the approved source;
 - no additional model text.
 
 ### Vector Line
 
-The approved source has one specific lime signature line:
+The source has one specific lime signature line:
 
-- begins along the forward half of the upper/top-tube region;
-- continues toward the head-tube junction;
-- curves around the front frame transition;
-- descends only a short distance along the upper down-tube region;
-- thin and clean;
+- starts around the middle/forward half of the upper top-tube area;
+- runs forward as a thin lime line toward the head-tube region;
+- bends sharply around the front frame transition;
+- descends only a short distance along the upper down-tube/head-tube transition;
+- terminates there;
 - no glow;
 - no arrowhead;
-- no extra lime stripe on chain stays or seat stays;
-- do not extend the line through the whole frame.
+- no lime stripe on seat stays;
+- no lime stripe on chain stays;
+- no continuation through the lower frame.
 
 ### Fork accent
 
-- exactly one small lime slash on the fork blade;
+- exactly one small diagonal Velocity Lime slash on the visible fork blade;
 - no Velocity Mark on the fork;
 - no head-tube logo;
-- no additional lime details on the fork.
+- no second fork graphic.
 
 ### Forbidden graphics
 
 Do not add:
 
 - head-tube Velocity Mark;
-- lime V on the frame;
+- lime `V` on the frame;
 - lime graphics on seat stays;
 - lime graphics on chain stays;
-- multiple wheel marks;
+- duplicate wheel marks;
 - large rim decals;
 - extra text;
 - third-party logos.
@@ -171,33 +179,35 @@ Do not add:
 
 ## Camera — Front 3/4
 
-Use a conservative front three-quarter drive-side angle that minimizes invention and keeps the approved product highly recognizable.
+Use a conservative angle to preserve recognizability and minimize reconstruction.
 
-- rotate the camera approximately **25° to 30° away from the approved drive-side profile toward the front**;
-- front wheel is slightly closer to camera than rear wheel;
+- rotate the camera approximately **20° to 25° toward the front from the approved drive-side profile**;
+- keep the bike close to the original side-profile reading;
+- front wheel only moderately closer to camera than rear wheel;
 - drivetrain remains clearly visible;
-- handlebar and front wheel remain almost aligned with the frame;
-- steering angle neutral or minimal;
+- handlebar and front wheel nearly aligned with the frame;
+- steering neutral or minimal;
 - camera height around the center of the frame;
+- standard product-photography perspective;
 - no ultra-wide lens;
-- no exaggerated perspective;
 - no dramatic low-angle hero shot;
+- no excessive foreshortening;
 - entire bicycle visible with comfortable margins;
-- no cropping of wheels, saddle, handlebar, crank or pedal.
+- no cropping of wheels, saddle, cockpit, crank or pedal.
 
-The geometry must read as the approved Side Profile Master rotated in space.
+The geometry must read as the approved bicycle rotated in space, not a newly designed bicycle.
 
 ---
 
 ## Studio and lighting
 
-Match the approved catalog-style environment:
+Match the approved source:
 
-- neutral dark graphite studio;
-- subtle floor;
+- neutral dark graphite studio backdrop;
+- subtle neutral floor;
 - natural contact shadow;
-- controlled premium product lighting;
-- enough edge light to reveal the 3D volume of the approved frame;
+- controlled premium catalog lighting;
+- soft edge highlights revealing the approved frame volume;
 - no outdoor scene;
 - no rider;
 - no props;
@@ -208,35 +218,37 @@ Match the approved catalog-style environment:
 
 ---
 
-## Mechanical and identity rejection rules
+## Immediate rejection rules
 
-Reject the result immediately if any of the following occurs:
+Reject immediately if any of these occurs:
 
-- frame silhouette or tube proportions differ materially from the approved PNG;
+- frame silhouette or tube proportions materially differ from the approved PNG;
+- top tube becomes thicker/deeper than the source;
 - seat-stay attachment changes;
 - fork profile changes;
 - cockpit geometry changes;
 - pedal is missing;
-- crank/drivetrain layout is changed;
+- drivetrain becomes mechanically different;
 - third-party branding appears;
 - external cables appear;
-- wheel depth changes;
+- wheel depth changes materially;
 - tire category changes;
 - extra lime accents appear;
-- head-tube mark appears;
-- wheel marks are duplicated;
-- Velocity wordmark is replaced by approximate typography;
-- VECTOR placement changes substantially;
-- Vector Line is moved, extended or redesigned;
-- extra frame graphics appear;
-- any component is duplicated or mechanically impossible;
+- a head-tube mark appears;
+- wheel marks are duplicated or moved away from the lower rim position;
+- rim mark loses the approved white/light `V` + lime accent character;
+- Velocity wordmark becomes approximate typography;
+- VECTOR position changes substantially;
+- Vector Line is moved, extended, simplified into a generic stripe, or redesigned;
+- lime appears on seat stays or chain stays;
+- any component is duplicated or omitted;
 - the result looks like a different bicycle model.
 
 ---
 
 ## Generation instruction
 
-> Using the approved `aero-vector-side-profile-master.png` as a DIRECT image reference, render the exact same physical Velocity Aero Vector from a restrained front three-quarter drive-side camera angle, approximately 25–30 degrees toward the front from the approved side profile. Preserve the exact frame silhouette, tube proportions, dropped seat stays, fork profile, integrated cockpit, 55 mm deep wheels, slick road tires, 2x12 drivetrain, disc brakes, visible drive-side pedal, Carbon Graphite finish, restrained lime Vector Line, small lime VECTOR marking, one lime fork slash, one small Velocity Mark low on each rim, and the single tonal official Velocity wordmark on the down tube. Do not redesign any part of the bicycle. Do not add head-tube marks, extra lime graphics, extra wheel logos, text, third-party branding, or decorative details. The result must look like a second catalog photograph of the exact bicycle in the approved source image, with only the camera viewpoint changed.
+> Use the approved `aero-vector-side-profile-master.png` as a DIRECT visual input. Transform that exact physical bicycle into a restrained front three-quarter drive-side catalog view, rotating the camera only about 20–25 degrees toward the front. Preserve the same frame silhouette and every visible design decision from the source: slim near-horizontal top tube, deep down tube, dropped seat stays, exact fork profile, compact integrated cockpit, 55 mm deep carbon wheels, slick road tires, electronic 2x12 drivetrain, disc brakes, and the clearly visible black drive-side pedal. Preserve the exact restrained branding: one tonal official Velocity wordmark on the down tube using its real geometry, small lime VECTOR on the rear half of the top tube, the exact lime Vector Line that runs forward on the top tube and bends briefly down around the front frame transition, one small lime slash on the fork, and exactly one small official rim mark at the bottom of each wheel with the approved light/white V plus lime accent. Do not create head-tube logos, extra V marks, extra lime stripes, text, third-party branding, decorative graphics, or alternative frame geometry. The result must look like the same approved bicycle photographed from a slightly different camera position — not a new bicycle inspired by it.
 
 ---
 
@@ -246,24 +258,25 @@ Approve only if all are true:
 
 - [ ] unmistakably the same physical bicycle as the approved Side Profile Master;
 - [ ] frame geometry and proportions match;
+- [ ] slim top tube matches;
 - [ ] dropped seat stays match;
 - [ ] cockpit matches;
 - [ ] fork matches;
 - [ ] 55 mm wheel character is preserved;
 - [ ] drivetrain remains 2x12;
 - [ ] drive-side pedal is present and attached;
-- [ ] disc brakes are mechanically plausible;
+- [ ] disc brakes are plausible;
 - [ ] no third-party branding exists;
 - [ ] no exposed cables exist;
-- [ ] down-tube wordmark is the only complete Velocity wordmark;
-- [ ] VECTOR remains small and lime on the top tube;
-- [ ] Vector Line follows the approved physical placement;
-- [ ] only one small lime slash exists on the fork;
-- [ ] exactly one small Velocity Mark appears on each rim;
+- [ ] down-tube wordmark uses the official geometry;
+- [ ] VECTOR remains small and lime on the rear half of the top tube;
+- [ ] Vector Line follows the exact approved physical path;
+- [ ] only one lime slash exists on the fork;
+- [ ] exactly one official mark appears at the bottom of each rim;
 - [ ] no head-tube logo or extra V marks exist;
-- [ ] no extra lime graphics exist on stays or other components;
+- [ ] no extra lime graphics exist on stays or drivetrain;
 - [ ] entire bicycle is visible;
 - [ ] no component is duplicated, omitted or deformed;
-- [ ] studio treatment remains neutral and product-focused.
+- [ ] studio remains neutral and consistent with the approved source.
 
-Any failure requires rejection and regeneration before the asset can become a Master.
+Any failure requires rejection and regeneration before this asset can become a Master.
