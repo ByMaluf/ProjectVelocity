@@ -1,179 +1,211 @@
 # Preflight Audit — Velocity Aero Vector — Cockpit Detail Master
 
-**Status:** Ready for deterministic approved-source crop  
+**Status:** Ready for fresh generation / Revision 3  
 **Date:** 2026-10-06  
-**Workflow:** Revision 2 — exact source-pixel and camera preservation
+**Workflow:** branded fresh-generation validation
 
 ## Authoritative inputs
 
-1. `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png` — mandatory source image
-2. `assets/bikes/aero/vector/master/aero-vector-front-view-master.png` — frontal width/symmetry validation
-3. `assets/bikes/aero/vector/master/aero-vector-frame-detail-master.png` — material/front-frame validation
-4. `docs/vehicle-bibles/aero-vector.md`
-5. `docs/prompts/aero-vector-cockpit-detail-master.md`
+1. `docs/vehicle-bibles/aero-vector.md`
+2. `docs/prompts/aero-vector-cockpit-detail-master.md`
+3. `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png` — primary visual identity reference
+4. `assets/bikes/aero/vector/master/aero-vector-front-view-master.png` — frontal width/symmetry validation
+5. `assets/bikes/aero/vector/master/aero-vector-frame-detail-master.png` — front-frame/material/branding validation
+6. `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png` — identity/branding validation
+7. `assets/brand/velocity-logo.svg` — official wordmark geometry authority
 
 ## Strategy gate
 
-The Cockpit Detail Master must be derived from the approved Front 3/4 Master without changing the virtual camera or re-rendering the product.
+The user explicitly rejected a deterministic crop as the final Cockpit Detail solution and requested a new image generated from the approved documentation and Masters.
 
-Revision 2 prefers a deterministic crop/zoom because retries 01–02 showed that generative reconstruction introduces unnecessary drift.
+Fresh generation is therefore permitted for Revision 3, but only if the result remains the same physical Velocity Aero Vector rather than a redesign.
 
-Do not:
-
-- generate a new bicycle;
-- reconstruct a generic road cockpit;
-- use a rejected Cockpit Detail image as the physical source;
-- change camera perspective;
-- redraw cockpit, controls, frame graphics or branding.
-
-The source-image gate is satisfied in the current conversation because the approved Front 3/4 Master was supplied as an attached image.
+Rejected Cockpit Detail attempts must not become product authority.
 
 ## Purpose gate
 
-This Master freezes the cockpit as a manufactured component system:
+The image must freeze:
 
-- one-piece integrated aero bar/stem;
-- source width and drop geometry;
-- source hood/lever relationship;
-- bar tape treatment;
-- headset/head-tube integration;
-- hidden routing;
-- Carbon Graphite material behavior;
-- brand-neutral mechanical controls.
+- one-piece integrated aero cockpit architecture;
+- compact road drop geometry;
+- hood/lever relationship;
+- fully hidden cable routing;
+- head-tube/cockpit integration;
+- Carbon Graphite material treatment;
+- brand-neutral controls;
+- the complete tonal `VELOCITY` wordmark on the down tube;
+- small lime `VECTOR` on the top tube near the seat tube;
+- correct Vector Line behavior where visible.
 
 ## Composition gate
 
-Target:
+Required:
 
-- tight crop of the approved Front 3/4 image;
-- cockpit is dominant;
-- complete integrated center/stem section readable;
+- front-three-quarter technical close-up;
+- cockpit clearly dominant;
+- integrated center/stem section readable;
 - both hoods/levers visible;
-- enough of both drops visible to validate geometry;
-- head tube/headset integration visible;
-- frame/wheel context secondary;
-- no awkward partial branding.
+- enough of both drops visible;
+- head tube/headset junction visible;
+- enough top tube to show the small `VECTOR` identifier in its approved rear-half/seat-tube location;
+- enough down tube to show the **complete `VELOCITY` wordmark**;
+- front wheel/fork context secondary;
+- neutral dark studio.
 
-If the down-tube wordmark cannot be shown completely and correctly, exclude it from the crop instead of regenerating it.
+Reject if either `VECTOR` or `VELOCITY` is omitted by the crop.
 
-## Geometry gate
+## Cockpit geometry gate
 
-Must preserve exactly from the approved source:
+Approve only if:
 
-- integrated one-piece stem + drop bar;
-- low compact profile;
-- handlebar width;
-- drop curvature/reach;
-- hood/lever scale and angle;
-- headset/head-tube relationship;
-- fully hidden cable routing.
+- bar + stem read as a true one-piece integrated component;
+- no conventional clamp-style separate stem/bar architecture appears;
+- road cockpit remains low and compact;
+- no exaggerated gravel flare;
+- no clip-on aero extensions;
+- no flat-bar elements;
+- both controls remain mechanically plausible;
+- no duplicated levers/hoods;
+- no external brake hose or shift wire appears.
 
-Reject if any product geometry is redrawn or perspective-shifted.
+## Brand-neutral control gate
 
-## Camera gate
+Forbidden real component text includes:
 
-- camera position must be identical to the approved Front 3/4 Master;
-- no new 3D angle;
-- no perspective reinterpretation;
-- result should be recognizably a direct crop of the source photograph.
+- Shimano;
+- SRAM;
+- Campagnolo;
+- Dura-Ace;
+- Ultegra;
+- any other real manufacturer/model label.
 
-Any camera drift is automatic rejection.
+Cockpit and head tube also remain free of Velocity logos/marks.
 
-## Cable-routing gate
+## VELOCITY wordmark gate — rejection critical
 
-- no brake hose visible;
-- no shift wire visible;
-- no cable loop under/behind the bars;
-- no external cable entry at head tube;
-- no wire invented for realism.
+The down-tube wordmark must:
 
-## Hood / lever gate
+- be completely visible;
+- follow the approved longitudinal down-tube application;
+- use the official custom Velocity geometry as closely as the image-generation system can render, validated against `assets/brand/velocity-logo.svg`;
+- remain graphite gloss over Carbon Graphite matte;
+- remain low contrast but legible;
+- not be white, silver or lime;
+- not be cropped;
+- not be replaced by generic racing/italic typography.
 
-- preserve exact visible source forms;
-- dark premium road hydraulic/electronic appearance;
-- no real-brand text.
+Missing, partial or malformed `VELOCITY` is automatic rejection.
 
-Forbidden text includes `Shimano`, `SRAM`, `Campagnolo`, `Dura-Ace`, `Ultegra` and any other real manufacturer/model label.
+## VECTOR gate — rejection critical
 
-## Branding / graphic gate
+- uppercase `VECTOR`;
+- small;
+- Velocity Lime `#D7FB04`;
+- top tube near seat-tube / rear-half region;
+- visible in the final composition;
+- not moved toward head tube;
+- not enlarged or recolored.
 
-Cockpit and head tube remain unbranded:
+Missing or misplaced `VECTOR` is automatic rejection.
 
-- no Velocity wordmark on bar/stem;
-- no Velocity Mark / V on cockpit/head tube;
-- no lime cockpit graphics;
-- no third-party logos/text.
+## Vector Line gate
 
-Frame graphics retained by the crop must remain source-identical.
+Must remain:
 
-Do not regenerate `VELOCITY`, `VECTOR`, Vector Line or the fork accent.
+- one extremely thin lime line;
+- beginning around middle/front half of top tube;
+- running forward toward head tube;
+- bending tightly around front transition;
+- descending only a short upper-down-tube segment;
+- terminating there;
+- no thick band;
+- no glow;
+- no line on stays;
+- no long descent down down tube.
+
+## Fork / wheel context gate
+
+If visible:
+
+- fork remains Carbon Graphite and aero;
+- only approved small lime slash is allowed on the visible outer fork face;
+- slash must remain compact;
+- no new fork/head-tube logos;
+- front wheel remains deep 55 mm road carbon with slick tire and dark hardware.
 
 ## Material gate
 
-- preserve original source Carbon Graphite / black cockpit;
-- preserve original matte/satin/gloss behavior;
-- preserve original bar tape;
-- preserve original dark studio and lighting;
-- no material reinterpretation.
+- Carbon Graphite nearly black;
+- matte/satin dominant;
+- restrained technical gloss;
+- subtle carbon reading;
+- no dominant checkerboard weave;
+- no chrome/metallic redesign;
+- black bar tape.
 
-## Retry history
+## Studio gate
 
-### Retry 01 — rejected
+- dark neutral graphite studio;
+- controlled technical product lighting;
+- no rider/hands;
+- no props;
+- no smoke/rain/motion blur;
+- enough depth of field to keep cockpit, `VECTOR` and `VELOCITY` readable.
 
-Observed failures:
+## Attempt history
 
-- separate conventional stem/bar appearance;
-- real `ULTEGRA` lettering on levers;
+### Attempt 01 — rejected
+
+- conventional separate stem/bar appearance;
+- `ULTEGRA` branding;
 - cockpit geometry drift;
 - altered Vector Line;
 - oversized fork accent.
 
-### Retry 02 — rejected
+### Attempt 02 — rejected
 
-Identity was substantially closer, but two Master-critical defects remained:
+- substantially closer identity;
+- subtle malformed `VELOCITY` wordmark;
+- camera/perspective drift.
 
-- subtle deformation/reinterpretation of the down-tube `VELOCITY` wordmark;
-- camera/perspective no longer exactly matched the approved Front 3/4 source.
+### Crop workflow — not accepted as final solution
 
-The user explicitly identified both issues. The next result must correct them by avoiding generative product reconstruction entirely.
+The deterministic crop preserved source pixels but did not satisfy the requested standalone Cockpit Detail concept.
 
-## Allowed transformation
+### Latest fresh-generation candidate — incomplete
 
-Preferred:
+Structural consistency improved, but the image omitted:
 
-- deterministic source crop;
-- exact pixel-preserving zoom/resample;
-- high-quality export.
+- official `VELOCITY` wordmark;
+- small `VECTOR` model identifier.
 
-Only if required:
-
-- neutral background extension outside product pixels.
+Revision 3 explicitly makes both mandatory.
 
 ## Automatic rejection
 
 Reject if result contains:
 
-- any camera/perspective drift;
-- newly designed cockpit;
-- different bar/stem proportions;
-- changed hood/lever design;
-- external cables;
-- generic separate stem/bar architecture;
+- separate conventional stem/bar architecture;
+- changed/generic cockpit identity;
+- exposed cables/hoses;
 - third-party branding;
-- regenerated or malformed Velocity lettering;
-- changed Vector Line/fork accent;
-- head-tube branding;
-- new lime graphics;
-- material drift;
-- evidence of product re-render rather than direct crop.
+- missing/malformed/cropped `VELOCITY`;
+- missing/misplaced `VECTOR`;
+- head-tube logo/mark;
+- thick/incorrect Vector Line;
+- oversized/new lime graphics;
+- metallic/glossy material drift;
+- impossible controls;
+- product identity inconsistent with approved Masters.
 
-## Gate before production
+## Gate before invoking Revision 3 generation
 
-- [x] current Cockpit Detail prompt fetched in this working turn;
-- [x] current Cockpit Detail preflight fetched in this working turn;
-- [x] approved Front 3/4 source is present in the current conversation;
-- [x] retry 01 failures recorded;
-- [x] retry 02 camera/wordmark failures recorded;
-- [x] prompt upgraded to Revision 2 before next output;
-- [x] workflow changed to deterministic crop-first;
-- [ ] resulting crop visually validated before approval.
+- [x] current Cockpit Detail prompt fetched;
+- [x] current Cockpit Detail preflight fetched;
+- [x] current Vehicle Bible branding/cockpit/Vector Line rules checked;
+- [x] official Velocity wordmark SVG checked;
+- [x] user override from crop workflow recorded;
+- [x] latest candidate omissions recorded;
+- [x] Cockpit Detail prompt upgraded to Revision 3;
+- [x] `VELOCITY` and `VECTOR` made mandatory/rejection-critical;
+- [ ] generated Revision 3 result visually validated before approval.
