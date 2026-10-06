@@ -53,16 +53,37 @@ Documentação correspondente:
 - `docs/master-assets/aero-vector-rear-3-4-master.md`
 - `docs/prompts/aero-vector-rear-3-4-master.md`
 
+## Front View Master
+
+### Source / Master original
+
+`aero-vector-front-view-master.png`
+
+Este PNG original em resolução máxima é a **fonte visual oficial** da Aero Vector para a vista frontal.
+
+O asset foi aprovado em 2026-10-05 após validação de geometria frontal, cockpit, alinhamento das rodas, ausência de branding de terceiros e consolidação do padrão bilateral/simétrico dos slashes lime do garfo na Vehicle Bible v1.2.
+
+Documentação correspondente:
+
+- `docs/master-assets/aero-vector-front-view-master.md`
+- `docs/prompts/aero-vector-front-view-master.md`
+- `docs/audits/aero-vector-front-view-preflight.md`
+
 ## Regra de consistência
 
 Novos masters devem representar a **mesma bicicleta física**, sem reinterpretar quadro, componentes, materiais, branding ou proporções.
 
-Para futuras gerações, usar como referências visuais diretas, sempre que o ângulo for relevante:
+Para futuras gerações, usar como referências visuais diretas, sempre que o ângulo ou detalhe for relevante:
 
 1. `aero-vector-side-profile-master.png`
 2. `aero-vector-front-3-4-master.png`
 3. `aero-vector-rear-3-4-master.png`
+4. `aero-vector-front-view-master.png`
 
 Os PNGs aprovados têm prioridade visual sobre descrições abstratas quando um detalhe já estiver resolvido nos Masters.
 
-Geração puramente textual não é suficiente para aprovar uma nova vista como Master Asset.
+A Vehicle Bible vigente é:
+
+`docs/vehicle-bibles/aero-vector.md`
+
+Geração puramente textual não é suficiente para aprovar uma nova vista ou detalhe como Master Asset quando a fidelidade física depende dos Masters existentes.
