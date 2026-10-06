@@ -1,6 +1,6 @@
 # Preflight Audit — Velocity Aero Vector — Front 3/4 Master
 
-**Status:** Ready for direct-reference generation  
+**Status:** Preflight satisfied — direct-reference generation authorized  
 **Date:** 2026-10-05  
 **Purpose:** Prevent another text-only reinterpretation of the approved Aero Vector.
 
@@ -9,7 +9,7 @@
 1. `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png` — official visual source of truth.
 2. `docs/master-assets/aero-vector-side-profile-master.md` — official master registration.
 3. `docs/vehicle-bibles/aero-vector.md` — Vehicle Bible `v1.1`, aligned to the approved Side Profile Master.
-4. `docs/prompts/aero-vector-front-3-4-master.md` — Front 3/4 generation contract.
+4. `docs/prompts/aero-vector-front-3-4-master.md` — Front 3/4 generation contract, Revision 4.
 5. `assets/brand/velocity-logo.svg` — official Velocity wordmark geometry.
 6. `assets/brand/velocity-mark.svg` — official standalone mark geometry.
 
@@ -82,15 +82,14 @@ Reject immediately if any of the following occurs:
 - omitted/duplicated mechanical components;
 - bicycle looks like a related design rather than the exact approved product.
 
-## Gate before next generation
+## Gate before generation
 
-Before invoking image generation, verify all of the following:
-
-- [x] Vehicle Bible has been deliberately updated to v1.1 and aligned with the approved master;
-- [ ] GitHub prompt has been fetched in the same working turn;
+- [x] Vehicle Bible deliberately updated to v1.1 and aligned with the approved master;
+- [x] GitHub Front 3/4 prompt fetched in this working turn;
 - [x] approved Side Profile PNG is present as a direct visual input in the current conversation/tool context;
 - [x] task is treated as an image transformation, not text-to-image creation;
-- [ ] official wordmark and mark files have been checked in the same working turn;
+- [x] official Velocity wordmark SVG checked in this working turn;
+- [x] official Velocity Mark SVG checked in this working turn;
 - [x] pedal requirement is explicit;
-- [x] source conflict has been resolved explicitly rather than silently;
+- [x] source conflict resolved explicitly rather than silently;
 - [ ] resulting image must be compared against this checklist before it can be proposed as a Master Asset.
