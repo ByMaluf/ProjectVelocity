@@ -1,7 +1,7 @@
 # Prompt Master — Velocity Aero Vector — Front View Master
 
-**Status:** Ready for direct-reference generation  
-**Revision:** 2 — corrective retry lock after rejected Front View  
+**Status:** Ready for direct-reference corrective edit  
+**Revision:** 3 — left-front transition detail symmetry correction  
 **Depends on:** `docs/vehicle-bibles/aero-vector.md`  
 **Primary visual references:**  
 - `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`  
@@ -16,11 +16,11 @@
 
 All three approved Aero Vector Master PNGs must be used as **direct visual inputs / transformation references** whenever the image model supports multiple references.
 
+For corrective retries, the latest rejected Front View must also be treated as the immediate composition base: preserve everything that is already correct and alter only the explicitly identified defect.
+
 **Text-only generation is invalid for this asset.**
 
 The task is not to design a frontal version of the bicycle. The task is to photograph the **same physical Velocity Aero Vector** from a centered, straight-on front camera position.
-
-If the tool cannot use the approved Masters as direct visual references, do not generate the asset.
 
 ---
 
@@ -28,7 +28,7 @@ If the tool cannot use the approved Masters as direct visual references, do not 
 
 Create the fourth official Master Asset of the **Velocity Aero Vector**: a controlled **Front View** of the exact bicycle already approved in Side Profile, Front 3/4 and Rear 3/4.
 
-The intended change is camera position only.
+The intended change is camera position only. For the current retry, keep the previous Front View composition and correct only the missing left-side front-transition detail identified during review.
 
 Do not redesign, reinterpret, restyle, simplify, embellish, replace or invent any product feature.
 
@@ -114,7 +114,9 @@ The Front View must respect physical visibility. Do **not** force side-applied g
 - no new frontal logo anywhere;
 - the down-tube Velocity wordmark may be mostly hidden or unreadable because it is applied to the side surface — this is correct;
 - `VECTOR` may be partially or fully hidden by perspective — do not move it to make it visible;
-- Vector Line may appear only where its approved top/front transition is physically visible;
+- the approved Vector Line is applied coherently on both physical sides of the frame; from a perfectly centered Front View, the narrow front-transition portions that naturally wrap toward the head-tube/fork-crown area must read with balanced bilateral continuity;
+- do not omit the visible left-side front-transition segment if the corresponding right-side segment is visible;
+- this bilateral front-transition visibility is **not** permission to mirror the separate fork slash;
 - exactly one small lime slash remains on the appropriate fork blade, distorted only by perspective;
 - do not mirror or duplicate the fork slash;
 - do not add lime to seat stays or chain stays;
@@ -157,9 +159,8 @@ The Front View should establish reliably:
 - tire/rim frontal width;
 - alignment of the front wheel with the frame;
 - clean central routing with no visible external cables;
-- frontal stance and aerodynamic compactness of the product.
-
-Do not invent hidden engineering details beyond what is necessary for normal bicycle construction and the approved Masters.
+- frontal stance and aerodynamic compactness of the product;
+- balanced visibility of the approved Vector Line transition on both sides of the front-frame/head-tube region where physically exposed.
 
 ---
 
@@ -183,18 +184,20 @@ Match the existing Master family:
 
 ---
 
-## Corrective retry lock — rejected attempt
+## Corrective retry lock — current defect
 
-The previous Front View attempt was rejected specifically because it introduced details that do not exist on the approved product. The retry must correct these points without changing the successful centered frontal composition:
+The latest Front View retry corrected the prior head-tube logo, third-party branding and duplicated fork-slash problems, but it was still rejected because the **left-side front-transition detail near the fork/head-tube region did not read consistently with the corresponding right-side detail**.
 
-1. remove the lime `V` / Velocity Mark from the head tube completely;
-2. remove all `ULTEGRA` or other third-party lettering from brake/shift levers and components;
-3. remove the duplicated lime fork accents and keep only the single approved fork slash;
-4. preserve a true one-piece integrated aero cockpit matching the approved Front 3/4 Master;
-5. keep the same straight-on, symmetrical product-photography camera logic;
-6. do not compensate for removed graphics by adding any new logo, text or lime accent elsewhere.
+For this retry:
 
-These are corrections to the rejected attempt, not permission to redesign any other part of the bicycle.
+1. preserve the latest Front View's camera, crop, studio, wheel alignment, cockpit, head tube, components and overall geometry;
+2. restore the missing/subdued **left-side visible Vector Line/front-transition segment** near the fork/head-tube junction so the approved bilateral frame graphic reads coherently from the centered frontal angle;
+3. match that left-side segment in thickness, lime hue, termination and physical integration to the corresponding approved transition on the opposite side, accounting for perspective rather than creating a flat mirrored decal;
+4. keep the head tube plain Carbon Graphite — the restored detail must remain on the side/front transition surface, never become a central V or frontal logo;
+5. keep exactly one separate lime slash on the approved fork blade; do not add a second fork slash;
+6. change nothing else.
+
+This is a **localized corrective edit**, not a new generation or redesign.
 
 ---
 
@@ -214,18 +217,19 @@ Reject immediately if any of the following occurs:
 - external cables appear;
 - a head-tube logo/mark appears;
 - third-party text or branding appears on levers or any component;
-- both fork blades receive lime accents;
-- side branding is moved to the front-facing surfaces;
+- both fork blades receive separate lime slash accents;
+- the left-side front-transition Vector Line segment remains missing while the corresponding right-side segment is visible;
+- side branding is moved to front-facing central surfaces;
 - extra lime graphics appear;
 - lime appears on stays;
 - components are duplicated, omitted or mechanically impossible;
-- result looks like another bicycle inspired by the Vector instead of the same approved product.
+- any previously correct element from the latest Front View changes without necessity.
 
 ---
 
 ## Generation instruction
 
-> Using the approved Side Profile Master, Front 3/4 Master and Rear 3/4 Master as DIRECT visual references, render the exact same physical Velocity Aero Vector in a perfectly centered straight-on Front View. Preserve the approved integrated one-piece cockpit width and geometry, exact aero fork profile, compact head-tube/front-frame volume, Carbon Graphite finish, 700c 55 mm deep carbon front wheel, slick road tire, disc-brake system, hidden cable routing and all established physical proportions. Keep the front wheel and handlebar straight and centered, with the rear wheel aligned directly behind the front wheel on the bicycle centerline. The head tube must remain completely plain Carbon Graphite with no V, no Velocity Mark, no logo and no lettering. Brake/shift levers and every component must be brand-neutral with no ULTEGRA or other real-brand text. Preserve only one small approved lime slash on the correct fork blade; do not mirror it onto both fork blades. Preserve branding only where physically visible from the front: do not move the down-tube wordmark or VECTOR marking toward the camera, do not add extra wheel marks, and do not add lime to stays. Match the dark neutral studio treatment of the existing Masters. The result must look like a fourth catalog photograph of the exact same approved bicycle, with only the camera viewpoint changed.
+> Edit the latest rejected Front View of the Velocity Aero Vector as a localized correction, using the approved Side Profile, Front 3/4 and Rear 3/4 Masters as identity references. Preserve the current straight-on centered camera, crop, dark studio, wheel alignment, integrated cockpit, plain Carbon Graphite head tube, fork geometry, drivetrain, pedals and all already-correct components exactly as they are. Correct only the missing/subdued detail on the viewer-left side of the front-frame transition near the fork/head-tube junction: restore the thin Velocity Lime portion of the approved Vector Line that should naturally be visible there, matching the corresponding visible transition on the opposite side in thickness, hue, termination and physical integration while respecting perspective. Do not place any V, logo or lettering on the head tube. Do not add a second fork slash: retain exactly one separate small lime slash on the approved fork blade. Do not add third-party branding, extra graphics, lime on stays, or change any geometry. The result must be the same image and same bicycle with only that left-front transition detail corrected.
 
 ---
 
@@ -234,24 +238,20 @@ Reject immediately if any of the following occurs:
 Approve only if all are true:
 
 - [ ] unmistakably the same Aero Vector as the three approved Masters;
+- [ ] same composition and camera as the latest Front View retry;
 - [ ] camera is straight-on frontal, not three-quarter;
-- [ ] cockpit is one-piece integrated and matches the Front 3/4 Master;
-- [ ] fork shape and spacing match;
-- [ ] head-tube/down-tube frontal volume is plausible and consistent;
+- [ ] cockpit is one-piece integrated and unchanged;
+- [ ] fork shape and spacing are unchanged;
 - [ ] head tube is plain Carbon Graphite with no logo or V;
+- [ ] left-side front-transition Vector Line detail is now present and coherent with the right-side visible transition;
+- [ ] restored detail remains on the frame transition and does not become a central frontal graphic;
+- [ ] exactly one separate fork slash exists;
 - [ ] front wheel is centered;
 - [ ] rear wheel is aligned behind the front wheel;
-- [ ] 55 mm rim character is preserved;
-- [ ] slick road tire category is preserved;
-- [ ] disc brakes remain plausible;
-- [ ] no exposed cables exist;
 - [ ] no third-party text or branding exists anywhere;
-- [ ] exactly one approved fork slash is present, not two;
-- [ ] side branding has not been relocated to the front;
 - [ ] no extra lime graphics exist;
 - [ ] no lime exists on stays;
 - [ ] no component is duplicated, omitted or deformed;
-- [ ] entire bicycle is visible;
-- [ ] studio remains consistent with the approved Master family.
+- [ ] everything not explicitly targeted by this correction remains unchanged.
 
 Any failure requires rejection and regeneration before this asset can become a Master.
