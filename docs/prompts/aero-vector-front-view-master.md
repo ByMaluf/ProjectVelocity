@@ -1,7 +1,7 @@
 # Prompt Master — Velocity Aero Vector — Front View Master
 
 **Status:** Ready for direct-reference generation  
-**Revision:** 1 — three-master visual lock  
+**Revision:** 2 — corrective retry lock after rejected Front View  
 **Depends on:** `docs/vehicle-bibles/aero-vector.md`  
 **Primary visual references:**  
 - `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`  
@@ -73,7 +73,8 @@ Preserve exactly the same bicycle.
 - black bar tape;
 - no exposed hoses or cables;
 - no cockpit logos;
-- no exaggerated flare.
+- no exaggerated flare;
+- brake/shift levers must remain fully brand-neutral, with **no lettering or manufacturer/model names**.
 
 ### Fork and front wheel
 
@@ -84,7 +85,8 @@ Preserve exactly the same bicycle.
 - slick black road tire approximately 28 mm visual width;
 - realistic front disc brake hardware where physically visible;
 - no rim brake;
-- no extra wheel graphics.
+- no extra wheel graphics;
+- preserve **only one** small lime fork slash, on the same physical fork blade as the approved Masters; do not mirror it onto both blades.
 
 ### Rear wheel alignment
 
@@ -108,14 +110,16 @@ Preserve exactly the same bicycle.
 
 The Front View must respect physical visibility. Do **not** force side-applied graphics to face the camera.
 
-- no head-tube Velocity Mark or logo;
-- no new frontal logo;
+- **head tube must remain plain Carbon Graphite: no Velocity Mark, no V, no logo, no lettering**;
+- no new frontal logo anywhere;
 - the down-tube Velocity wordmark may be mostly hidden or unreadable because it is applied to the side surface — this is correct;
 - `VECTOR` may be partially or fully hidden by perspective — do not move it to make it visible;
 - Vector Line may appear only where its approved top/front transition is physically visible;
 - exactly one small lime slash remains on the appropriate fork blade, distorted only by perspective;
+- do not mirror or duplicate the fork slash;
 - do not add lime to seat stays or chain stays;
-- do not add extra wheel marks, extra text or third-party branding.
+- do not add extra wheel marks, extra text or third-party branding;
+- **no `ULTEGRA`, Shimano, SRAM, Campagnolo, Dura-Ace or any other third-party text may appear anywhere**.
 
 Never move existing branding just to improve readability in the Front View.
 
@@ -179,6 +183,21 @@ Match the existing Master family:
 
 ---
 
+## Corrective retry lock — rejected attempt
+
+The previous Front View attempt was rejected specifically because it introduced details that do not exist on the approved product. The retry must correct these points without changing the successful centered frontal composition:
+
+1. remove the lime `V` / Velocity Mark from the head tube completely;
+2. remove all `ULTEGRA` or other third-party lettering from brake/shift levers and components;
+3. remove the duplicated lime fork accents and keep only the single approved fork slash;
+4. preserve a true one-piece integrated aero cockpit matching the approved Front 3/4 Master;
+5. keep the same straight-on, symmetrical product-photography camera logic;
+6. do not compensate for removed graphics by adding any new logo, text or lime accent elsewhere.
+
+These are corrections to the rejected attempt, not permission to redesign any other part of the bicycle.
+
+---
+
 ## Immediate rejection rules
 
 Reject immediately if any of the following occurs:
@@ -194,10 +213,11 @@ Reject immediately if any of the following occurs:
 - rim brake appears;
 - external cables appear;
 - a head-tube logo/mark appears;
+- third-party text or branding appears on levers or any component;
+- both fork blades receive lime accents;
 - side branding is moved to the front-facing surfaces;
 - extra lime graphics appear;
 - lime appears on stays;
-- third-party branding appears;
 - components are duplicated, omitted or mechanically impossible;
 - result looks like another bicycle inspired by the Vector instead of the same approved product.
 
@@ -205,7 +225,7 @@ Reject immediately if any of the following occurs:
 
 ## Generation instruction
 
-> Using the approved Side Profile Master, Front 3/4 Master and Rear 3/4 Master as DIRECT visual references, render the exact same physical Velocity Aero Vector in a perfectly centered straight-on Front View. Preserve the approved integrated cockpit width and geometry, exact aero fork profile, compact head-tube/front-frame volume, Carbon Graphite finish, 700c 55 mm deep carbon front wheel, slick road tire, disc-brake system, hidden cable routing and all established physical proportions. Keep the front wheel and handlebar straight and centered, with the rear wheel aligned directly behind the front wheel on the bicycle centerline. Preserve branding only where it is physically visible from the front: do not add a head-tube logo, do not move the down-tube wordmark or VECTOR marking toward the camera, do not add extra wheel marks, and do not add lime to stays. Preserve only the approved Vector Line portions and single fork slash that would naturally be visible from this angle. Match the dark neutral studio treatment of the existing Masters. The result must look like a fourth catalog photograph of the exact same approved bicycle, with only the camera viewpoint changed.
+> Using the approved Side Profile Master, Front 3/4 Master and Rear 3/4 Master as DIRECT visual references, render the exact same physical Velocity Aero Vector in a perfectly centered straight-on Front View. Preserve the approved integrated one-piece cockpit width and geometry, exact aero fork profile, compact head-tube/front-frame volume, Carbon Graphite finish, 700c 55 mm deep carbon front wheel, slick road tire, disc-brake system, hidden cable routing and all established physical proportions. Keep the front wheel and handlebar straight and centered, with the rear wheel aligned directly behind the front wheel on the bicycle centerline. The head tube must remain completely plain Carbon Graphite with no V, no Velocity Mark, no logo and no lettering. Brake/shift levers and every component must be brand-neutral with no ULTEGRA or other real-brand text. Preserve only one small approved lime slash on the correct fork blade; do not mirror it onto both fork blades. Preserve branding only where physically visible from the front: do not move the down-tube wordmark or VECTOR marking toward the camera, do not add extra wheel marks, and do not add lime to stays. Match the dark neutral studio treatment of the existing Masters. The result must look like a fourth catalog photograph of the exact same approved bicycle, with only the camera viewpoint changed.
 
 ---
 
@@ -215,20 +235,21 @@ Approve only if all are true:
 
 - [ ] unmistakably the same Aero Vector as the three approved Masters;
 - [ ] camera is straight-on frontal, not three-quarter;
-- [ ] cockpit width and shape match the Front 3/4 Master;
+- [ ] cockpit is one-piece integrated and matches the Front 3/4 Master;
 - [ ] fork shape and spacing match;
 - [ ] head-tube/down-tube frontal volume is plausible and consistent;
+- [ ] head tube is plain Carbon Graphite with no logo or V;
 - [ ] front wheel is centered;
 - [ ] rear wheel is aligned behind the front wheel;
 - [ ] 55 mm rim character is preserved;
 - [ ] slick road tire category is preserved;
 - [ ] disc brakes remain plausible;
 - [ ] no exposed cables exist;
-- [ ] no head-tube logo or extra V mark exists;
+- [ ] no third-party text or branding exists anywhere;
+- [ ] exactly one approved fork slash is present, not two;
 - [ ] side branding has not been relocated to the front;
 - [ ] no extra lime graphics exist;
 - [ ] no lime exists on stays;
-- [ ] no third-party branding exists;
 - [ ] no component is duplicated, omitted or deformed;
 - [ ] entire bicycle is visible;
 - [ ] studio remains consistent with the approved Master family.
