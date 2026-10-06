@@ -1,12 +1,12 @@
 # Preflight Audit — Velocity Aero Vector — Cockpit Detail Master
 
-**Status:** Ready for approved-source image edit  
+**Status:** Ready for deterministic approved-source crop  
 **Date:** 2026-10-06  
-**Workflow:** Revision 1 — source-pixel preservation
+**Workflow:** Revision 2 — exact source-pixel and camera preservation
 
 ## Authoritative inputs
 
-1. `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png` — mandatory editable image base
+1. `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png` — mandatory source image
 2. `assets/bikes/aero/vector/master/aero-vector-front-view-master.png` — frontal width/symmetry validation
 3. `assets/bikes/aero/vector/master/aero-vector-frame-detail-master.png` — material/front-frame validation
 4. `docs/vehicle-bibles/aero-vector.md`
@@ -14,14 +14,17 @@
 
 ## Strategy gate
 
-The approved Front 3/4 Master must be used as the actual image-edit target.
+The Cockpit Detail Master must be derived from the approved Front 3/4 Master without changing the virtual camera or re-rendering the product.
+
+Revision 2 prefers a deterministic crop/zoom because retries 01–02 showed that generative reconstruction introduces unnecessary drift.
 
 Do not:
 
 - generate a new bicycle;
-- reconstruct a generic road cockpit from text;
-- use a rejected or non-Master image as the physical source;
-- redesign bar, stem, hoods or head-tube integration.
+- reconstruct a generic road cockpit;
+- use a rejected Cockpit Detail image as the physical source;
+- change camera perspective;
+- redraw cockpit, controls, frame graphics or branding.
 
 The source-image gate is satisfied in the current conversation because the approved Front 3/4 Master was supplied as an attached image.
 
@@ -30,51 +33,51 @@ The source-image gate is satisfied in the current conversation because the appro
 This Master freezes the cockpit as a manufactured component system:
 
 - one-piece integrated aero bar/stem;
-- width and drop geometry;
-- hood/lever relationship;
+- source width and drop geometry;
+- source hood/lever relationship;
 - bar tape treatment;
 - headset/head-tube integration;
 - hidden routing;
 - Carbon Graphite material behavior;
 - brand-neutral mechanical controls.
 
-It is not a campaign image.
-
 ## Composition gate
 
 Target:
 
-- tight front-three-quarter cockpit detail;
-- cockpit dominates approximately `70–85%` of visual attention;
+- tight crop of the approved Front 3/4 image;
+- cockpit is dominant;
 - complete integrated center/stem section readable;
 - both hoods/levers visible;
 - enough of both drops visible to validate geometry;
 - head tube/headset integration visible;
-- frame/wheel context secondary only;
-- dark studio preserved.
+- frame/wheel context secondary;
+- no awkward partial branding.
 
-Reject if the whole bicycle becomes the subject or if one side of the cockpit is cropped so aggressively that geometry cannot be validated.
+If the down-tube wordmark cannot be shown completely and correctly, exclude it from the crop instead of regenerating it.
 
 ## Geometry gate
 
-Must preserve from the approved source:
+Must preserve exactly from the approved source:
 
 - integrated one-piece stem + drop bar;
 - low compact profile;
-- source handlebar width;
-- source drop curvature/reach;
-- source hood/lever scale and angle;
-- source headset/head-tube relationship;
+- handlebar width;
+- drop curvature/reach;
+- hood/lever scale and angle;
+- headset/head-tube relationship;
 - fully hidden cable routing.
 
-Reject if:
+Reject if any product geometry is redrawn or perspective-shifted.
 
-- bar and stem become separate conventional parts;
-- cockpit becomes wider/narrower or taller/lower;
-- drops become gravel-flared or classic-round;
-- clip-on extensions appear;
-- flat-bar elements appear;
-- controls are duplicated or mechanically impossible.
+## Camera gate
+
+- camera position must be identical to the approved Front 3/4 Master;
+- no new 3D angle;
+- no perspective reinterpretation;
+- result should be recognizably a direct crop of the source photograph.
+
+Any camera drift is automatic rejection.
 
 ## Cable-routing gate
 
@@ -84,72 +87,93 @@ Reject if:
 - no external cable entry at head tube;
 - no wire invented for realism.
 
-Any visible external routing is automatic rejection.
-
 ## Hood / lever gate
 
-- preserve approved physical shapes as closely as possible;
+- preserve exact visible source forms;
 - dark premium road hydraulic/electronic appearance;
-- both sides mechanically plausible;
-- no artificial perfect mirroring artifacts that distort controls;
 - no real-brand text.
 
-Forbidden text includes, but is not limited to: `Shimano`, `SRAM`, `Campagnolo`, `Dura-Ace`, `Ultegra`.
+Forbidden text includes `Shimano`, `SRAM`, `Campagnolo`, `Dura-Ace`, `Ultegra` and any other real manufacturer/model label.
 
-## Material gate
-
-- black / Carbon Graphite cockpit;
-- matte/satin dominant;
-- only restrained gloss highlights;
-- dark realistic bar tape;
-- no loud carbon weave;
-- no chrome / metallic paint / colored anodizing.
-
-## Branding gate
+## Branding / graphic gate
 
 Cockpit and head tube remain unbranded:
 
 - no Velocity wordmark on bar/stem;
-- no Velocity Mark / V on bar, stem or head tube;
+- no Velocity Mark / V on cockpit/head tube;
 - no lime cockpit graphics;
 - no third-party logos/text.
 
-Existing frame graphics visible at crop edges must be preserved from source without redrawing.
+Frame graphics retained by the crop must remain source-identical.
 
-## Studio gate
+Do not regenerate `VELOCITY`, `VECTOR`, Vector Line or the fork accent.
 
-- neutral dark graphite studio;
-- controlled product light;
-- no rider/hands;
-- no props;
-- no smoke/rain/motion blur;
-- no campaign effects.
+## Material gate
+
+- preserve original source Carbon Graphite / black cockpit;
+- preserve original matte/satin/gloss behavior;
+- preserve original bar tape;
+- preserve original dark studio and lighting;
+- no material reinterpretation.
+
+## Retry history
+
+### Retry 01 — rejected
+
+Observed failures:
+
+- separate conventional stem/bar appearance;
+- real `ULTEGRA` lettering on levers;
+- cockpit geometry drift;
+- altered Vector Line;
+- oversized fork accent.
+
+### Retry 02 — rejected
+
+Identity was substantially closer, but two Master-critical defects remained:
+
+- subtle deformation/reinterpretation of the down-tube `VELOCITY` wordmark;
+- camera/perspective no longer exactly matched the approved Front 3/4 source.
+
+The user explicitly identified both issues. The next result must correct them by avoiding generative product reconstruction entirely.
+
+## Allowed transformation
+
+Preferred:
+
+- deterministic source crop;
+- exact pixel-preserving zoom/resample;
+- high-quality export.
+
+Only if required:
+
+- neutral background extension outside product pixels.
 
 ## Automatic rejection
 
 Reject if result contains:
 
+- any camera/perspective drift;
 - newly designed cockpit;
 - different bar/stem proportions;
 - changed hood/lever design;
 - external cables;
 - generic separate stem/bar architecture;
-- duplicated controls;
-- gravel flare or aero extensions;
-- head-tube logo/mark;
-- Velocity branding on cockpit;
 - third-party branding;
+- regenerated or malformed Velocity lettering;
+- changed Vector Line/fork accent;
+- head-tube branding;
 - new lime graphics;
-- material drift to glossy/metallic;
-- evidence that the bicycle was regenerated rather than source-edited.
+- material drift;
+- evidence of product re-render rather than direct crop.
 
-## Gate before invoking image edit
+## Gate before production
 
-- [x] current Vehicle Bible checked in this working turn;
-- [x] Front 3/4 Master documentation checked in this working turn;
-- [x] Frame Detail source-preservation precedent checked in this working turn;
-- [x] all approved Master files confirmed present in repository;
-- [x] official brand assets checked;
-- [x] Cockpit Detail prompt created before generation;
-- [x] approved Front 3/4 source is available as a usable image target in the current conversation;
-- [ ] resulting edit visually validated before approval.
+- [x] current Cockpit Detail prompt fetched in this working turn;
+- [x] current Cockpit Detail preflight fetched in this working turn;
+- [x] approved Front 3/4 source is present in the current conversation;
+- [x] retry 01 failures recorded;
+- [x] retry 02 camera/wordmark failures recorded;
+- [x] prompt upgraded to Revision 2 before next output;
+- [x] workflow changed to deterministic crop-first;
+- [ ] resulting crop visually validated before approval.
