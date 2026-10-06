@@ -1,7 +1,7 @@
 # Prompt Master — Velocity Aero Vector — Cockpit Detail Master
 
-**Status:** Ready only for approved-master image edit  
-**Revision:** 1 — source-pixel preservation  
+**Status:** Ready for deterministic approved-source crop  
+**Revision:** 2 — exact camera/pixel preservation after rejected retries 01–02  
 **Depends on:** `docs/vehicle-bibles/aero-vector.md`  
 **Required image base:** `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png`  
 **Validation references:**  
@@ -11,26 +11,33 @@
 
 ---
 
-## Strategy
+## Strategy — Revision 2
 
-The Cockpit Detail Master must be produced by editing the approved Front 3/4 Master itself. Do not generate a new bicycle and do not reconstruct the cockpit from text.
+The Cockpit Detail Master must preserve the approved Front 3/4 Master **pixel geometry and camera perspective exactly**.
 
-The Front 3/4 Master is authoritative for the physical cockpit geometry; the Front View Master validates frontal width/symmetry; the Frame Detail Master validates material and front-frame integration.
+Two retries established the failure mode:
 
-If the approved Front 3/4 PNG is not available as the actual editable image input, stop.
+1. Retry 01 rebuilt the cockpit and introduced a conventional separate stem/bar appearance, real third-party `ULTEGRA` branding, altered Vector Line behavior and an oversized fork accent.
+2. Retry 02 used the approved source but still re-rendered enough of the image to introduce a subtle defect in the `VELOCITY` wordmark and a small camera/perspective shift relative to the Front 3/4 Master.
+
+Therefore the preferred workflow is now:
+
+> **Perform a deterministic crop / zoom from the approved Front 3/4 Master pixels. Do not generatively re-render the bicycle when a crop alone satisfies the Cockpit Detail objective.**
+
+The Front 3/4 Master is authoritative for cockpit geometry, camera, lighting, controls, head-tube relationship and visible frame graphics.
 
 ---
 
 ## Objective
 
-Create the sixth official Master Asset of the **Velocity Aero Vector**: a close technical/product-definition view of the integrated cockpit.
+Create the sixth official Master Asset of the **Velocity Aero Vector**: a close technical/product-definition view of the already-approved integrated cockpit.
 
 The image must document:
 
 - one-piece integrated aero drop bar + stem architecture;
 - low, compact cockpit profile;
-- symmetric hood/drop relationship;
-- clean bar tape and lever integration;
+- hood/drop relationship;
+- bar tape and lever integration;
 - complete absence of exposed cables/hoses;
 - cockpit-to-head-tube integration;
 - Carbon Graphite / black material treatment;
@@ -40,48 +47,51 @@ This is not a campaign shot and not a new cockpit design.
 
 ---
 
-## Source preservation rule
+## Mandatory source-image rule
 
-Use the approved `aero-vector-front-3-4-master.png` as the editable source.
+Use this exact approved PNG as the source:
 
-Preserve from source pixels whenever visible:
+`assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png`
 
-- stem length and angle;
-- handlebar width;
-- drop shape and reach;
-- hood/lever size, angle and position;
-- bar tape wrapping pattern;
-- headset/head-tube relationship;
-- visible top-tube/front-frame geometry;
-- Carbon Graphite material and lighting;
-- internal cable routing.
+Preserve the source pixels for all product areas retained by the crop.
 
-Do not redraw, simplify, widen, narrow, raise or lower the cockpit.
+Do not:
+
+- move the virtual camera;
+- change perspective;
+- rotate the bicycle in 3D;
+- redraw or regenerate cockpit components;
+- regenerate the down-tube wordmark;
+- regenerate the Vector Line;
+- regenerate hood/lever text or surfaces;
+- replace any component.
+
+If a tighter crop can create the asset, use the crop rather than generative reconstruction.
 
 ---
 
 ## Preferred composition
 
-Create a tighter front-three-quarter cockpit crop from the approved source.
+Create a tight crop from the approved Front 3/4 view in which the cockpit is the dominant subject.
 
-The cockpit must dominate the image, approximately `70–85%` of the visual attention.
+The crop should include:
 
-Prefer to include:
-
-- full integrated stem/handlebar center section;
+- complete integrated center/stem section;
 - both hoods/levers;
-- both drops sufficiently visible to validate geometry;
-- head tube and headset junction;
-- small amount of forward top tube / Vector Line context only if naturally visible;
-- restrained portion of front wheel/fork only when useful for orientation.
+- enough of both drops to validate curvature and reach;
+- headset/head-tube integration;
+- a restrained amount of front-frame / Vector Line context;
+- a restrained portion of fork/front wheel only for orientation.
 
-Do not show the entire bicycle. Do not let frame, wheel or drivetrain become the primary subject.
+The complete bicycle must not be visible.
+
+Avoid including partial branding that would look accidental. If the down-tube wordmark cannot be shown completely and correctly, crop it out rather than re-rendering or repairing it.
 
 ---
 
 ## Cockpit geometry lock
 
-Vehicle Bible requirements:
+Vehicle Bible requirements remain frozen:
 
 - aero drop bar;
 - cockpit one-piece / fully integrated;
@@ -90,109 +100,135 @@ Vehicle Bible requirements:
 - completely hidden routing;
 - no external hose or cable;
 - black / Carbon Graphite finish;
-- geometry coherent with the aero frame.
+- geometry coherent with the approved aero frame.
 
-Immediate rejection if the edit creates:
+Immediate rejection if the result creates:
 
-- separate conventional stem + bar appearance;
-- exposed brake hoses or shift wires;
-- significantly different bar width;
-- exaggerated flared gravel drops;
-- overly round/classic road bar geometry;
+- separate conventional stem + bar architecture;
+- different handlebar width;
+- different drop curvature/reach;
+- altered hood/lever scale or position;
+- gravel flare;
 - clip-on aero extensions;
 - flat-bar elements;
-- duplicated brake levers or impossible controls.
+- duplicated or mechanically impossible controls.
 
 ---
 
 ## Hood / lever lock
 
-Preserve the source hood and lever forms as closely as possible.
+Preserve the exact visible source forms.
 
 - premium road hydraulic/electronic appearance;
 - dark and brand-neutral;
-- no `Shimano`, `SRAM`, `Campagnolo`, `Dura-Ace`, `Ultegra` or other real brand/model text;
+- no `Shimano`, `SRAM`, `Campagnolo`, `Dura-Ace`, `Ultegra` or any other real brand/model text;
+- no newly invented lettering;
 - no decorative logos;
-- no extra buttons/screens invented unless already physically present in the approved source;
-- left/right controls must remain mechanically plausible and naturally symmetric without artificial mirroring artifacts.
+- no extra screens/buttons unless already present in the approved source.
+
+Because Revision 2 is crop-first, the source pixels should already satisfy this gate without redrawing.
 
 ---
 
-## Material lock
+## Branding and graphic preservation
 
-- Carbon Graphite / black cockpit;
+### Cockpit / head tube
+
+- no Velocity wordmark on handlebar or stem;
+- no Velocity Mark / `V` on cockpit or head tube;
+- no lime cockpit graphic;
+- no third-party branding.
+
+### Frame graphics at crop edge
+
+If visible:
+
+- preserve the approved Vector Line pixels exactly;
+- preserve head-tube Carbon Graphite treatment exactly;
+- do not alter the fork accent;
+- do not regenerate `VECTOR` or `VELOCITY`.
+
+If a wordmark is only partially visible in an awkward way, choose a crop that excludes it rather than modifying the source.
+
+---
+
+## Material / studio preservation
+
+Preserve source appearance exactly:
+
+- Carbon Graphite / black;
 - matte/satin dominant;
-- very restrained technical gloss on small surfaces only;
-- subtle material texture;
-- no loud carbon weave;
-- no chrome, metallic paint or colored anodizing;
-- black/dark bar tape with realistic texture.
-
-Lighting should reveal section shape and integration without turning the cockpit glossy or metallic.
-
----
-
-## Branding and graphics
-
-The cockpit is brand-neutral in v1.x.
-
-Do not add:
-
-- Velocity wordmark to handlebar or stem;
-- Velocity Mark to cockpit or head tube;
-- third-party logos;
-- lime cockpit stripes or buttons;
-- new text of any kind.
-
-If the existing Vector Line or other frame graphic appears at the edge of the crop, preserve it exactly from the source; do not redraw or extend it.
-
-The head tube remains plain Carbon Graphite.
-
----
-
-## Studio preservation
-
-Preserve the approved Master family:
-
+- restrained technical gloss;
+- dark bar tape;
 - dark neutral graphite studio;
-- controlled product lighting;
-- no rider;
-- no hands;
-- no props;
-- no outdoor environment;
-- no smoke/rain/motion blur;
-- no dramatic campaign effects.
+- original source lighting direction and contrast;
+- no rider, hands or props;
+- no smoke, rain, motion blur or campaign effects.
 
-Depth of field may be moderately shallow but must keep the integrated stem, center bar section, both hoods and primary drop geometry readable.
+No material reinterpretation is required for this Master.
 
 ---
 
-## Allowed operations
+## Allowed operations — Revision 2
 
-- tighter crop / zoom from the approved Front 3/4 source;
-- reframe around cockpit;
-- neutral dark-background extension if necessary;
-- minimal exposure/contrast adjustment;
-- minimal cleanup that does not alter physical geometry.
+Preferred:
+
+- deterministic crop;
+- exact pixel-preserving zoom/resample for delivery resolution;
+- lossless or high-quality export.
+
+Only if strictly necessary:
+
+- neutral dark-background extension outside the product silhouette, without touching product pixels.
+
+No generative product edit is required if the source crop already fulfills the composition.
+
+---
 
 ## Forbidden operations
 
-- fresh bicycle generation;
+- fresh generation;
+- generative re-render of the cockpit;
+- virtual camera change;
+- perspective correction that changes the approved camera;
 - cockpit redesign;
-- changing handlebar/stem proportions;
-- changing hood/lever geometry;
-- adding or removing cables by reconstruction rather than source preservation;
+- hood/lever replacement;
+- wordmark repair by generated lettering;
+- Vector Line redraw;
+- head-tube geometry modification;
 - adding logos/text;
 - adding lime graphics;
-- changing head-tube geometry;
-- replacing source controls with generic components;
-- creating a cinematic advertising image instead of a technical close-up.
+- adding external cables;
+- replacing source controls with generic components.
 
 ---
 
-## Generation / edit instruction
+## Rejected retries
 
-> Edit the approved `aero-vector-front-3-4-master.png` itself. Do not generate a new bicycle or redesign the cockpit. Create a tighter Cockpit Detail product crop centered on the exact integrated one-piece aero drop bar/stem assembly already present in the source. Preserve the source handlebar width, low integrated stem profile, drop curvature, both hood/lever shapes and positions, bar tape, headset/head-tube relationship, Carbon Graphite materials, lighting and fully hidden cable routing. Keep both hoods and enough of both drops visible to validate the physical cockpit. Use only crop/reframe/controlled zoom, neutral dark-background extension and minimal tonal cleanup. Keep the head tube unbranded. Add no Velocity logo, no Velocity Mark, no lime cockpit graphics, no third-party branding, no external cables and no new controls. The result must read as a close technical photograph of the exact same approved cockpit, not a reconstructed road-bike handlebar.
+### Retry 01 — rejected
+
+Reasons:
+
+- conventional separate stem/bar appearance;
+- `ULTEGRA` third-party branding;
+- cockpit geometry drift;
+- altered Vector Line;
+- oversized fork accent.
+
+### Retry 02 — rejected
+
+The overall identity was substantially better, but still not Master-safe because:
+
+- the down-tube `VELOCITY` wordmark showed a subtle generated defect;
+- the camera/perspective no longer matched the approved Front 3/4 source exactly.
+
+These failures prove that even a small generative redraw is unnecessary and undesirable for this asset.
+
+---
+
+## Production instruction
+
+> Use the approved `aero-vector-front-3-4-master.png` as the exact source image. Create the Cockpit Detail Master as a deterministic crop/zoom of that source, without generatively re-rendering any bicycle pixels. Preserve the original camera perspective exactly. Center the crop on the integrated one-piece aero cockpit, keeping both hoods/levers, enough of both drops, the center/stem section and head-tube integration readable. Retain only restrained front-frame/fork/wheel context. Do not redraw the wordmark, Vector Line, fork accent, cockpit, hoods, levers or frame. If partial down-tube branding would be awkward, crop it out. Preserve the original dark studio and source lighting. The result must be literally identifiable as a closer crop of the approved Front 3/4 Master.
 
 ---
 
@@ -200,18 +236,21 @@ Depth of field may be moderately shallow but must keep the integrated stem, cent
 
 Approve only if all are true:
 
-- [ ] source is the approved Front 3/4 Master;
+- [ ] exact source is the approved Front 3/4 Master;
+- [ ] camera perspective is unchanged;
+- [ ] retained product pixels are unchanged;
 - [ ] unmistakably the same one-piece cockpit;
 - [ ] integrated stem/bar geometry unchanged;
 - [ ] handlebar width and drop shape unchanged;
-- [ ] both hoods/levers remain consistent and mechanically plausible;
-- [ ] bar tape is preserved and coherent;
-- [ ] no exposed cables or hoses;
-- [ ] head tube geometry unchanged and unbranded;
-- [ ] Carbon Graphite material preserved;
+- [ ] both hoods/levers unchanged and mechanically plausible;
+- [ ] bar tape preserved;
+- [ ] no exposed cables/hoses;
+- [ ] head tube unchanged and unbranded;
 - [ ] no third-party lettering/logos;
-- [ ] no new Velocity branding or lime cockpit accents;
-- [ ] crop is cockpit-dominant rather than whole-bike or campaign-oriented;
-- [ ] no reconstruction artifacts or duplicated controls.
+- [ ] no newly generated Velocity branding;
+- [ ] Vector Line / fork accent remain source-identical where visible;
+- [ ] no partial defective wordmark appears;
+- [ ] crop is cockpit-dominant and reads as technical product documentation;
+- [ ] no generative reconstruction artifacts exist.
 
-Any cockpit geometry drift or newly invented branding requires rejection.
+Any camera drift, typography defect or cockpit reconstruction requires rejection.
