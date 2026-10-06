@@ -1,7 +1,7 @@
 # Prompt Master — Velocity Aero Vector — Frame Detail Master
 
-**Status:** Ready for direct-reference corrective retry  
-**Revision:** 2 — geometry, branding and material correction after rejected attempt  
+**Status:** Ready for localized corrective retry  
+**Revision:** 3 — localized correction after rejected attempt 02  
 **Depends on:** `docs/vehicle-bibles/aero-vector.md`  
 **Primary visual references:**  
 - `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`  
@@ -15,322 +15,263 @@
 
 ## Non-negotiable generation mode
 
-The approved Aero Vector Master PNGs must be used as **direct visual inputs / transformation references** whenever the image model supports them.
+The approved Aero Vector Master PNGs remain the authoritative physical references.
 
-The official Velocity wordmark SVG must be used as the branding reference for the down-tube logo whenever the tool can receive it directly.
+For this retry, use the **latest rejected Frame Detail attempt 02 as the immediate composition base** and perform a localized corrective edit. Preserve everything from attempt 02 that is already acceptable — crop, studio, overall lighting direction, small lime `VECTOR` placement, restrained material finish and general frame-detail intent — while changing only the explicitly rejected items below.
 
-For corrective retries, preserve only composition choices that were already successful; do **not** preserve any invented geometry, incorrect lettering, exaggerated carbon texture or incorrect graphic placement from the rejected Frame Detail attempt.
+Do **not** redesign the bicycle. Do **not** create a fresh generic aero frame. The result must read as the same physical Velocity Aero Vector frozen by the four approved Masters.
 
-**Text-only generation is invalid for this asset.**
-
-This task is not to design a new frame detail. It is to photograph a close-up of the **same physical Velocity Aero Vector** already frozen by the four approved Masters.
+The official Velocity wordmark SVG is authoritative for the down-tube branding. If exact official geometry cannot be preserved, the result must be rejected rather than accepted with a lookalike.
 
 ---
 
 ## Objective
 
-Create the fifth official Master Asset of the **Velocity Aero Vector**: a controlled **Frame Detail Master** that documents the frame surfaces, tube transitions, official branding placement and material/finish behavior at close range.
+Create the fifth official Master Asset of the **Velocity Aero Vector**: a controlled **Frame Detail Master** documenting the real frame surfaces, tube transitions, official branding placement and material/finish behavior at close range.
 
-The image must establish the physical frame as a manufactured premium carbon product rather than as a stylized campaign object.
-
-This Master must make the following details reliably readable:
+This Master must reliably establish:
 
 - Carbon Graphite matte/satin frame finish;
-- restrained graphite-gloss surface contrast;
-- exact down-tube Velocity wordmark placement and treatment;
-- thin Velocity Lime Vector Line geometry;
-- small Velocity Lime `VECTOR` model name on the top tube near the seat-tube/rear-half region;
-- aerodynamic tube cross-sections and junctions;
-- monocoque carbon construction and smooth transitions;
-- dropped-seat-stay junction relationship where visible;
+- restrained graphite-gloss contrast;
+- exact official Velocity wordmark geometry and placement on the down tube;
+- exact thin Vector Line behavior;
+- small Velocity Lime `VECTOR` model name near the seat-tube/rear-half region of the top tube;
+- compact approved head-tube/front-frame geometry;
+- approved fork accent where physically visible;
+- monocoque tube transitions with no invented redesign;
 - complete absence of external cable routing.
 
 ---
 
 ## Source of truth
 
-Use the following authority order:
+Authority order:
 
-1. `aero-vector-side-profile-master.png` — exact drive-side frame silhouette, branding locations, Vector Line placement and proportions;
-2. `aero-vector-front-3-4-master.png` — front-end volume, tube depth, cockpit/head-tube integration and surface interpretation;
-3. `aero-vector-rear-3-4-master.png` — seat-tube, dropped-seat-stay and rear-frame depth relationships;
-4. `aero-vector-front-view-master.png` — frontal thickness, centerline and front-transition behavior;
-5. `docs/vehicle-bibles/aero-vector.md` — frozen product invariants;
-6. `assets/brand/velocity-logo.svg` — exact official wordmark geometry.
+1. `aero-vector-side-profile-master.png` — lateral silhouette, wordmark placement, `VECTOR` position and Vector Line path;
+2. `aero-vector-front-3-4-master.png` — front-end volume, head-tube size, fork/cockpit relationship and tube depth;
+3. `aero-vector-rear-3-4-master.png` — rear-frame depth and dropped-seat-stay relationships;
+4. `aero-vector-front-view-master.png` — frontal thickness and head-tube/front-frame width;
+5. `docs/vehicle-bibles/aero-vector.md` — frozen invariants;
+6. `assets/brand/velocity-logo.svg` — exact wordmark geometry.
 
-For any detail already visually resolved by the Masters, the approved PNGs are authoritative.
-
----
-
-## Required composition
-
-Use a **drive-side, shallow Front 3/4 frame-detail viewpoint**, close to the Side Profile identity but with enough perspective to reveal tube depth and material transitions.
-
-### Framing
-
-The frame is the subject, not the complete bicycle.
-
-The crop should include:
-
-- full visible head-tube region;
-- top tube from the head-tube transition through the seat-tube junction;
-- the major visible length of the down tube, including the complete official Velocity wordmark;
-- seat tube from the top-tube junction toward the bottom-bracket area;
-- dropped seat-stay junction where physically visible;
-- bottom-bracket/front-crank region only as much as needed for structural context;
-- a restrained portion of the fork crown/front wheel and rear wheel may appear at frame edges for orientation, but wheels must not dominate.
-
-Do not show the entire bicycle as a distant catalog view.
-
-Do not crop through the Velocity wordmark, `VECTOR` label or the critical visible portion of the Vector Line.
-
-### Camera
-
-- drive-side bias matching the Side Profile Master;
-- shallow Front 3/4 angle, approximately `15–25°` away from a pure side profile;
-- camera near frame-center height;
-- standard to mild-telephoto product-photography perspective;
-- no ultra-wide distortion;
-- no fisheye;
-- no dramatic top-down or low-angle perspective;
-- frame should occupy approximately `75–85%` of the image area;
-- enough depth to read tube profiles without deforming geometry.
+The latest rejected Frame Detail attempt 02 is only a **composition/editing base**, never a source of truth when it conflicts with the Masters.
 
 ---
 
-## Frame geometry lock
+## Composition lock
 
-Preserve the exact approved frame architecture from the four Masters.
+Preserve the useful composition from attempt 02:
 
-- carbon monocoque construction;
-- low, long aero-road identity;
+- drive-side shallow Front 3/4 frame-detail viewpoint;
+- close product-definition crop;
+- frame remains dominant;
+- full critical down-tube branding region visible;
+- top tube from near seat-tube region through the front transition visible;
+- head tube visible;
+- enough fork/front wheel and rear mechanical context for orientation only;
+- dark neutral studio;
+- no rider or props.
+
+Do not zoom out to a whole-bike catalog image and do not crop tighter in a way that removes the official branding or critical graphic transitions.
+
+---
+
+## Geometry lock
+
+The geometry must be corrected to the approved Aero Vector, especially at the front of the frame.
+
+Preserve:
+
 - slim near-horizontal top tube;
-- deep aerodynamic down tube;
-- compact head tube;
-- aero seat tube visually close to the rear wheel;
-- dropped seat stays joining below the top-tube junction;
+- **short, compact head tube**;
+- deep but correctly proportioned aero down tube;
+- smooth monocoque transitions;
+- aero seat tube;
+- dropped seat stays;
 - compact chain-stay architecture where visible;
-- smooth integrated tube transitions;
-- no external cables;
-- no vents, openings, fake aerodynamic channels or decorative cut-outs;
-- no suspension;
-- no altered tube thicknesses merely to make the close-up look more dramatic.
+- fully internal cable routing.
 
-### Anti-redesign lock
+### Retry 03 geometry correction
 
-The rejected attempt visibly redesigned the frame. The retry must explicitly avoid that failure:
+Attempt 02 still reads too bulky at the head-tube/down-tube junction. Correct that specifically:
 
-- do not make the top tube thicker, deeper or more angular than the approved Masters;
-- do not enlarge the head tube or turn it into a bulky superbike-style frontal block;
-- do not change the down-tube cross-section, taper, curvature or junctions;
-- do not invent hard facets, stepped surfaces, extra panel lines or sculpted aero fins;
-- do not change the seat-tube/top-tube/dropped-stay relationships;
-- do not make the bicycle look like a generic modern aero bike inspired by the Vector.
+- reduce the apparent head-tube mass to match the approved Front 3/4 and Front View Masters;
+- do not widen or deepen the head tube into a superbike-style block;
+- do not create a large triangular shoulder where the top tube/down tube meet the head tube;
+- preserve the approved slimmer top-tube section as it approaches the front;
+- preserve the approved down-tube taper and transition rather than enlarging the upper down tube;
+- remove any visual impression of a new frame design.
 
-The close camera must reveal the existing geometry, not reinterpret it.
+No vents, aero fins, stepped panels, hard faceting, decorative cut-outs or new structural seams.
 
 ---
 
 ## Material and finish lock
 
-### Carbon Graphite
+Attempt 02 improved the material treatment. Preserve that improvement.
 
-The frame base is **Carbon Graphite**, nearly black.
+- Carbon Graphite, nearly black;
+- matte/satin dominant;
+- restrained graphite-gloss tonal contrast;
+- carbon weave barely perceptible and subordinate to form;
+- no loud checkerboard pattern;
+- no broad diagonal weave bands;
+- no piano-black full gloss;
+- no metallic paint, chrome or colored anodizing.
 
-- dominant finish: matte/satin;
-- subtle graphite-gloss tonal contrast on selected surfaces and branding;
-- carbon material may be perceptible only as restrained technical texture;
-- carbon weave must be **barely perceptible**, never a dominant visible pattern;
-- do not render loud woven-carbon checkerboard texture across the whole frame;
-- do not render broad diagonal weave bands or decorative carbon patterning;
-- do not convert the frame to glossy piano black;
-- do not introduce bare metal, chrome, colored anodizing or metallic-flake paint;
-- edges and aero sections must remain readable through controlled highlights rather than exaggerated specular effects.
-
-### Lighting purpose
-
-Lighting must reveal:
-
-- down-tube depth;
-- top-tube thinness;
-- head-tube/front-frame transition;
-- seat-tube section;
-- matte-versus-gloss contrast;
-- physical integration of the Vector Line into the surface.
+Do not change the overall lighting style unless necessary to make the official tonal wordmark legible.
 
 ---
 
-## Branding lock
+## Velocity wordmark — critical lock
 
-### Velocity wordmark
+The down-tube Velocity wordmark remains a rejection-critical item.
 
-The down-tube wordmark is one of the primary purposes of this Master.
+Attempt 02 still uses generated lettering that does not faithfully preserve the official SVG geometry. Retry 03 must correct this.
 
-- use the exact official geometry from `assets/brand/velocity-logo.svg`;
-- preserve the approved location along the major central length of the down tube;
-- preserve longitudinal orientation aligned to the down tube;
-- treatment is **graphite gloss over Carbon Graphite matte**;
-- low contrast but clearly readable under studio lighting;
-- do not typeset `VELOCITY` with a generic font;
-- do not approximate the logo with ordinary italic, geometric or racing typography;
-- do not simplify, redraw or reinterpret the official letterforms;
-- do not move the logo toward the head tube or bottom bracket;
-- do not make it lime, white, silver or high-contrast.
+Requirements:
 
-If exact official wordmark geometry cannot be preserved, reject the image rather than substituting a lookalike.
+- reproduce the **exact custom geometry** of `assets/brand/velocity-logo.svg`;
+- preserve the distinctive custom `V`, `E`, `L`, `O`, `C`, `I`, `T`, `Y` shapes rather than substituting a generic racing/italic font;
+- position it longitudinally along the approved central/major down-tube region;
+- low-contrast graphite gloss over Carbon Graphite matte;
+- complete wordmark visible and uncropped;
+- no white, silver or lime treatment;
+- no additional Velocity wordmark elsewhere;
+- do not add a Velocity Mark to the head tube.
 
-### VECTOR model name
+If the wordmark cannot be rendered exactly, do not compensate by making it blurrier, darker or less visible. It must remain sufficiently readable to validate geometry.
 
-The rejected attempt placed `VECTOR` incorrectly. The retry must restore the official placement and treatment:
+---
 
-- small uppercase `VECTOR`;
-- **Velocity Lime `#D7FB04`**, not gray, graphite or white;
-- positioned on the **rear half of the top tube, close to the seat-tube region**;
-- must not sit near the head tube;
-- small technical identifier, not a headline;
-- do not enlarge, duplicate, center or move it forward;
+## VECTOR model name — preserve the successful correction
+
+Attempt 02 substantially corrected `VECTOR`. Preserve it.
+
+- uppercase `VECTOR`;
+- small technical identifier;
+- Velocity Lime `#D7FB04`;
+- on the rear half of the top tube, close to the seat-tube region;
+- do not move it toward the head tube;
+- do not enlarge it;
+- do not change it to gray, white or graphite;
 - do not integrate it into the Vector Line.
 
-### Head tube
-
-- must remain plain Carbon Graphite;
-- no Velocity Mark;
-- no `V`;
-- no wordmark;
-- no lettering.
-
-### Third-party branding
-
-No Shimano, SRAM, Campagnolo, Dura-Ace, Ultegra or any other real manufacturer/model text may appear anywhere.
+This item should change only if needed for exact placement consistency with the approved Side Profile Master.
 
 ---
 
-## Vector Line lock
+## Vector Line — critical localized correction
 
-Preserve the official v1.1 geometry exactly.
+Attempt 02 is still incorrect here.
 
-- extremely thin Velocity Lime `#D7FB04` line;
-- begins around the middle/front half of the top-tube area;
+The official line is:
+
+- a **single, extremely thin** Velocity Lime `#D7FB04` line;
+- begins approximately in the **middle/front half** of the top-tube area, not back near the `VECTOR` label or seat-tube region;
 - runs forward toward the head tube;
-- bends around the front frame transition;
-- descends only a **short, restrained segment** at the upper down-tube/head-tube transition;
+- bends tightly around the approved front-frame transition;
+- descends only a **short restrained segment** at the upper down-tube/head-tube transition;
 - terminates there;
-- does **not** continue along the long lower down tube;
-- does **not** create a large U-shaped or sweeping lime band around the head tube;
-- does **not** become a thick stripe;
-- no line on seat stays;
-- no line on chain stays;
+- does not continue toward the middle/lower down tube;
+- no U-shape;
+- no broad sweeping loop;
+- no thick band;
 - no glow;
-- no arrows;
-- no duplicated decorative striping.
+- no line on seat stays or chain stays.
 
-At close range the Vector Line must remain fine, technical and physically integrated into the frame finish. It must never read as a bright neon ribbon or thick decal.
+### Retry 03 Vector Line correction
 
----
+Starting from attempt 02:
 
-## Fork accent behavior
+1. remove the lime line from the rear portion of the top tube near `VECTOR`;
+2. restart the line farther forward, approximately around the middle/front half of the top tube as established by the approved Side Profile Master;
+3. keep it hairline-thin;
+4. tighten the bend around the front transition;
+5. shorten the descending section drastically so it ends near the upper down-tube/head-tube transition;
+6. do not let the line travel down the long down tube.
 
-The physical product uses bilateral/symmetrical lime slashes on the outer faces of the fork blades as defined in Vehicle Bible v1.2.
-
-Because this is a shallow drive-side Frame Detail:
-
-- only the physically visible fork accent may appear if the opposite blade is occluded;
-- do not force both slashes into view;
-- do not invent additional lime accents;
-- do not add any Velocity Mark to the fork or head tube.
-
-The fork accent is secondary and must not compete with the frame branding.
+The line must look integrated into the industrial finish, not like an added neon stripe.
 
 ---
 
-## Components and mechanical context
+## Fork accent — restore the physically visible approved slash
 
-Visible components must remain the same physical components from the approved Masters.
+Vehicle Bible v1.2 defines one small lime slash on the outer face of each fork blade.
 
-- one-piece integrated aero cockpit if the upper edge of the crop reaches it;
-- road hydraulic disc-brake architecture where visible;
+In the attempt-02 camera angle, the outer face of the drive-side/front-visible fork blade is sufficiently exposed that the approved slash should be visible.
+
+Retry 03 must:
+
+- restore **one small Velocity Lime slash on the physically visible outer fork face**;
+- match the approved slash scale and inclination;
+- keep it much smaller than the Vector Line;
+- do not create a large lime panel;
+- do not force the hidden opposite slash into view;
+- do not add a Velocity Mark, V or lettering to the fork or head tube.
+
+---
+
+## Mechanical context
+
+Preserve the mechanically plausible context from the approved Masters.
+
+- one-piece integrated aero cockpit where visible;
+- hydraulic disc architecture where visible;
 - electronic 2x12 drivetrain context where visible;
-- front derailleur present if included by the crop;
-- black road pedal mechanically connected to the crank if visible;
-- hardware dark and brand-neutral;
-- no exposed wires, hoses or cables;
-- no duplicated crank, derailleur, pedal or brake hardware;
-- do not allow component details to become the visual subject of this Master.
+- front derailleur present if its physical location is inside the crop;
+- dark brand-neutral components;
+- no Shimano, SRAM, Campagnolo, Dura-Ace, Ultegra or any other third-party text;
+- no exposed cables;
+- no duplicated or impossible components.
+
+Mechanics remain secondary to the frame.
 
 ---
 
-## Studio and lighting
+## Corrective retry lock — rejected attempt 02
 
-Match the approved Master family:
+Attempt 02 improved several items and must not regress them. Preserve its useful crop, restrained finish and corrected `VECTOR` treatment.
 
-- neutral dark graphite studio backdrop;
-- subtle dark floor or seamless studio surface where visible;
-- controlled premium product lighting;
-- directional edge/key light that reveals Carbon Graphite form and tonal branding;
-- no colored environmental light except the product's approved Velocity Lime accents;
-- no rider;
-- no props;
-- no outdoor environment;
-- no smoke;
-- no rain;
-- no motion blur;
-- no campaign-style speed effects.
+It is formally rejected for these remaining failures:
 
-Depth of field may be moderately shallow but must keep **the complete down-tube wordmark, Vector Line and VECTOR label sharp enough to validate**.
+1. **Vector Line starts too far rearward and remains too long** across the top tube;
+2. **Vector Line descends too far** around the front/down-tube transition;
+3. **Velocity wordmark still does not match the official SVG geometry**;
+4. **the physically visible fork slash is missing**;
+5. **head-tube / upper-down-tube junction remains too bulky** relative to the approved Masters.
 
----
-
-## Corrective retry lock — rejected attempt 01
-
-The first Frame Detail attempt is rejected. The retry must correct all of the following without introducing new changes:
-
-1. restore the approved frame geometry instead of the thicker/more angular generic aero-bike interpretation;
-2. restore `VECTOR` as a **small Velocity Lime identifier near the seat-tube/rear-half region of the top tube**;
-3. remove the incorrect gray/graphite `VECTOR` placed near the head tube;
-4. restore the Vector Line as an **extremely thin line** with only a short descent at the front transition;
-5. remove the thick lime band and long front/down-tube sweep from the rejected attempt;
-6. reproduce the official Velocity wordmark geometry instead of generic generated `VELOCITY` lettering;
-7. reduce visible carbon weave to a subtle material cue only;
-8. keep the frame matte/satin rather than visually busy or overly patterned;
-9. preserve the head tube as plain Carbon Graphite;
-10. preserve the useful close-up framing concept, but not the rejected attempt's redesigned surfaces.
-
-This retry is a correction of identity, not an opportunity to create a new variation.
+Retry 03 is a localized correction of these five items. Do not redesign or freely regenerate elements already correct.
 
 ---
 
 ## Immediate rejection rules
 
-Reject immediately if any of the following occurs:
+Reject immediately if:
 
-- frame geometry differs materially from the approved Masters;
-- top tube, head tube or down tube becomes visibly thicker/more angular than the approved bike;
-- invented facets, panels, fins, vents or sculpted aero features appear;
-- camera distortion makes tubes shorter, thicker or more curved than the real product;
-- crop omits or cuts through the down-tube Velocity wordmark;
-- official Velocity wordmark is replaced by generic typography or incorrect geometry;
-- wordmark becomes lime/white/silver/high-contrast;
-- `VECTOR` is gray/white/graphite instead of Velocity Lime;
-- `VECTOR` is near the head tube, enlarged, duplicated or moved away from the rear-half/seat-tube region;
-- Vector Line becomes thick;
-- Vector Line forms a large U-shaped/sweeping band around the head tube;
-- Vector Line extends down the long lower down tube;
-- Vector Line is missing from a clearly visible approved surface;
-- lime appears on seat stays or chain stays;
+- the frame no longer resembles the four approved Masters;
+- head tube remains oversized/bulky;
+- upper down tube/front transition remains enlarged or newly sculpted;
+- top tube becomes thicker or more angular;
+- official Velocity wordmark is replaced by generic generated lettering;
+- wordmark is cropped, white, lime or silver;
+- `VECTOR` moves away from the rear-half/seat-tube region or loses its small lime treatment;
+- Vector Line begins near `VECTOR`/seat tube rather than the middle/front half;
+- Vector Line remains thick or overly long;
+- Vector Line descends far down the down tube;
+- fork slash is absent despite the outer fork face being clearly visible;
+- extra lime appears on stays or elsewhere;
 - head-tube logo/mark appears;
-- external cables appear;
-- carbon texture becomes exaggerated woven checkerboard or a dominant visual pattern;
-- frame becomes full gloss or metallic;
 - third-party branding appears;
-- component geometry is duplicated or mechanically impossible;
-- wheels/cockpit/drivetrain dominate the composition instead of the frame;
-- image reads as a new frame design inspired by the Aero Vector rather than a close-up of the approved bicycle.
+- external cables appear;
+- carbon texture becomes dominant;
+- composition becomes a generic beauty shot or a different bicycle.
 
 ---
 
 ## Generation instruction
 
-> Using the approved Side Profile, Front 3/4, Rear 3/4 and Front View Masters as the authoritative physical references, produce a corrected premium studio Frame Detail photograph of the exact same Velocity Aero Vector. Preserve the useful drive-side shallow Front 3/4 close-up concept, but restore the approved bicycle geometry exactly: slim near-horizontal top tube, compact head tube, deep but correctly proportioned aero down tube, approved seat-tube and dropped-seat-stay relationships, and smooth monocoque transitions with no invented facets, vents or oversized superbike-style surfaces. The frame should dominate the image while keeping the complete down-tube wordmark visible. Reproduce the official `velocity-logo.svg` geometry exactly as low-contrast graphite gloss over Carbon Graphite matte; do not substitute generic VELOCITY lettering. Place the small uppercase `VECTOR` identifier in Velocity Lime on the rear half of the top tube near the seat tube, never near the head tube. Preserve the official Vector Line as an extremely thin Velocity Lime line running along the forward top tube, bending around the front transition and descending only a short distance at the upper down-tube/head-tube transition before terminating; do not create a thick band, U-shape or long descent. Keep the head tube unbranded. Keep carbon texture extremely subtle and the overall finish matte/satin. Preserve brand-neutral mechanics, no exposed cables, no third-party text, no lime on stays, and only the physically visible approved fork accent. The result must read as a documentary close-up of the same approved Aero Vector, not a redesign.
+> Perform a localized corrective edit of the latest rejected Frame Detail attempt 02 of the Velocity Aero Vector. Preserve its useful drive-side shallow Front 3/4 close-up composition, dark studio, restrained Carbon Graphite matte/satin finish, small lime VECTOR identifier near the seat-tube/rear-half of the top tube, and all already-correct mechanical context. Correct only the remaining identity failures using the four approved Aero Vector Masters as physical authority: (1) restore the compact approved head-tube and upper-down-tube proportions, reducing the bulky superbike-like front-frame mass without changing the rest of the frame; (2) replace the generated down-tube lettering with the exact custom geometry of the official `velocity-logo.svg`, rendered as low-contrast graphite gloss over matte Carbon Graphite and fully visible; (3) shorten and reposition the Vector Line so it begins around the middle/front half of the top tube, stays extremely thin, bends tightly around the front transition and descends only a short segment at the upper down-tube/head-tube junction before terminating; remove the rearward lime segment near VECTOR and remove the long descending sweep; (4) restore one small approved Velocity Lime slash on the physically visible outer fork blade; (5) change nothing else unless required for exact consistency with the approved Masters. No head-tube logo, no lime on stays, no external cables, no third-party branding, no invented facets or new frame geometry. This must remain the same approved Aero Vector, not a redesign.
 
 ---
 
@@ -339,25 +280,23 @@ Reject immediately if any of the following occurs:
 Approve only if all are true:
 
 - [ ] unmistakably the same Aero Vector as the four approved Masters;
-- [ ] frame is the dominant subject;
-- [ ] drive-side shallow Front 3/4 composition is controlled and low-distortion;
+- [ ] useful attempt-02 composition preserved;
+- [ ] head tube now matches the compact approved proportions;
+- [ ] upper down-tube/front transition no longer reads as an oversized superbike block;
 - [ ] top tube remains slim and near-horizontal;
-- [ ] head tube remains compact and consistent;
-- [ ] down-tube geometry matches the approved bike;
-- [ ] no invented facets/panels/fins/vents exist;
-- [ ] dropped-seat-stay relationship remains correct where visible;
-- [ ] Carbon Graphite matte/satin finish is preserved;
-- [ ] carbon texture is barely perceptible and non-dominant;
-- [ ] official Velocity wordmark geometry is correct, tonal graphite gloss and fully visible;
-- [ ] `VECTOR` is small, Velocity Lime and located near the seat-tube/rear-half region;
-- [ ] Vector Line is extremely thin, follows the approved v1.1 path and terminates after only a short front-transition descent;
+- [ ] Carbon Graphite matte/satin finish remains restrained;
+- [ ] carbon texture remains subtle;
+- [ ] exact official Velocity wordmark geometry is reproduced and fully visible;
+- [ ] `VECTOR` remains small, lime and near the seat-tube/rear-half region;
+- [ ] Vector Line begins in the middle/front half rather than beside `VECTOR`;
+- [ ] Vector Line remains extremely thin;
+- [ ] Vector Line descends only a short segment at the upper front transition and terminates there;
+- [ ] one small fork slash is visible on the exposed outer fork face;
 - [ ] no lime exists on stays;
-- [ ] head tube has no logo/mark;
+- [ ] head tube remains unbranded;
 - [ ] no exposed cables exist;
-- [ ] visible fork accent behavior is compatible with the bilateral v1.2 physical rule;
 - [ ] no third-party branding exists;
-- [ ] no component is duplicated or mechanically impossible;
-- [ ] lighting reveals material and tube form without redesigning the product;
-- [ ] studio remains consistent with the approved Master family.
+- [ ] no new geometry or decorative features were invented;
+- [ ] studio and crop remain consistent with the Master family.
 
-Any failure requires rejection and regeneration before this asset can become a Master.
+Any failure requires rejection before this asset can become a Master.
