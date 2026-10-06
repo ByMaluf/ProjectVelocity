@@ -96,6 +96,34 @@ Documentação correspondente:
 - `docs/prompts/aero-vector-frame-detail-master.md`
 - `docs/audits/aero-vector-frame-detail-preflight.md`
 
+## Cockpit Detail Master
+
+### Source / Master original
+
+`aero-vector-cockpit-detail-master.png`
+
+Este PNG é a **fonte visual oficial** da Aero Vector para o Cockpit Detail Master.
+
+O asset foi aprovado em 2026-10-06 após uma sequência de tentativas em que foram rejeitados cockpit convencional separado, branding real de terceiros, drift de câmera, ausência de `VECTOR`, deformação do wordmark e tratamento tonal incorreto da logo. O resultado final aprovado usa um enquadramento mais fechado, deliberadamente aceito por reforçar o caráter de detalhe técnico do cockpit.
+
+Este Master congela em close-up:
+
+- cockpit aero integrado / one-piece;
+- relação cockpit + head tube;
+- manetes road brand-neutral;
+- cabeamento invisível;
+- Carbon Graphite matte/satin;
+- Vector Line visível;
+- pequeno `VECTOR` lime;
+- aplicação tonal `VELOCITY` no down tube;
+- ausência de branding real de terceiros.
+
+Documentação correspondente:
+
+- `docs/master-assets/aero-vector-cockpit-detail-master.md`
+- `docs/prompts/aero-vector-cockpit-detail-master.md`
+- `docs/audits/aero-vector-cockpit-detail-preflight.md`
+
 ## Regra de consistência
 
 Novos masters devem representar a **mesma bicicleta física**, sem reinterpretar quadro, componentes, materiais, branding ou proporções.
@@ -107,6 +135,7 @@ Para futuras gerações, usar como referências visuais diretas, sempre que o â
 3. `aero-vector-rear-3-4-master.png`
 4. `aero-vector-front-view-master.png`
 5. `aero-vector-frame-detail-master.png`
+6. `aero-vector-cockpit-detail-master.png`
 
 Os PNGs aprovados têm prioridade visual sobre descrições abstratas quando um detalhe já estiver resolvido nos Masters.
 
