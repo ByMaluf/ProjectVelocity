@@ -590,19 +590,12 @@ Masters oficiais registrados no repositório:
 2. **Front 3/4 Master** — `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png`
 3. **Rear 3/4 Master** — `assets/bikes/aero/vector/master/aero-vector-rear-3-4-master.png`
 4. **Front View Master** — `assets/bikes/aero/vector/master/aero-vector-front-view-master.png`
+5. **Frame Detail Master** — `assets/bikes/aero/vector/master/aero-vector-frame-detail-master.png`
 
-Documentação oficial da Front View:
+Documentação oficial do Frame Detail:
 
-`docs/master-assets/aero-vector-front-view-master.md`
+`docs/master-assets/aero-vector-frame-detail-master.md`
 
 A próxima etapa oficial é:
 
-> **Velocity Aero Vector — Frame Detail Master**
-
-Prompt correspondente:
-
-`docs/prompts/aero-vector-frame-detail-master.md`
-
-Preflight correspondente:
-
-`docs/audits/aero-vector-frame-detail-preflight.md`
+> **Velocity Aero Vector — Cockpit Detail Master**
