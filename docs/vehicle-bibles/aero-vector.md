@@ -1,12 +1,12 @@
 # Vehicle Bible 01 — Velocity Aero Vector
 
-**Version:** `1.0`  
-**Status:** **Official / Frozen baseline**  
+**Version:** `1.1`  
+**Status:** **Official / Frozen current baseline**  
 **Product:** Velocity Aero Vector  
 **Line:** Velocity Aero  
 **Category:** Road / Performance
 
-> Esta Vehicle Bible é a fonte oficial de consistência visual da **Velocity Aero Vector**. Todo novo asset deste modelo deve obedecer a este documento e aos Master Assets aprovados. Mudanças futuras devem ser deliberadas e versionadas (`v1.1`, `v2.0` etc.); não devem acontecer silenciosamente durante uma nova geração de imagem.
+> Esta Vehicle Bible é a fonte oficial de consistência visual da **Velocity Aero Vector**. Todo novo asset deste modelo deve obedecer a este documento e aos Master Assets aprovados. Para detalhes visuais já resolvidos no Side Profile Master aprovado, o PNG oficial também é fonte de verdade. Mudanças futuras devem ser deliberadas e versionadas (`v1.2`, `v2.0` etc.); não devem acontecer silenciosamente durante uma nova geração de imagem.
 
 ---
 
@@ -136,9 +136,15 @@ O cockpit deve parecer parte do produto, não um componente genérico anexado ao
 
 ### Wheel branding
 
-- branding mínimo;
-- sem logotipos grandes ocupando o aro;
-- uma pequena aplicação tonal Velocity pode existir, desde que não concorra com o quadro.
+O Side Profile Master aprovado congela a aplicação:
+
+- exatamente **um Velocity Mark por roda**;
+- mark pequeno e discreto;
+- localizado na parte inferior do aro, aproximadamente na posição de `6 horas`;
+- mark oficial com leitura clara do `V` claro/branco e accent Velocity Lime;
+- sem segundo mark no mesmo aro;
+- sem wordmark `VELOCITY` nas rodas;
+- sem lettering nos pneus.
 
 ### Tires
 
@@ -170,8 +176,14 @@ A frenagem não deve virar protagonista visual do produto.
 - crankset de aparência premium e limpa;
 - cassette de relação visual fechada/performance;
 - rear derailleur eletrônico compacto;
+- front derailleur presente;
+- pedal road clipless preto presente e mecanicamente conectado ao crank;
 - nenhuma fiação externa visível;
 - nenhum branding real de terceiros deve ser inventado.
+
+### Pedal lock
+
+O Side Profile Master aprovado mostra o **pedal do lado de transmissão visivelmente preso ao braço do crank**, em posição aproximadamente frontal/direita. Ele passa a fazer parte da identidade mecânica congelada para os Master Assets e não pode ser omitido.
 
 ### Brand neutrality
 
@@ -268,17 +280,21 @@ Representar:
 - continuidade;
 - velocidade.
 
-### Official geometry
+### Official geometry — v1.1 aligned to approved Side Profile Master
+
+O Side Profile Master aprovado passa a definir a geometria visível oficial:
 
 - linha única;
 - extremamente fina;
 - Velocity Lime `#D7FB04`;
-- começa na região da junção **head tube / down tube**;
-- acompanha longitudinalmente a face lateral-superior do down tube;
-- percorre aproximadamente **70% do comprimento visual do down tube**;
-- termina antes da região do bottom bracket/crankset;
+- começa aproximadamente na região média/frontal do **top tube**;
+- percorre longitudinalmente o top tube em direção ao head tube;
+- contorna de forma marcada a transição frontal do quadro junto ao head tube;
+- desce apenas um trecho curto pela região superior do down tube / transição frontal;
+- termina nessa região, sem continuar até o bottom bracket;
 - não possui setas, texto ou efeitos glow;
-- termina de forma limpa e seca;
+- não existe faixa lime nos seat stays;
+- não existe faixa lime nos chain stays;
 - aplicação espelhada/coerente nos dois lados do frame.
 
 ### Integration rule
@@ -293,8 +309,9 @@ Além da Vector Line e do pequeno `VECTOR`, existe somente um accent secundário
 
 - pequeno slash/segmento lime na face externa do garfo;
 - inclinação visual coerente com a Vector Line;
-- muito menor que a aplicação do down tube;
-- sem formar grandes blocos de cor.
+- muito menor que a aplicação principal;
+- sem formar grandes blocos de cor;
+- sem Velocity Mark adicional no garfo ou head tube.
 
 Não adicionar outros accents lime sem revisão desta Vehicle Bible.
 
@@ -335,7 +352,7 @@ Não adicionar outros accents lime sem revisão desta Vehicle Bible.
 
 Uma Aero Vector correta deve ser reconhecível pela combinação abaixo:
 
-> **silhueta aero baixa + dropped seat stays + down tube profundo + cockpit one-piece + rodas 55 mm + Carbon Graphite matte + branding tonal gloss + Vector Line lime + VECTOR pequeno no top tube.**
+> **silhueta aero baixa + dropped seat stays + down tube profundo + cockpit one-piece + rodas 55 mm + Carbon Graphite matte + branding tonal gloss + Vector Line lime do top tube à transição frontal + VECTOR pequeno no top tube + pedal drive-side visível.**
 
 Se uma imagem perder essa combinação, ela não deve ser aceita como Master Asset da Aero Vector.
 
@@ -361,19 +378,22 @@ Os itens abaixo **não podem mudar entre assets da Aero Vector v1.x**, exceto me
 14. pneus slick pretos de aparência ~28 mm;
 15. freios a disco hidráulicos;
 16. transmissão eletrônica 2x12;
-17. componentes escuros e brand-neutral;
-18. Carbon Graphite como base;
-19. acabamento matte/satin dominante;
-20. branding Velocity tonal em graphite gloss no down tube;
-21. uso do SVG oficial da Velocity;
-22. `VECTOR` pequeno em lime no top tube próximo ao seat tube;
-23. Vector Line conforme geometria definida;
-24. pequeno accent lime no garfo;
-25. uso mínimo de Velocity Lime;
-26. canote aero;
-27. selim estreito de performance;
-28. ausência de branding real de terceiros inventado;
-29. linguagem visual premium/tecnológica.
+17. front derailleur presente;
+18. pedal road preto presente, preso ao crank e visível nos Masters em que o drive side esteja exposto;
+19. componentes escuros e brand-neutral;
+20. Carbon Graphite como base;
+21. acabamento matte/satin dominante;
+22. branding Velocity tonal em graphite gloss no down tube;
+23. uso do SVG oficial da Velocity;
+24. `VECTOR` pequeno em lime no top tube próximo ao seat tube;
+25. Vector Line conforme geometria v1.1 definida e Side Profile Master aprovado;
+26. pequeno accent lime no garfo;
+27. uso mínimo de Velocity Lime;
+28. exatamente um Velocity Mark na parte inferior de cada aro;
+29. canote aero;
+30. selim estreito de performance;
+31. ausência de branding real de terceiros inventado;
+32. linguagem visual premium/tecnológica.
 
 ---
 
@@ -399,6 +419,10 @@ Não aceitar assets em que a Aero Vector apresente:
 - geometria relaxada/endurance;
 - mudanças espontâneas de formato do frame;
 - mudança de quantidade/configuração de chainrings;
+- pedal drive-side omitido quando deveria estar visível;
+- Velocity Marks duplicados nas rodas;
+- logo ou mark adicional no head tube;
+- lime adicionado aos stays;
 - elementos futuristas sem função mecânica.
 
 ---
@@ -440,35 +464,38 @@ Ordem de produção:
 
 ### Master rule
 
-Após a aprovação do primeiro Side Profile Master, ele passa a ser uma **referência visual obrigatória adicional** a esta Vehicle Bible.
+O **Side Profile Master PNG aprovado** é referência visual obrigatória adicional a esta Vehicle Bible:
 
-Para novas gerações, o ideal é fornecer:
+`assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`
+
+Para novas gerações de Master Assets, fornecer sempre que tecnicamente possível:
 
 1. esta Vehicle Bible;
-2. o Side Profile Master;
+2. o Side Profile Master PNG como **input visual direto**;
 3. outros Master Assets aprovados relevantes ao ângulo solicitado;
 4. o SVG oficial da Velocity quando a aplicação da marca precisar ser reproduzida.
+
+Para vistas que exigem preservar a mesma bicicleta em outro ângulo, geração puramente textual não é considerada suficiente para aprovação como Master.
 
 ---
 
 ## 20. Side Profile Master Requirements
 
-O primeiro master deve:
+O Side Profile Master oficial aprovado:
 
-- mostrar a bicicleta inteira;
-- apresentar o **drive side** de forma consistente;
-- usar vista lateral limpa, praticamente ortográfica;
-- evitar perspectiva dramática;
-- manter as duas rodas visualmente no mesmo plano;
-- utilizar fundo de estúdio neutro/escuro que permita leitura completa da silhueta;
-- não incluir ciclista;
-- não incluir props;
-- não incluir cenário editorial complexo;
-- não usar motion blur;
-- deixar frame, branding, Vector Line, rodas e drivetrain claramente legíveis;
-- ser adequado para comparação visual com futuros assets.
+- mostra a bicicleta inteira;
+- apresenta o **drive side**;
+- usa vista lateral limpa, praticamente ortográfica;
+- evita perspectiva dramática;
+- mantém as duas rodas visualmente no mesmo plano;
+- utiliza fundo de estúdio neutro/escuro;
+- não inclui ciclista ou props;
+- deixa frame, branding, Vector Line, rodas, pedal e drivetrain claramente legíveis;
+- é a principal base de comparação visual para os próximos Masters.
 
-O objetivo do primeiro master é **definir o produto**, e não criar uma campanha publicitária.
+Arquivo oficial:
+
+`assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`
 
 ---
 
@@ -503,12 +530,15 @@ Ao criar novos prompts para a Aero Vector:
 
 - mencionar explicitamente `Velocity Aero Vector`;
 - tratar a bicicleta como **produto já existente**, nunca como um novo design;
+- consultar esta Vehicle Bible, o prompt específico e os Masters aprovados antes da geração;
 - instruir a preservar exatamente o frame e os componentes dos Master Assets;
 - separar claramente o que pode variar do que é invariável;
 - não pedir à IA para “reinterpretar”, “redesign”, “improve the frame” ou criar uma nova versão;
-- usar referências visuais aprovadas sempre que a ferramenta permitir;
+- usar o Side Profile Master PNG como input visual direto quando a ferramenta permitir;
+- se a ferramenta não puder receber a referência visual diretamente para uma nova vista Master, interromper a geração em vez de substituir a referência por descrição textual;
 - pedir ausência de logos de terceiros;
-- pedir fidelidade à logo oficial em vez de gerar lettering livre.
+- pedir fidelidade à logo oficial em vez de gerar lettering livre;
+- validar pedal, Vector Line, wheel marks e ausência de grafismos extras antes de propor aprovação.
 
 ---
 
@@ -516,24 +546,39 @@ Ao criar novos prompts para a Aero Vector:
 
 ### `v1.0`
 
-Esta versão congela a identidade visual base da Aero Vector antes do primeiro Side Profile Master.
+Congelou a identidade visual base da Aero Vector antes da aprovação do primeiro Side Profile Master.
 
-### Ajustes após o primeiro master
+### `v1.1`
 
-Se a primeira geração revelar necessidade de pequenos ajustes de execução — por exemplo, largura visual de uma seção do tubo ou posicionamento milimétrico da Vector Line — eles devem ser registrados como `v1.1`, e não aplicados silenciosamente.
+Alinha deliberadamente a Vehicle Bible ao **Side Profile Master aprovado** sem redesenhar o produto. Ajustes registrados:
 
-Mudanças que alterem significativamente a silhueta, identidade ou conceito exigem uma versão maior (`v2.0`).
+- geometria oficial da Vector Line corrigida para corresponder ao master aprovado;
+- pedal drive-side explicitamente congelado como requisito mecânico;
+- wheel branding congelado em exatamente um Velocity Mark por roda, na região inferior do aro;
+- ausência de mark no head tube e de lime nos stays explicitada;
+- Side Profile Master PNG promovido a referência visual direta obrigatória para novos Masters sempre que tecnicamente possível;
+- geração text-only de novas vistas não é suficiente para aprovação como Master Asset.
+
+Mudanças futuras que alterem significativamente silhueta, identidade ou conceito exigem uma versão maior (`v2.0`).
 
 ---
 
 ## 24. Current Status
 
-**Vehicle Bible 01 — Velocity Aero Vector v1.0: FROZEN BASELINE**
+**Vehicle Bible 01 — Velocity Aero Vector v1.1: OFFICIAL / FROZEN CURRENT BASELINE**
+
+Master aprovado:
+
+> **Velocity Aero Vector — Side Profile Master**
+
+Arquivo oficial:
+
+`assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`
 
 Próxima etapa oficial:
 
-> **Gerar e aprovar o Velocity Aero Vector — Side Profile Master.**
+> **Gerar e aprovar o Velocity Aero Vector — Front 3/4 Master usando o Side Profile Master PNG como referência visual direta.**
 
-O prompt mestre correspondente deve ser mantido em:
+Prompt correspondente:
 
-`docs/prompts/aero-vector-side-profile-master.md`
+`docs/prompts/aero-vector-front-3-4-master.md`
