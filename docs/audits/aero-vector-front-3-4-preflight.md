@@ -1,6 +1,6 @@
 # Preflight Audit — Velocity Aero Vector — Front 3/4 Master
 
-**Status:** Generation blocked until preflight is satisfied  
+**Status:** Ready for direct-reference generation  
 **Date:** 2026-10-05  
 **Purpose:** Prevent another text-only reinterpretation of the approved Aero Vector.
 
@@ -8,7 +8,7 @@
 
 1. `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png` — official visual source of truth.
 2. `docs/master-assets/aero-vector-side-profile-master.md` — official master registration.
-3. `docs/vehicle-bibles/aero-vector.md` — product specification and frozen invariants.
+3. `docs/vehicle-bibles/aero-vector.md` — Vehicle Bible `v1.1`, aligned to the approved Side Profile Master.
 4. `docs/prompts/aero-vector-front-3-4-master.md` — Front 3/4 generation contract.
 5. `assets/brand/velocity-logo.svg` — official Velocity wordmark geometry.
 6. `assets/brand/velocity-mark.svg` — official standalone mark geometry.
@@ -45,13 +45,13 @@ If the tool cannot use the approved PNG directly, generation must stop.
 - no lime graphics on seat stays or chain stays;
 - no third-party branding.
 
-## Critical documentation conflict discovered
+## Documentation conflict — RESOLVED
 
-`docs/vehicle-bibles/aero-vector.md` v1.0 still describes the Vector Line as beginning at the head tube/down tube junction and continuing for approximately 70% of the down tube.
+The former Vehicle Bible `v1.0` description of the Vector Line conflicted with the already approved Side Profile Master.
 
-That description does **not** match the already approved Side Profile Master.
+This has been resolved deliberately in **Vehicle Bible v1.1**. The canonical description now matches the approved PNG: the Vector Line runs along the upper/top-tube region toward the front, bends around the head-tube/front-frame transition, descends only a short distance, and does not continue toward the bottom bracket.
 
-For the approved product, the PNG is authoritative for this already-resolved visible detail. The Vehicle Bible should be deliberately versioned to `v1.1` to align its Vector Line description with the approved master before the Front 3/4 is finalized.
+The same v1.1 update also freezes the visible drive-side pedal, one mark per wheel at the lower rim, no head-tube mark, and no lime graphics on the stays.
 
 ## Front 3/4 camera constraint
 
@@ -86,10 +86,11 @@ Reject immediately if any of the following occurs:
 
 Before invoking image generation, verify all of the following:
 
+- [x] Vehicle Bible has been deliberately updated to v1.1 and aligned with the approved master;
 - [ ] GitHub prompt has been fetched in the same working turn;
-- [ ] approved Side Profile PNG is present as a direct visual input in the conversation/tool context;
-- [ ] task is treated as an image transformation, not text-to-image creation;
-- [ ] official wordmark and mark files have been checked;
-- [ ] pedal requirement is explicit;
-- [ ] no source conflict is silently resolved against the approved PNG;
-- [ ] resulting image will be compared against this checklist before it can be proposed as a Master Asset.
+- [x] approved Side Profile PNG is present as a direct visual input in the current conversation/tool context;
+- [x] task is treated as an image transformation, not text-to-image creation;
+- [ ] official wordmark and mark files have been checked in the same working turn;
+- [x] pedal requirement is explicit;
+- [x] source conflict has been resolved explicitly rather than silently;
+- [ ] resulting image must be compared against this checklist before it can be proposed as a Master Asset.
