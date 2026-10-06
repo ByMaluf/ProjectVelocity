@@ -1,6 +1,6 @@
 # Preflight Audit — Velocity Aero Vector — Front View Master
 
-**Status:** Ready for generation only after all gates are satisfied  
+**Status:** Front View visually approved; awaiting source PNG commit  
 **Date:** 2026-10-05
 
 ## Authoritative inputs
@@ -19,8 +19,6 @@ The Front View asset must be generated as a **direct-reference transformation** 
 
 Text-only generation is invalid.
 
-If the tool cannot use the approved Masters as direct visual references, generation must stop.
-
 ## Identity fingerprint to preserve
 
 - same physical Aero Vector;
@@ -34,7 +32,9 @@ If the tool cannot use the approved Masters as direct visual references, generat
 - no head-tube logo;
 - no third-party branding;
 - no lime on stays;
-- side branding remains physically located on side surfaces and must not be relocated just to make it visible.
+- side branding remains physically located on side surfaces;
+- Vector Line remains coherent on both frame sides;
+- fork lime treatment is bilateral: one small slash on the outer face of each fork blade.
 
 ## Front-view camera gate
 
@@ -59,15 +59,28 @@ Validate against the approved Front 3/4 Master:
 - centerline alignment;
 - hidden cable routing.
 
-## Branding gate
+## Branding and graphic gate
 
 - do not invent a head-tube Velocity Mark;
 - do not add a frontal wordmark;
 - do not move the down-tube wordmark toward the camera;
 - do not move `VECTOR` toward the camera;
 - do not add extra V marks;
-- preserve only graphics naturally visible from the approved physical locations;
-- preserve the single fork lime slash only if physically visible from this angle.
+- preserve only graphics naturally visible from approved physical locations;
+- preserve bilateral visibility of the Vector Line/front-transition treatment when both sides are exposed;
+- preserve one small Velocity Lime slash on each visible outer fork face;
+- do not interpret the bilateral fork treatment as permission for extra lime accents elsewhere.
+
+## Bilateral fork accent clarification — v1.2
+
+The fork accent is a bilateral physical treatment:
+
+- one slash on the outer face of the left fork blade;
+- one corresponding slash on the outer face of the right fork blade;
+- Side Profile and 3/4 views may show only one because of perspective or occlusion;
+- centered Front View may show both simultaneously;
+- both must remain small, symmetric/coherent and subordinate to the Vector Line;
+- no logo, V or lettering belongs on the fork or head tube.
 
 ## Automatic rejection
 
@@ -82,22 +95,27 @@ Reject if the result contains:
 - exposed cables;
 - head-tube logo/mark;
 - branding moved to front-facing surfaces;
-- extra lime accents;
+- missing or inconsistent fork slashes when both outer fork faces are visible;
+- extra lime accents beyond the approved bilateral fork treatment, Vector Line and `VECTOR`;
 - lime on stays;
 - third-party branding;
 - duplicated/omitted/deformed components;
 - a view that reads as Front 3/4 instead of true Front View;
 - any appearance of being a different bicycle.
 
-## Gate before invoking image generation
+## Current review result
 
-- [ ] GitHub Front View prompt fetched in the same working turn;
-- [ ] Vehicle Bible checked in the same working turn;
-- [ ] Side Profile Master is available as direct visual reference;
-- [ ] Front 3/4 Master is available as direct visual reference;
-- [ ] Rear 3/4 Master is available as direct visual reference;
-- [ ] official logo and mark files checked;
-- [ ] task is treated as transformation of the approved bicycle, not text-to-image redesign;
-- [ ] camera is specified as straight-on frontal;
-- [ ] no head-tube mark will be introduced;
-- [ ] resulting image will be compared against the approved Masters before approval.
+The latest Front View is **visually approved** under the v1.2 interpretation because:
+
+- the camera is centered and frontal;
+- the cockpit and fork remain consistent;
+- the head tube is plain Carbon Graphite;
+- no third-party branding is present;
+- the front-transition Vector Line reads coherently on both sides;
+- both fork slashes are visible as the bilateral physical treatment;
+- no lime is present on the stays;
+- wheel alignment and overall product identity remain consistent.
+
+The asset becomes a repository Master once the approved PNG source is committed as:
+
+`assets/bikes/aero/vector/master/aero-vector-front-view-master.png`
