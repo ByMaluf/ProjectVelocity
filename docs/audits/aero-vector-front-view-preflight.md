@@ -1,6 +1,6 @@
 # Preflight Audit — Velocity Aero Vector — Front View Master
 
-**Status:** Front View visually approved; awaiting source PNG commit  
+**Status:** Completed / Official Master approved and committed  
 **Date:** 2026-10-05
 
 ## Authoritative inputs
@@ -103,9 +103,9 @@ Reject if the result contains:
 - a view that reads as Front 3/4 instead of true Front View;
 - any appearance of being a different bicycle.
 
-## Current review result
+## Final review result
 
-The latest Front View is **visually approved** under the v1.2 interpretation because:
+The approved Front View passed the v1.2 validation because:
 
 - the camera is centered and frontal;
 - the cockpit and fork remain consistent;
@@ -116,6 +116,20 @@ The latest Front View is **visually approved** under the v1.2 interpretation bec
 - no lime is present on the stays;
 - wheel alignment and overall product identity remain consistent.
 
-The asset becomes a repository Master once the approved PNG source is committed as:
+## Official repository source
 
 `assets/bikes/aero/vector/master/aero-vector-front-view-master.png`
+
+Blob SHA at approval:
+
+`743a078d01d31e55da846cd0cc00f565b49f094c`
+
+The Front View is therefore closed as the **fourth official Aero Vector Master Asset**.
+
+Next gated asset:
+
+`docs/prompts/aero-vector-frame-detail-master.md`
+
+Preflight:
+
+`docs/audits/aero-vector-frame-detail-preflight.md`
