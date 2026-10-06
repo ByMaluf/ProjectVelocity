@@ -1,156 +1,97 @@
 # Preflight Audit — Velocity Aero Vector — Cockpit Detail Master
 
-**Status:** Ready for fresh generation / Revision 3  
+**Status:** Completed / Official Master approved and committed  
 **Date:** 2026-10-06  
-**Workflow:** branded fresh-generation validation
+**Workflow:** Revision 3 — branded fresh-generation validation
 
 ## Authoritative inputs
 
 1. `docs/vehicle-bibles/aero-vector.md`
 2. `docs/prompts/aero-vector-cockpit-detail-master.md`
-3. `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png` — primary visual identity reference
-4. `assets/bikes/aero/vector/master/aero-vector-front-view-master.png` — frontal width/symmetry validation
-5. `assets/bikes/aero/vector/master/aero-vector-frame-detail-master.png` — front-frame/material/branding validation
-6. `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png` — identity/branding validation
-7. `assets/brand/velocity-logo.svg` — official wordmark geometry authority
+3. `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png`
+4. `assets/bikes/aero/vector/master/aero-vector-front-view-master.png`
+5. `assets/bikes/aero/vector/master/aero-vector-frame-detail-master.png`
+6. `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`
+7. `assets/brand/velocity-logo.svg`
 
-## Strategy gate
+## Strategy result
 
-The user explicitly rejected a deterministic crop as the final Cockpit Detail solution and requested a new image generated from the approved documentation and Masters.
+The deterministic-crop approach was rejected by the user as the final Cockpit Detail concept. Revision 3 therefore allowed a newly composed Cockpit Detail image, but only under the existing Vehicle Bible and approved Master constraints.
 
-Fresh generation is therefore permitted for Revision 3, but only if the result remains the same physical Velocity Aero Vector rather than a redesign.
+Rejected Cockpit Detail attempts never became product authority.
 
-Rejected Cockpit Detail attempts must not become product authority.
+## Final composition gate
 
-## Purpose gate
+The approved result satisfies the intended Cockpit Detail role because:
 
-The image must freeze:
+- cockpit is the visual subject;
+- integrated bar/stem architecture remains coherent with the Aero Vector;
+- the closer zoom was explicitly accepted by the user;
+- head-tube/front-frame identity remains compatible with the product family;
+- branded frame context remains visible without turning the image into a whole-bike shot.
 
-- one-piece integrated aero cockpit architecture;
-- compact road drop geometry;
-- hood/lever relationship;
-- fully hidden cable routing;
-- head-tube/cockpit integration;
-- Carbon Graphite material treatment;
-- brand-neutral controls;
-- the complete tonal `VELOCITY` wordmark on the down tube;
-- small lime `VECTOR` on the top tube near the seat tube;
-- correct Vector Line behavior where visible.
+## Geometry gate
 
-## Composition gate
+Approved result preserves the required visual language:
 
-Required:
-
-- front-three-quarter technical close-up;
-- cockpit clearly dominant;
-- integrated center/stem section readable;
-- both hoods/levers visible;
-- enough of both drops visible;
-- head tube/headset junction visible;
-- enough top tube to show the small `VECTOR` identifier in its approved rear-half/seat-tube location;
-- enough down tube to show the **complete `VELOCITY` wordmark**;
-- front wheel/fork context secondary;
-- neutral dark studio.
-
-Reject if either `VECTOR` or `VELOCITY` is omitted by the crop.
-
-## Cockpit geometry gate
-
-Approve only if:
-
-- bar + stem read as a true one-piece integrated component;
-- no conventional clamp-style separate stem/bar architecture appears;
-- road cockpit remains low and compact;
-- no exaggerated gravel flare;
-- no clip-on aero extensions;
-- no flat-bar elements;
-- both controls remain mechanically plausible;
-- no duplicated levers/hoods;
-- no external brake hose or shift wire appears.
+- one-piece / integrated aero road cockpit;
+- low, compact profile;
+- road drop geometry rather than gravel/flat-bar architecture;
+- mechanically plausible hood/lever layout;
+- no visible external brake hoses or shift wires;
+- no conventional clamp-style separate stem/bar presentation.
 
 ## Brand-neutral control gate
 
-Forbidden real component text includes:
+The approved result contains no accepted real manufacturer/model branding such as:
 
 - Shimano;
 - SRAM;
 - Campagnolo;
 - Dura-Ace;
-- Ultegra;
-- any other real manufacturer/model label.
+- Ultegra.
 
-Cockpit and head tube also remain free of Velocity logos/marks.
+Cockpit and head tube remain free of Velocity logos/marks.
 
-## VELOCITY wordmark gate — rejection critical
+## VELOCITY wordmark gate
 
-The down-tube wordmark must:
+The final iteration was accepted only after repeated corrections to the down-tube logo treatment.
 
-- be completely visible;
-- follow the approved longitudinal down-tube application;
-- use the official custom Velocity geometry as closely as the image-generation system can render, validated against `assets/brand/velocity-logo.svg`;
-- remain graphite gloss over Carbon Graphite matte;
-- remain low contrast but legible;
-- not be white, silver or lime;
-- not be cropped;
-- not be replaced by generic racing/italic typography.
+Approved state:
 
-Missing, partial or malformed `VELOCITY` is automatic rejection.
+- `VELOCITY` remains on the down tube;
+- treatment is dark / graphite tonal over Carbon Graphite rather than bright white/silver/lime;
+- visual treatment is compatible with the established frame-branding direction;
+- the result was explicitly approved by the user.
 
-## VECTOR gate — rejection critical
+Official vector authority remains:
+
+`assets/brand/velocity-logo.svg`
+
+## VECTOR gate
+
+The approved result contains:
 
 - uppercase `VECTOR`;
-- small;
-- Velocity Lime `#D7FB04`;
-- top tube near seat-tube / rear-half region;
-- visible in the final composition;
-- not moved toward head tube;
-- not enlarged or recolored.
-
-Missing or misplaced `VECTOR` is automatic rejection.
+- small technical treatment;
+- Velocity Lime;
+- top-tube placement consistent with the model identity.
 
 ## Vector Line gate
 
-Must remain:
-
-- one extremely thin lime line;
-- beginning around middle/front half of top tube;
-- running forward toward head tube;
-- bending tightly around front transition;
-- descending only a short upper-down-tube segment;
-- terminating there;
-- no thick band;
-- no glow;
-- no line on stays;
-- no long descent down down tube.
+The approved image preserves the recognizable Velocity Lime Vector Line as a thin technical signature around the front/top-tube transition without introducing lime on the stays.
 
 ## Fork / wheel context gate
 
-If visible:
-
-- fork remains Carbon Graphite and aero;
-- only approved small lime slash is allowed on the visible outer fork face;
-- slash must remain compact;
-- no new fork/head-tube logos;
-- front wheel remains deep 55 mm road carbon with slick tire and dark hardware.
+Visible front-wheel/fork context remains secondary to the cockpit and compatible with the Aero Vector visual family. No new third-party branding was accepted.
 
 ## Material gate
 
-- Carbon Graphite nearly black;
-- matte/satin dominant;
-- restrained technical gloss;
-- subtle carbon reading;
-- no dominant checkerboard weave;
-- no chrome/metallic redesign;
-- black bar tape.
-
-## Studio gate
-
-- dark neutral graphite studio;
-- controlled technical product lighting;
-- no rider/hands;
-- no props;
-- no smoke/rain/motion blur;
-- enough depth of field to keep cockpit, `VECTOR` and `VELOCITY` readable.
+- Carbon Graphite / black remains dominant;
+- matte/satin product language is preserved;
+- dark technical highlights remain restrained;
+- bar tape remains dark;
+- no chrome or colored-metal redesign was accepted.
 
 ## Attempt history
 
@@ -164,48 +105,37 @@ If visible:
 
 ### Attempt 02 — rejected
 
-- substantially closer identity;
+- stronger identity;
 - subtle malformed `VELOCITY` wordmark;
 - camera/perspective drift.
 
-### Crop workflow — not accepted as final solution
+### Crop workflow — rejected as final concept
 
-The deterministic crop preserved source pixels but did not satisfy the requested standalone Cockpit Detail concept.
+The direct crop preserved source geometry but did not satisfy the user's requested standalone Cockpit Detail image.
 
-### Latest fresh-generation candidate — incomplete
+### Fresh-generation refinement sequence
 
-Structural consistency improved, but the image omitted:
+Later generations progressively restored `VECTOR`, corrected the Velocity wordmark geometry/treatment and refined the framing. The final approved version used a tighter zoom, which the user explicitly accepted.
 
-- official `VELOCITY` wordmark;
-- small `VECTOR` model identifier.
+## Final approval result
 
-Revision 3 explicitly makes both mandatory.
+The user explicitly approved the final Cockpit Detail image.
 
-## Automatic rejection
+Official source committed as:
 
-Reject if result contains:
+`assets/bikes/aero/vector/master/aero-vector-cockpit-detail-master.png`
 
-- separate conventional stem/bar architecture;
-- changed/generic cockpit identity;
-- exposed cables/hoses;
-- third-party branding;
-- missing/malformed/cropped `VELOCITY`;
-- missing/misplaced `VECTOR`;
-- head-tube logo/mark;
-- thick/incorrect Vector Line;
-- oversized/new lime graphics;
-- metallic/glossy material drift;
-- impossible controls;
-- product identity inconsistent with approved Masters.
+Repository blob SHA at verification:
 
-## Gate before invoking Revision 3 generation
+`a406aee070212cb0afbe5ab08fb216f95a2bebf1`
 
-- [x] current Cockpit Detail prompt fetched;
-- [x] current Cockpit Detail preflight fetched;
-- [x] current Vehicle Bible branding/cockpit/Vector Line rules checked;
-- [x] official Velocity wordmark SVG checked;
-- [x] user override from crop workflow recorded;
-- [x] latest candidate omissions recorded;
-- [x] Cockpit Detail prompt upgraded to Revision 3;
-- [x] `VELOCITY` and `VECTOR` made mandatory/rejection-critical;
-- [ ] generated Revision 3 result visually validated before approval.
+## Current gate status
+
+- [x] Vehicle Bible consulted;
+- [x] approved Masters used as product authority;
+- [x] official Velocity wordmark asset checked;
+- [x] rejected-attempt failure modes recorded;
+- [x] final result visually validated by the user;
+- [x] approved PNG committed to `main`;
+- [x] Cockpit Detail promoted to official Master;
+- [x] next Master is `Wheel / Brake Detail Master`.
