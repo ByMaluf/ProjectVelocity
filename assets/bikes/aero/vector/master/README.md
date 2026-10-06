@@ -69,6 +69,33 @@ Documentação correspondente:
 - `docs/prompts/aero-vector-front-view-master.md`
 - `docs/audits/aero-vector-front-view-preflight.md`
 
+## Frame Detail Master
+
+### Source / Master original
+
+`aero-vector-frame-detail-master.png`
+
+Este PNG é a **fonte visual oficial** da Aero Vector para o Frame Detail Master.
+
+O asset foi aprovado em 2026-10-06 após três tentativas de reconstrução rejeitadas e mudança deliberada para o workflow de **source-pixel preservation**. O resultado aprovado foi derivado do Front 3/4 Master fornecido como imagem-base editável, priorizando crop/reframe controlado e preservação da identidade física já aprovada.
+
+Este Master congela em close-up:
+
+- geometria e transições do frame;
+- Carbon Graphite matte/satin;
+- aplicação tonal do wordmark `VELOCITY` no down tube;
+- `VECTOR` lime no top tube;
+- Vector Line;
+- relação head tube / top tube / down tube;
+- fork accent visível;
+- contexto mecânico secundário.
+
+Documentação correspondente:
+
+- `docs/master-assets/aero-vector-frame-detail-master.md`
+- `docs/prompts/aero-vector-frame-detail-master.md`
+- `docs/audits/aero-vector-frame-detail-preflight.md`
+
 ## Regra de consistência
 
 Novos masters devem representar a **mesma bicicleta física**, sem reinterpretar quadro, componentes, materiais, branding ou proporções.
@@ -79,6 +106,7 @@ Para futuras gerações, usar como referências visuais diretas, sempre que o â
 2. `aero-vector-front-3-4-master.png`
 3. `aero-vector-rear-3-4-master.png`
 4. `aero-vector-front-view-master.png`
+5. `aero-vector-frame-detail-master.png`
 
 Os PNGs aprovados têm prioridade visual sobre descrições abstratas quando um detalhe já estiver resolvido nos Masters.
 
