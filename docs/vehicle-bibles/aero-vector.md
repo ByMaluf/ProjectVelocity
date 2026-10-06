@@ -584,18 +584,25 @@ Mudanças futuras que alterem significativamente silhueta, identidade ou conceit
 
 **Vehicle Bible 01 — Velocity Aero Vector v1.2: OFFICIAL / FROZEN CURRENT BASELINE**
 
-Masters oficiais já registrados no repositório:
+Masters oficiais registrados no repositório:
 
 1. **Side Profile Master** — `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`
 2. **Front 3/4 Master** — `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png`
 3. **Rear 3/4 Master** — `assets/bikes/aero/vector/master/aero-vector-rear-3-4-master.png`
+4. **Front View Master** — `assets/bikes/aero/vector/master/aero-vector-front-view-master.png`
 
-A **Front View Master** foi aprovada visualmente na revisão atual e aguarda apenas o PNG source ser salvo no repositório para registro documental definitivo.
+Documentação oficial da Front View:
 
-Arquivo previsto:
+`docs/master-assets/aero-vector-front-view-master.md`
 
-`assets/bikes/aero/vector/master/aero-vector-front-view-master.png`
+A próxima etapa oficial é:
+
+> **Velocity Aero Vector — Frame Detail Master**
 
 Prompt correspondente:
 
-`docs/prompts/aero-vector-front-view-master.md`
+`docs/prompts/aero-vector-frame-detail-master.md`
+
+Preflight correspondente:
+
+`docs/audits/aero-vector-frame-detail-preflight.md`
