@@ -17,56 +17,61 @@
 - quatro linhas;
 - quatro modelos;
 - processo de Vehicle Bible;
-- **Vehicle Bible 01 — Velocity Aero Vector v1.0**;
-- **Aero Vector — Side Profile Master aprovado e salvo no repositório**.
+- **Vehicle Bible 01 — Velocity Aero Vector v1.2**;
+- **Aero Vector — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório**.
 
 ## Etapa atual
 
-### Master Assets — Velocity Aero Vector
+### Vehicle Bible 02 — Velocity Trail Rift
 
-Primeiro master concluído:
+A fase de Master Assets da Aero Vector foi concluída.
+
+Masters oficiais da Aero Vector:
 
 - [x] Side Profile Master
+- [x] Front 3/4 Master
+- [x] Rear 3/4 Master
+- [x] Front View Master
+- [x] Frame Detail Master
+- [x] Cockpit Detail Master
+- [x] Wheel / Brake Detail Master
+- [x] Drivetrain Detail Master
 
-Próximo master:
-
-- [ ] **Front 3/4 Master**
-
-Fonte de verdade para a próxima geração:
+Fonte de verdade da Aero Vector encerrada em:
 
 1. `docs/vehicle-bibles/aero-vector.md`;
-2. `assets/bikes/aero/vector/master/aero-vector-side-profile-master.webp`;
-3. `docs/prompts/aero-vector-front-3-4-master.md`;
-4. assets oficiais de marca em `assets/brand/`.
+2. `assets/bikes/aero/vector/master/`;
+3. `docs/master-assets/`;
+4. `docs/prompts/`;
+5. `docs/audits/`;
+6. assets oficiais de marca em `assets/brand/`.
 
-Depois do Front 3/4:
+Próximo produto a ser congelado:
 
-- [ ] Rear 3/4 Master
-- [ ] Front View Master
-- [ ] Frame Detail Master
-- [ ] Cockpit Detail Master
-- [ ] Wheel / Brake Detail Master
-- [ ] Drivetrain Detail Master
+> **Velocity Trail Rift**
+
+Próxima atividade:
+
+> **Vehicle Bible 02 — Trail Rift**
 
 ## Próximas etapas macro
 
-1. concluir Master Assets da Aero Vector;
-2. Vehicle Bible 02 — Trail Rift;
-3. Master Assets Trail Rift;
-4. Vehicle Bible 03 — Urban Flow;
-5. Master Assets Urban Flow;
-6. Vehicle Bible 04 — E-Line Pulse;
-7. Master Assets E-Line Pulse;
-8. Photography Bible global;
-9. assets ambientais/campaigns;
-10. especificação final das páginas;
-11. conteúdo/copy final;
-12. Prompt Mestre de implementação em Markdown;
-13. implementação Next.js;
-14. revisão em browser;
-15. refinamento de UI e motion;
-16. acessibilidade/performance/SEO;
-17. deploy Vercel.
+1. Vehicle Bible 02 — Trail Rift;
+2. Master Assets Trail Rift;
+3. Vehicle Bible 03 — Urban Flow;
+4. Master Assets Urban Flow;
+5. Vehicle Bible 04 — E-Line Pulse;
+6. Master Assets E-Line Pulse;
+7. Photography Bible global;
+8. assets ambientais/campaigns;
+9. especificação final das páginas;
+10. conteúdo/copy final;
+11. Prompt Mestre de implementação em Markdown;
+12. implementação Next.js;
+13. revisão em browser;
+14. refinamento de UI e motion;
+15. acessibilidade/performance/SEO;
+16. deploy Vercel.
 
 ## Fluxo de prototipação
 
