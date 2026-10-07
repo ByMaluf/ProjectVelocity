@@ -124,6 +124,34 @@ Documentação correspondente:
 - `docs/prompts/aero-vector-cockpit-detail-master.md`
 - `docs/audits/aero-vector-cockpit-detail-preflight.md`
 
+## Wheel / Brake Detail Master
+
+### Source / Master original
+
+`aero-vector-wheel-brake-detail-master.png`
+
+Este PNG é a **fonte visual oficial** da Aero Vector para o Wheel / Brake Detail Master.
+
+O asset foi aprovado em 2026-10-06 por decisão explícita do usuário após comparação entre tentativas de refinamento do close-up. Ele passa a documentar o conjunto visual da roda dianteira, freio a disco e garfo aero, mantendo a Vehicle Bible e o Side Profile Master como autoridades superiores para wheel branding quando necessário.
+
+Este Master congela em close-up:
+
+- roda road 700c / deep-section carbon;
+- linguagem visual de aro equivalente ao padrão de 55 mm;
+- pneu slick preto;
+- hub e raios escuros;
+- freio a disco hidráulico road;
+- caliper brand-neutral;
+- garfo aero Carbon Graphite;
+- slash lime do garfo;
+- estúdio técnico dark/graphite.
+
+Documentação correspondente:
+
+- `docs/master-assets/aero-vector-wheel-brake-detail-master.md`
+- `docs/prompts/aero-vector-wheel-brake-detail-master.md`
+- `docs/audits/aero-vector-wheel-brake-detail-preflight.md`
+
 ## Regra de consistência
 
 Novos masters devem representar a **mesma bicicleta física**, sem reinterpretar quadro, componentes, materiais, branding ou proporções.
@@ -136,8 +164,9 @@ Para futuras gerações, usar como referências visuais diretas, sempre que o â
 4. `aero-vector-front-view-master.png`
 5. `aero-vector-frame-detail-master.png`
 6. `aero-vector-cockpit-detail-master.png`
+7. `aero-vector-wheel-brake-detail-master.png`
 
-Os PNGs aprovados têm prioridade visual sobre descrições abstratas quando um detalhe já estiver resolvido nos Masters.
+Os PNGs aprovados têm prioridade visual sobre descrições abstratas quando um detalhe já estiver resolvido nos Masters, exceto quando a própria documentação explicitar uma autoridade superior para um detalhe específico.
 
 A Vehicle Bible vigente é:
 
