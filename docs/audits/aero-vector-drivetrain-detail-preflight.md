@@ -192,7 +192,7 @@ Reject immediately if any appears:
 - [x] Side Profile Master drivetrain role checked in this working turn;
 - [x] Rear 3/4 Master cassette/derailleur role checked in this working turn;
 - [x] Drivetrain prompt created before generation;
-- [ ] current Drivetrain prompt fetched in generation turn;
-- [ ] current Drivetrain preflight fetched in generation turn;
-- [ ] relevant references reconfirmed;
+- [x] current Drivetrain prompt fetched in generation turn;
+- [x] current Drivetrain preflight fetched in generation turn;
+- [x] relevant references reconfirmed;
 - [ ] generated result visually validated before approval.
