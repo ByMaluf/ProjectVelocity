@@ -1,90 +1,134 @@
 # Preflight Audit — Velocity Trail Rift — Side Profile Master
 
-**Status:** Ready for fourth-generation candidate  
+**Status:** Ready for fifth-generation candidate  
 **Date:** 2026-10-07  
 **Workflow:** first visual freeze / drive-side side profile  
-**Revision:** 4 — candidate 03 graphic/branding correction
+**Revision:** 5 — Trail-specific studio gate + product/branding locks retained
 
 ## Authoritative inputs
 
 1. `docs/vehicle-bibles/trail-rift.md` v1.1
 2. `docs/12-product-identity-system.md`
-3. `docs/prompts/trail-rift-side-profile-master.md` Revision 4
-4. `assets/brand/velocity-logo.svg`
-5. `assets/brand/velocity-mark.svg`
-6. `docs/04-brand-guidelines.md`
-7. `docs/08-asset-strategy.md`
-8. `docs/09-vehicle-bible-process.md`
+3. `docs/photography/trail-rift-master-studio.md`
+4. `docs/prompts/trail-rift-side-profile-master.md` Revision 5
+5. `assets/brand/velocity-logo.svg`
+6. `assets/brand/velocity-mark.svg`
+7. `docs/04-brand-guidelines.md`
+8. `docs/08-asset-strategy.md`
+9. `docs/09-vehicle-bible-process.md`
 
-## Candidate history
+## Why Revision 5 exists
 
-### Candidate 01 — rejected
+The Rift must belong to the Velocity photography family without inheriting another bicycle's exact studio treatment.
 
-- product/component identity not distinct enough;
-- saddle/drivetrain/brakes insufficiently trail-specific;
-- generic lime drift;
-- malformed VELOCITY.
+Previous candidates established useful physical Trail direction, but the Master environment remained too close to a generic/polished dark product stage.
 
-### Candidate 02 — rejected
+Revision 5 formally separates:
 
-- stronger Trail stance/components;
-- but introduced third-party tire/fork branding;
-- gold/bronze stanchions;
-- extra lime on fork/chainstay/components;
-- random component text/numbers.
+- **brand-family continuity**: dark premium technical studio, controlled contrast, disciplined composition;
+- **Trail-specific atmosphere**: mineral/matte surfaces, more structural side lighting, deeper mechanical shadows and a grounded/rugged-premium feeling.
 
-### Candidate 03 — rejected
+This refinement does not authorize campaign scenery.
 
-Positive improvements:
+## Identity gate
 
-- black/dark suspension treatment;
-- cleaner brand-neutral component direction;
-- stronger wide-range 1x12 read;
-- trail brake scale and full-suspension silhouette remained convincing.
-
-Remaining Master-critical failures:
-
-- lime fork accent still appeared despite prohibition;
-- Rift Fracture became two tall/parallel stripe-like marks instead of two short offset fault shards;
-- wheel marks rendered as generic all-lime V symbols instead of the official white+lime Velocity Mark;
-- small colored component/adjuster accents remained;
-- VELOCITY wordmark still read as a generic reconstruction rather than the exact custom official geometry.
-
-Candidate 03 is not authoritative and must not be used as source pixels.
-
-## Physical identity gate
-
-- [x] size-M 29er Trail architecture frozen;
-- [x] full-suspension 150/140 concept frozen;
-- [x] wide/short cockpit frozen;
-- [x] short-nose broader-rear MTB saddle frozen;
-- [x] dropper mandatory;
-- [x] wide-range 1x12 trail drivetrain frozen;
-- [x] trail-specific large brake hardware frozen;
-- [x] text-free trail tires/rims defined;
-- [x] black frame protection defined.
+- [x] Product Identity System documented;
+- [x] Vehicle Bible v1.1 frozen;
+- [x] Trail saddle/dropper character explicit;
+- [x] Trail brake character explicit;
+- [x] wide-range 1x12 drivetrain character explicit;
+- [x] Rift Fracture v1.1 frozen;
+- [x] lime on fork/stays/components prohibited;
+- [x] zero component text required;
+- [x] dark/black stanchions required;
+- [x] branding fidelity Master-critical;
+- [x] Trail-specific Master Studio documented before generation.
 
 ## Composition gate
 
 - entire bike visible;
-- drive-side near-orthographic profile;
-- same visual wheel plane;
+- drive side toward camera;
+- near-orthographic side profile;
+- both wheel centers visually level;
+- wheels in the same visual plane;
 - front wheel straight;
+- camera around frame height;
 - no 3/4 drift;
-- no rider/stand/props;
-- dark technical studio only.
+- no rider/stand/props.
 
-## Suspension / component-color gate — rejection critical
+## Trail Master Studio gate — rejection critical
 
+### Background
+
+Required:
+
+- deep charcoal-to-graphite seamless studio;
+- subtle abstract mineral/stone-inspired microtexture;
+- low-contrast texture only;
+- dark tonal falloff;
+- no literal wall, cave, rock formation, mountain, forest or trail.
+
+### Floor
+
+Required:
+
+- dark matte/satin mineral floor;
+- faint microtexture;
+- grounded contact shadow;
+- restrained local reflection only.
+
+Reject:
+
+- wet floor;
+- puddles;
+- mirror-like reflection;
+- glossy road-showroom stage.
+
+### Lighting
+
+Required:
+
+- broad side-biased structural key light;
+- low-to-moderate fill;
+- controlled edge separation;
+- deeper localized shadows around suspension/frame cavities;
+- readable fork, shock, linkage, tires, brake hardware, cassette and protection;
+- neutral/slightly-cool graphite color temperature.
+
+The scene must reveal mechanical mass and tire/suspension volume.
+
+### Atmosphere
+
+Reject visible:
+
+- fog;
+- smoke;
+- dust;
+- mist;
+- rain;
+- particles;
+- red wash;
+- lime environmental glow;
+- blue neon;
+- orange sunset/campaign light.
+
+The Master environment must feel **grounded, mineral, rugged-premium and technical**, while remaining clean documentation-grade product photography.
+
+## Geometry / suspension gate — rejection critical
+
+- modern long/slack size-M 29er stance;
+- low standover;
+- robust protected down tube;
+- compact rear triangle;
 - single-crown ~150 mm fork;
-- black/dark ~36 mm-class stanchions;
+- dark/black ~36 mm-class stanchions;
 - no gold/bronze/Kashima-style treatment;
-- no colored fork knobs/decals;
-- black/dark air shock under top tube;
-- no red/blue/green adjustment accents;
-- four-bar / Horst-link plausible;
-- no floating/duplicated hardware;
-- all pivots/hardware black, dark graphite or neutral metal.
+- four-bar / Horst-link rear architecture;
+- compact black air shock under top tube;
+- ~140 mm rear-travel visual envelope;
+- no floating hardware;
+- no shock/frame intersections;
+- no hardtail / dual-crown / e-bike drift.
 
 ## Wheels / tires gate
 
@@ -92,135 +136,150 @@ Candidate 03 is not authoritative and must not be used as source pixels.
 - same diameter;
 - wide low-profile carbon trail rims;
 - black hubs/spokes;
-- text-free aggressive black 2.4–2.5 tires;
-- center blocks + side knobs visible;
-- no tire brand/model/size/pressure text;
+- aggressive black ~2.4–2.5 tires;
+- center blocks + side knobs readable;
+- tire sidewalls completely text-free;
+- no tan sidewall;
 - exactly one official Velocity Mark per wheel at ~6 o'clock.
 
 ## Official wheel-mark gate — rejection critical
 
-Each wheel mark must reproduce the brand logic of `assets/brand/velocity-mark.svg`:
+Each mark must follow `assets/brand/velocity-mark.svg`:
 
 - dominant light/white V body;
-- Velocity Lime angular accent attached to it;
+- Velocity Lime angular accent;
 - small/discreet;
-- identical official geometry front/rear;
+- same official geometry front/rear;
 - no generic all-lime V;
-- no extra rim marks;
+- no duplicate mark;
 - no rim wordmark.
 
 ## Brake gate
 
-- four-piston trail calipers;
-- front ~200 mm rotor;
-- rear ~180 mm rotor;
+- hydraulic 4-piston trail architecture;
+- front rotor ~200 visual;
+- rear rotor ~180 visual;
+- substantial dark calipers;
 - broad functional braking tracks/cutouts;
-- black/dark calipers;
-- no text/logos/numbers;
-- no road-minimalist hardware.
+- plausible hose/alignment;
+- no road-minimalist hardware;
+- no text/logos/numbers.
 
-## Drivetrain gate
+## Drivetrain gate — rejection critical
 
-- wireless/electronic 1x12;
-- exactly one chainring;
+- wireless/electronic MTB `1x12`;
+- exactly one front chainring;
 - no front derailleur;
+- robust dark trail crank arms;
 - wide-range MTB cassette;
-- robust clutch-style rear derailleur;
-- realistic narrow 12-speed chain;
-- black flat pedals;
-- no text/logos/model numbers;
+- largest sprocket visibly larger than small cogs;
+- robust clutch-style MTB rear derailleur;
+- one continuous realistic 12-speed chain;
+- chain not artificially thick;
+- black flat pedals attached;
+- no component text/logos/model numbers;
 - no rear shift cable.
 
-## Saddle / dropper gate
+## Saddle / dropper gate — rejection critical
 
 - short-nose MTB saddle;
 - compact length;
-- broader/rounder rear support;
-- subtle trail padding/volume;
-- black/text-free;
-- dropper present;
+- broader/rounder rear support than road saddle;
+- slightly more trail-appropriate volume/padding;
+- black and text-free;
+- telescopic dropper mandatory;
+- no rigid post;
 - no road-saddle silhouette.
 
-## Cable/routing gate
+## Cockpit / routing gate
 
+- ~780 mm riser bar;
+- short stem;
+- textured black grips;
+- compact levers;
+- dropper remote;
+- no text/brands;
 - only necessary brake/dropper hoses;
-- short controlled arcs;
-- front brake hose allowed;
-- no tangled loops around head tube;
+- no large tangled cable loops;
 - no rear shift cable.
 
-## VELOCITY branding gate — rejection critical
+## Material / component-color gate
+
+- Obsidian/Carbon Graphite nearly black;
+- matte/satin dominant;
+- restrained graphite gloss;
+- subtle carbon texture;
+- integrated black textured downtube protector;
+- integrated black textured chainstay protector;
+- dark hardware;
+- no gold/bronze/red/blue/green anodized component finishes;
+- no decorative chrome.
+
+## Branding gate — rejection critical
+
+### VELOCITY
 
 - use exact custom official geometry from `assets/brand/velocity-logo.svg`;
-- approved Aero Vector images may be consulted only for brand geometry/treatment, not product components;
-- wordmark on down tube, longitudinal;
+- complete wordmark on down tube;
+- longitudinal orientation;
 - graphite gloss over matte Carbon Graphite;
-- no generic bold sans-serif replacement;
-- no malformed O/C region;
-- no broken/misspelled/melted letters;
+- no generic font;
+- no malformed/broken/melted letters;
+- no white/lime full wordmark;
 - no head-tube logo.
 
-If exact geometry cannot be rendered faithfully, a clean blank down-tube region is preferable for the candidate to a visibly fake wordmark. Blank branding area still requires later correction before Master approval.
+If exact geometry cannot be rendered faithfully, a clean blank down-tube region is preferable to a visibly fake logo for the candidate. A blank region still requires later correction before final Master approval.
 
-## RIFT gate
+### RIFT
 
-- exactly one small uppercase `RIFT`;
-- Velocity Lime;
+- exactly one small uppercase lime label;
 - top tube near seat tube;
-- no duplicate label.
+- no duplicate model label.
 
-## Rift Fracture v1.1 gate — rejection critical
+### Readable-text rule
 
-Exactly two short geological-fault shards:
+The only readable text permitted anywhere is:
 
-- one visually ~35–45 mm long;
-- second visually ~20–30 mm long;
-- diagonal around 30–40° relative to tube axis;
-- slightly different angle/length;
-- clearly laterally offset;
-- gap roughly 12–20 mm;
-- not vertical/tall;
-- not parallel racing stripes;
-- not continuous;
-- no glow/arrows;
-- upper/front down tube near head tube.
+- official `VELOCITY`;
+- `RIFT`.
 
-## Lime-use gate — absolute
+Everything else must be blank/brand-neutral.
+
+## Rift Fracture / lime gate — rejection critical
+
+Rift Fracture:
+
+- exactly two short diagonal shards;
+- slightly different lengths;
+- clear lateral offset;
+- visible gap;
+- not a continuous line;
+- not tall/parallel racing stripes;
+- upper/front down tube near head tube;
+- no glow/arrows.
 
 Permitted lime only:
 
 1. `RIFT`;
 2. Rift Fracture;
-3. lime part of official wheel marks.
+3. lime portion of each official wheel mark.
 
-No lime on fork, head tube, stays, shock, linkage, crank, derailleur, brakes, pedals, cockpit, saddle, hubs, spokes or cables.
+No lime on fork, head tube, stays, shock, linkage, drivetrain, pedals, cockpit, saddle, cables, hubs or spokes.
 
 ## Zero component-text gate — absolute
 
-Only readable text allowed anywhere:
-
-- official `VELOCITY`;
-- `RIFT`.
-
-Reject any other readable word, number, logo, model code or decorative serial.
-
-## Studio gate
-
-- dark charcoal/graphite technical studio;
-- structural/volumetric Trail light;
-- controlled rim light;
-- soft grounded shadow;
-- no red editorial light;
-- no colored fog;
-- no outdoor scenery;
-- no distracting wet-floor spectacle.
+Reject any third-party or fake component branding, including examples such as FOX, RockShox, SRAM, Shimano, Maxxis, Dissector, Minion, Schwalbe, DT Swiss, Race Face, Renthal, OneUp, numeric fork decals or drivetrain group labels.
 
 ## Automatic rejection
 
 Reject immediately if any appears:
 
+- wet/polished showroom floor;
+- environment indistinguishable from another model's rigid studio template;
+- visible fog/smoke/dust/campaign atmosphere;
+- colored environmental light;
 - lime fork accent;
-- all-lime generic wheel V;
+- generic all-lime wheel V;
 - tall/parallel Rift Fracture stripes;
 - colored shock/fork adjusters;
 - gold/bronze stanchions;
@@ -232,17 +291,15 @@ Reject immediately if any appears:
 - impossible linkage;
 - missing dropper;
 - 3/4 drift;
-- campaign scenery.
+- literal outdoor scenery.
 
 ## Gate before invoking generation
 
-- [x] candidate 03 inspected and rejected;
-- [x] prompt revised to Revision 4 before retry;
-- [x] wheel-mark geometry failure documented;
-- [x] Rift Fracture failure documented;
-- [x] extra lime failure documented;
-- [x] colored component accent failure documented;
-- [x] wordmark fallback rule documented;
-- [ ] candidate 04 generated from scratch;
-- [ ] candidate 04 inspected against all gates;
+- [x] Trail-specific Master Studio documented first;
+- [x] prompt revised to Revision 5 before generation;
+- [x] current Vehicle Bible / Product Identity System consulted;
+- [x] current official Velocity logo and mark fetched in this working turn;
+- [x] environment distinction documented as line-specific, not model-versus-model comparison;
+- [ ] candidate 05 generated from scratch;
+- [ ] candidate 05 inspected against all gates;
 - [ ] user approval received before Master registration.
