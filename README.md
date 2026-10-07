@@ -16,9 +16,9 @@ O objetivo é construir uma experiência digital de fabricante premium — não 
 - Stack técnica definida.
 - Quatro linhas e quatro modelos iniciais definidos.
 - Processo de Vehicle Bible definido.
-- **Vehicle Bible 01 — Velocity Aero Vector v1.0 oficial.**
-- **Aero Vector — Side Profile Master aprovado e salvo no repositório.**
-- Próxima etapa: **Aero Vector — Front 3/4 Master**.
+- **Vehicle Bible 01 — Velocity Aero Vector v1.2 oficial / frozen baseline.**
+- **Aero Vector — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório.**
+- Próxima etapa: **Vehicle Bible 02 — Velocity Trail Rift**.
 
 ## Produtos da primeira versão
 
@@ -61,14 +61,28 @@ A primeira versão oficial terá **4 linhas + 4 modelos + 4 bicicletas**. Varian
 - [10 — Roadmap](docs/10-roadmap.md)
 - [11 — Decisions Log](docs/11-decisions-log.md)
 - [Vehicle Bible 01 — Aero Vector](docs/vehicle-bibles/aero-vector.md)
+- [Master Asset Registry — Aero Vector](assets/bikes/aero/vector/master/README.md)
 - [Master Asset — Aero Vector Side Profile](docs/master-assets/aero-vector-side-profile-master.md)
-- [Prompt — Aero Vector Front 3/4 Master](docs/prompts/aero-vector-front-3-4-master.md)
+- [Master Asset — Aero Vector Drivetrain Detail](docs/master-assets/aero-vector-drivetrain-detail-master.md)
 
-## Master Asset oficial atual
+## Aero Vector — Master Asset Set
 
-- `assets/bikes/aero/vector/master/aero-vector-side-profile-master.webp`
+A Aero Vector possui **8 Masters oficiais**:
 
-Esse asset é referência visual obrigatória para as próximas gerações da Aero Vector, junto da Vehicle Bible.
+1. `aero-vector-side-profile-master.png`
+2. `aero-vector-front-3-4-master.png`
+3. `aero-vector-rear-3-4-master.png`
+4. `aero-vector-front-view-master.png`
+5. `aero-vector-frame-detail-master.png`
+6. `aero-vector-cockpit-detail-master.png`
+7. `aero-vector-wheel-brake-detail-master.png`
+8. `aero-vector-drivetrain-detail-master.png`
+
+Todos os source PNGs estão em:
+
+`assets/bikes/aero/vector/master/`
+
+Esses assets, em conjunto com a Vehicle Bible e os assets oficiais de marca, formam a referência visual obrigatória da Aero Vector.
 
 ## Princípio de implementação responsiva
 
