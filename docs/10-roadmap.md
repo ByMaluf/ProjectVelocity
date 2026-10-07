@@ -18,7 +18,8 @@
 - quatro modelos;
 - processo de Vehicle Bible;
 - **Vehicle Bible 01 — Velocity Aero Vector v1.2**;
-- **Aero Vector — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório**.
+- **Aero Vector — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório**;
+- **Vehicle Bible 02 — Velocity Trail Rift v0.1 draft criada para revisão**.
 
 ## Etapa atual
 
@@ -26,37 +27,38 @@
 
 A fase de Master Assets da Aero Vector foi concluída.
 
-Masters oficiais da Aero Vector:
+A primeira proposta estruturada da Trail Rift está registrada em:
 
-- [x] Side Profile Master
-- [x] Front 3/4 Master
-- [x] Rear 3/4 Master
-- [x] Front View Master
-- [x] Frame Detail Master
-- [x] Cockpit Detail Master
-- [x] Wheel / Brake Detail Master
-- [x] Drivetrain Detail Master
+`docs/vehicle-bibles/trail-rift.md`
 
-Fonte de verdade da Aero Vector encerrada em:
+Status atual:
 
-1. `docs/vehicle-bibles/aero-vector.md`;
-2. `assets/bikes/aero/vector/master/`;
-3. `docs/master-assets/`;
-4. `docs/prompts/`;
-5. `docs/audits/`;
-6. assets oficiais de marca em `assets/brand/`.
+> **v0.1 — Draft / Review required before freeze**
 
-Próximo produto a ser congelado:
+Decisões centrais propostas para aprovação antes do `v1.0`:
 
-> **Velocity Trail Rift**
+- full-suspension 29er;
+- 150 mm front / 140 mm rear;
+- four-bar / Horst-link;
+- air shock sob o top tube;
+- drivetrain eletrônico/wireless 1x12;
+- flat pedals pretos;
+- pneus trail ~2.4–2.5";
+- Carbon Graphite / Obsidian Carbon;
+- logo Velocity tonal no down tube;
+- `RIFT` lime no top tube;
+- assinatura gráfica `Rift Fracture` com dois slashes diagonais offset;
+- um Velocity Mark pequeno por roda.
 
 Próxima atividade:
 
-> **Vehicle Bible 02 — Trail Rift**
+> **Revisar e aprovar a Vehicle Bible 02 → promover para v1.0 → criar o Prompt Master do Side Profile.**
+
+Nenhum Master Asset da Rift deve ser oficializado antes desse freeze.
 
 ## Próximas etapas macro
 
-1. Vehicle Bible 02 — Trail Rift;
+1. aprovar/freeze Vehicle Bible 02 — Trail Rift v1.0;
 2. Master Assets Trail Rift;
 3. Vehicle Bible 03 — Urban Flow;
 4. Master Assets Urban Flow;
