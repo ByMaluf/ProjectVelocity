@@ -1,15 +1,34 @@
 # Changelog
 
+## 2026-10-07
+
+- **Velocity Aero Vector — conjunto de Master Assets concluído oficialmente em 8/8.**
+- Drivetrain Detail Master aprovado e salvo em `assets/bikes/aero/vector/master/aero-vector-drivetrain-detail-master.png`.
+- Blob SHA verificado no `main`: `8388d6ec651199b07d98ea7b1460225a8a7a66bb`.
+- Drivetrain Detail final consolidado com drivetrain road 2x12, front derailleur, pedal road clipless, cassette/rear derailleur brand-neutral e ambientação dark/graphite alinhada aos demais Masters.
+- Documentação oficial criada em `docs/master-assets/aero-vector-drivetrain-detail-master.md`.
+- Audit do Drivetrain Detail encerrado como `APPROVED / OFFICIAL`.
+- `assets/bikes/aero/vector/master/README.md` atualizado para registrar os oito Masters oficiais.
+- Roadmap atualizado: a etapa atual passa de Master Assets da Aero Vector para **Vehicle Bible 02 — Velocity Trail Rift**.
+- Decisions Log atualizado para registrar a Aero Vector v1.2 e o encerramento formal do conjunto de Masters.
+
+## 2026-10-06
+
+- Frame Detail Master aprovado.
+- Cockpit Detail Master aprovado.
+- Wheel / Brake Detail Master aprovado e salvo em `assets/bikes/aero/vector/master/aero-vector-wheel-brake-detail-master.png`.
+- Consolidado o workflow de validação por Vehicle Bible + Masters aprovados + prompts/preflights versionados antes da geração.
+
 ## 2026-10-05
 
 - **Velocity Aero Vector — Side Profile Master aprovado oficialmente.**
 - O Side Profile aprovado passa a ser referência visual obrigatória da Aero Vector em conjunto com a Vehicle Bible.
-- Asset salvo no repositório em `assets/bikes/aero/vector/master/aero-vector-side-profile-master.webp`.
+- Asset salvo no repositório em `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`.
 - Documentação do master criada em `docs/master-assets/aero-vector-side-profile-master.md`.
 - Decisão de branding confirmada: a Aero Vector mantém a **logo completa oficial Velocity no down tube**, com aplicação tonal dark/graphite; o Velocity Mark permanece para aplicações secundárias menores.
 - Confirmado que dificuldades de reprodução de marca por ferramentas generativas não devem alterar o design oficial do produto.
 - Criado o Prompt Master do próximo asset: `docs/prompts/aero-vector-front-3-4-master.md`.
-- Próxima etapa oficial: gerar e aprovar o **Aero Vector Front 3/4 Master** usando o Side Profile aprovado como referência visual obrigatória.
+- Front 3/4, Rear 3/4 e Front View foram posteriormente aprovados como Masters oficiais da mesma bicicleta física.
 
 ## 2026-10-04
 
