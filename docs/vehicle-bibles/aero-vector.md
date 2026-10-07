@@ -584,6 +584,8 @@ Mudanças futuras que alterem significativamente silhueta, identidade ou conceit
 
 **Vehicle Bible 01 — Velocity Aero Vector v1.2: OFFICIAL / FROZEN CURRENT BASELINE**
 
+A sequência oficial de Master Assets está **concluída em 8/8**.
+
 Masters oficiais registrados no repositório:
 
 1. **Side Profile Master** — `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`
@@ -591,11 +593,23 @@ Masters oficiais registrados no repositório:
 3. **Rear 3/4 Master** — `assets/bikes/aero/vector/master/aero-vector-rear-3-4-master.png`
 4. **Front View Master** — `assets/bikes/aero/vector/master/aero-vector-front-view-master.png`
 5. **Frame Detail Master** — `assets/bikes/aero/vector/master/aero-vector-frame-detail-master.png`
+6. **Cockpit Detail Master** — `assets/bikes/aero/vector/master/aero-vector-cockpit-detail-master.png`
+7. **Wheel / Brake Detail Master** — `assets/bikes/aero/vector/master/aero-vector-wheel-brake-detail-master.png`
+8. **Drivetrain Detail Master** — `assets/bikes/aero/vector/master/aero-vector-drivetrain-detail-master.png`
 
-Documentação oficial do Frame Detail:
+Documentação do conjunto:
 
-`docs/master-assets/aero-vector-frame-detail-master.md`
+- `assets/bikes/aero/vector/master/README.md`
+- `docs/master-assets/`
+- `docs/prompts/`
+- `docs/audits/`
 
-A próxima etapa oficial é:
+O Drivetrain Detail Master, oitavo e último da sequência, foi aprovado em 2026-10-07 e verificado no `main` com blob SHA:
 
-> **Velocity Aero Vector — Cockpit Detail Master**
+`8388d6ec651199b07d98ea7b1460225a8a7a66bb`
+
+A fase de **Master Assets da Velocity Aero Vector está formalmente encerrada**.
+
+A próxima etapa oficial do projeto é:
+
+> **Vehicle Bible 02 — Velocity Trail Rift**
