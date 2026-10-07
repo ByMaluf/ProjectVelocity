@@ -1,12 +1,12 @@
 # Vehicle Bible 02 — Velocity Trail Rift
 
-**Version:** `1.0`  
+**Version:** `1.1`  
 **Status:** **Official / Frozen current baseline**  
 **Product:** Velocity Trail Rift  
 **Line:** Velocity Trail  
 **Category:** MTB / Trail
 
-> Esta Vehicle Bible é a fonte oficial de consistência física e visual da **Velocity Trail Rift**. A baseline abaixo foi aprovada em 2026-10-07 para permitir a criação do primeiro Master Asset. Mudanças futuras devem ser deliberadas, versionadas e nunca introduzidas silenciosamente durante geração de imagens.
+> Esta Vehicle Bible é a fonte oficial de consistência física e visual da **Velocity Trail Rift**. A baseline v1.0 foi aprovada em 2026-10-07 e a v1.1 refina a identidade própria do modelo após avaliação do primeiro candidato visual. Mudanças futuras devem ser deliberadas, versionadas e nunca introduzidas silenciosamente durante geração de imagens.
 
 ---
 
@@ -19,6 +19,8 @@
 **Arquitetura oficial:** full-suspension carbon trail bike, rodas 29"
 
 `Rift` remete a ruptura, fenda, relevo e terreno quebrado. A identidade deve comunicar controle, agressividade técnica, tração, estabilidade, absorção de impacto e velocidade fora do asfalto.
+
+A Rift deve ser reconhecível como produto próprio mesmo sem branding. Ela não pode depender apenas de logo, cor ou grafismos para se diferenciar.
 
 ---
 
@@ -47,6 +49,12 @@ A Rift adiciona à linguagem Velocity:
 - confiança em terreno técnico.
 
 Visualmente deve parecer baixa, plantada, larga na dianteira, musculosa sem excesso de massa e tecnicamente sofisticada. A agressividade vem da geometria, suspensão, pneus e proporções, não de excesso de decals.
+
+### Product-character rule
+
+A Rift deve comunicar sua categoria também pelos componentes. Selim, cockpit, freios, drivetrain, rodas, pneus, suspensão, pedais e proteções não podem parecer peças genéricas reutilizadas apenas para manter consistência de marca.
+
+A consistência Velocity deve vir de qualidade, materiais, branding e disciplina visual; a identidade do produto deve vir de sua arquitetura e função.
 
 ---
 
@@ -86,6 +94,8 @@ A Rift deve ser reconhecível em silhueta por:
 
 > **29er full-suspension + fork longa + top tube baixo + shock integrado ao front triangle + rear triangle compacto + cockpit curto/largo.**
 
+O frame não deve parecer uma road bike engrossada nem uma bicicleta genérica com suspensão adicionada depois.
+
 ---
 
 ## 5. Suspension Architecture
@@ -99,6 +109,8 @@ A Rift deve ser reconhecível em silhueta por:
 - acabamento black/dark graphite;
 - boost thru-axle plausível;
 - nenhum branding real.
+
+A fork deve transmitir rigidez lateral e capacidade de impacto, com presença visual maior que uma fork de uso leve.
 
 ### Rear
 
@@ -119,12 +131,14 @@ Não aceitar hardtail, dual-crown, coil shock oversized de downhill, linkage imp
 - rise moderado;
 - short stem ~`35–45 mm`;
 - clamp de 35 mm como linguagem visual;
-- grips pretos;
+- grips pretos com volume e textura MTB visíveis;
 - brake levers compactos;
 - dropper remote discreto;
 - cockpit baixo/agressivo;
 - sem stem longo de XC;
 - sem drop bar.
+
+O cockpit deve parecer robusto, largo e preparado para controle em terreno técnico, sem perder acabamento premium.
 
 Rear brake e dropper usam routing prioritariamente interno após entrada no frame. Front brake hose pode permanecer visível e bem organizado na fork. Drivetrain wireless não deve exibir shift cable traseiro.
 
@@ -139,13 +153,16 @@ Rear brake e dropper usam routing prioritariamente interno após entrada no fram
 - perfil robusto e relativamente baixo, nunca aero/deep-section;
 - largura interna visual ~`30 mm`;
 - hubs e spokes pretos;
+- leitura visual compatível com aproximadamente 28–32 spokes;
 - construção robusta.
 
 ### Tires
 
 - pneus trail tubeless-ready ~`2.4–2.5"`;
 - pretos;
-- tread agressivo com side knobs claros;
+- carcassa visualmente volumosa;
+- tread agressivo com center blocks e side knobs claramente legíveis;
+- side knobs pronunciados para leitura de curva/tração;
 - sem tan sidewall;
 - sem lettering real.
 
@@ -166,8 +183,14 @@ Rear brake e dropper usam routing prioritariamente interno após entrada no fram
 - rotor dianteiro visual ~`200 mm`;
 - rotor traseiro visual ~`180 mm`;
 - calipers pretos/dark graphite;
+- corpo de caliper visualmente mais volumoso e funcional que um conjunto road minimalista;
+- rotor com pista de frenagem e recortes compatíveis com uso trail, sem aparência delicada de road rotor;
 - mangueiras organizadas;
 - nenhum branding real.
+
+### Brake character lock
+
+Os freios devem transmitir potência e controle térmico. Não usar exatamente a mesma leitura visual de um sistema road apenas em escala maior.
 
 ---
 
@@ -176,14 +199,29 @@ Rear brake e dropper usam routing prioritariamente interno após entrada no fram
 - transmissão MTB eletrônica/wireless;
 - configuração `1x12`;
 - exatamente uma chainring dianteira;
-- crankset preto/dark graphite;
+- crankset preto/dark graphite com braços visualmente robustos e próprios para trail;
 - narrow-wide chainring plausível;
 - wide-range 12-speed-style cassette;
-- rear derailleur MTB moderno e compacto;
+- maior sprocket traseiro claramente maior que os demais, sem virar exagero de downhill;
+- rear derailleur MTB moderno, compacto e robusto, com leitura de clutch/chain management;
 - sem front derailleur;
 - sem shift cable traseiro;
 - chain mecanicamente plausível;
 - nenhum branding real.
+
+### Drivetrain robustness rule
+
+A robustez do drivetrain não deve ser simulada por uma corrente artificialmente grossa.
+
+Uma corrente moderna de 12 velocidades continua relativamente estreita. A leitura mais robusta deve vir do conjunto:
+
+- cassette wide-range;
+- chainring única;
+- crank arms mais parrudos;
+- derailleur MTB de corpo e cage apropriados;
+- chainstay protector;
+- chain management;
+- relação espacial compatível com pneus e rear triangle de trail.
 
 ### Pedal lock
 
@@ -203,12 +241,25 @@ Rear brake e dropper usam routing prioritariamente interno após entrada no fram
 
 ## 10. Saddle & Dropper Post
 
-- short-nose MTB saddle, preto e brand-neutral;
+### Saddle
+
+- short-nose MTB saddle;
+- preto e brand-neutral;
+- comprimento compacto;
+- traseira visualmente um pouco mais larga que um selim road de performance;
+- padding/volume discretamente maior e mais apropriado a trail;
+- bordas arredondadas e robustas;
+- não reutilizar a silhueta longa, estreita e minimalista de um selim road.
+
+### Dropper
+
 - dropper post telescópico obrigatório;
 - acabamento black/Carbon Graphite;
 - curso visual equivalente a aproximadamente `170 mm` em tamanho M;
 - cabeamento interno;
 - sem seatpost rígido como baseline.
+
+O conjunto saddle + dropper deve comunicar capacidade de movimentação corporal e descida técnica.
 
 ---
 
@@ -216,7 +267,7 @@ Rear brake e dropper usam routing prioritariamente interno após entrada no fram
 
 ### Primary body color
 
-**Obsidian Carbon / Carbon Graphite** — quase preto, ligeiramente mais bruto/mineral que a Aero Vector.
+**Obsidian Carbon / Carbon Graphite** — quase preto, com leitura ligeiramente mais bruta/mineral e estrutural.
 
 ### Main finish
 
@@ -254,6 +305,8 @@ Usar exclusivamente:
 - nunca redesenhar por IA;
 - nunca substituir por lettering digitado/genérico.
 
+Se o wordmark sair deformado, bugado ou com geometria incorreta, a imagem não pode ser promovida a Master final mesmo que o produto esteja bom.
+
 ### Model name — RIFT
 
 - `RIFT` uppercase;
@@ -269,20 +322,23 @@ Usar exclusivamente:
 
 A **Rift Fracture** é a assinatura gráfica exclusiva do modelo e representa uma ruptura controlada no terreno.
 
-Geometria oficial v1.0:
+### Geometria oficial v1.1
 
-- dois segmentos curtos diagonais em Velocity Lime;
-- paralelos ou quase paralelos;
-- levemente deslocados/offset entre si;
-- gap claro entre os dois;
+- exatamente dois segmentos curtos diagonais em Velocity Lime;
+- os segmentos não formam uma linha contínua;
+- possuem comprimentos ligeiramente diferentes;
+- apresentam deslocamento lateral claro entre si, como duas bordas separadas de uma falha;
+- podem ter inclinações próximas, mas não devem parecer duas faixas paralelas decorativas;
+- existe gap visível entre os dois;
 - aplicados na região superior/frontal do down tube, próxima ao head tube;
 - não atravessam o head tube;
-- pequenos em relação ao frame;
-- sem glow, setas ou preenchimento grande;
 - não continuam pelo tubo inteiro;
-- não aparecem nos stays.
+- não viram stripe longitudinal;
+- não aparecem no garfo;
+- não aparecem nos stays;
+- sem glow, setas ou preenchimento grande.
 
-A Rift Fracture deve parecer integrada industrialmente ao quadro e ser claramente distinta da Vector Line da Aero Vector.
+A Rift Fracture deve parecer integrada industrialmente ao quadro e possuir leitura própria, sem copiar grafismos de outros modelos Velocity.
 
 ---
 
@@ -293,13 +349,31 @@ A Rift Fracture deve parecer integrada industrialmente ao quadro e ser clarament
 - pivôs, eixos e parafusos em black/dark metal;
 - sem hardware cromado decorativo.
 
+A proteção funcional deve ser visível o suficiente para reforçar a natureza trail do produto, sem parecer um acessório plástico oversized.
+
 ---
 
 ## 15. Product Identity Fingerprint
 
 Uma Rift correta deve ser reconhecível pela combinação:
 
-> **29er full-suspension + 150/140 mm trail stance + single-crown robusta + air shock sob o top tube + geometria longa/slack + cockpit curto/largo + 1x12 + dropper + pneus 2.4–2.5 agressivos + Carbon Graphite + VELOCITY tonal no down tube + RIFT lime + Rift Fracture dupla/offset.**
+> **29er full-suspension + 150/140 mm trail stance + single-crown robusta + air shock sob o top tube + geometria longa/slack + cockpit curto/largo + 1x12 wide-range robusto + dropper + short-nose MTB saddle + pneus 2.4–2.5 agressivos + freios 4 pistões com grandes rotores + flat pedals + proteção funcional + Carbon Graphite + VELOCITY tonal no down tube + RIFT lime + Rift Fracture dupla/offset.**
+
+### Component character lock
+
+A identidade da Rift precisa continuar legível mesmo se logo, `RIFT` e lime forem temporariamente ocultados.
+
+O observador deve reconhecer uma trail bike premium pelo conjunto de:
+
+- suspensão e linkage;
+- fork robusta;
+- pneus e rims MTB;
+- drivetrain 1x wide-range;
+- freios trail;
+- cockpit largo/curto;
+- selim/dropper próprios de MTB;
+- flat pedals;
+- proteções de uso técnico.
 
 ---
 
@@ -318,33 +392,36 @@ Uma Rift correta deve ser reconhecível pela combinação:
 11. short stem;
 12. riser bar largo ~780 mm;
 13. dropper obrigatório;
-14. pneus agressivos ~2.4–2.5";
-15. carbon rims robustos de perfil baixo;
-16. freios hidráulicos 4 pistões;
-17. rotor front ~200 / rear ~180 visual;
-18. drivetrain eletrônico/wireless `1x12`;
-19. sem front derailleur;
-20. flat pedals premium pretos;
-21. Obsidian/Carbon Graphite matte-satin;
-22. Velocity wordmark tonal no down tube;
-23. uso exclusivo do SVG oficial da marca;
-24. `RIFT` pequeno em lime no top tube;
-25. Rift Fracture com dois segmentos diagonais offset;
-26. uso mínimo de lime;
-27. sem lime nos stays;
-28. chainstay protector preto;
-29. downtube protector preto;
-30. exatamente um Velocity Mark por roda;
-31. componentes brand-neutral;
-32. nenhuma marca real de suspensão, drivetrain, freios ou pneus;
-33. nenhuma bateria/motor;
-34. linguagem premium/agressiva/controlada.
+14. short-nose MTB saddle de traseira mais larga/robusta que saddle road;
+15. pneus agressivos ~2.4–2.5";
+16. carbon rims robustos de perfil baixo;
+17. freios hidráulicos 4 pistões;
+18. rotor front ~200 / rear ~180 visual;
+19. calipers e rotors com leitura trail, não road minimalista;
+20. drivetrain eletrônico/wireless `1x12`;
+21. cassette wide-range claramente MTB;
+22. sem front derailleur;
+23. flat pedals premium pretos;
+24. Obsidian/Carbon Graphite matte-satin;
+25. Velocity wordmark tonal no down tube;
+26. uso exclusivo do SVG oficial da marca;
+27. `RIFT` pequeno em lime no top tube;
+28. Rift Fracture v1.1 com dois segmentos curtos assimétricos/offset;
+29. uso mínimo de lime;
+30. sem lime no garfo, stays ou componentes;
+31. chainstay protector preto;
+32. downtube protector preto;
+33. exatamente um Velocity Mark por roda;
+34. componentes brand-neutral;
+35. nenhuma marca real de suspensão, drivetrain, freios ou pneus;
+36. nenhuma bateria/motor;
+37. linguagem premium/agressiva/controlada.
 
 ---
 
 ## 17. Forbidden Changes
 
-Não aceitar Masters com hardtail, motor/bateria, 27.5/mullet sem revisão, dual-crown, drop bar, stem longo de XC, pneus semi-slick/gravel, rim aero profundo, front derailleur, drivetrain 2x, pedal road clipless, coil shock oversized de DH, vermelho dominante, grandes áreas lime, lime nos stays, Vector Line copiada, logo redesenhada, logos reais, cabos em loops excessivos, linkage impossível, shock atravessando frame, seatpost rígido ou elementos sci-fi sem função.
+Não aceitar Masters com hardtail, motor/bateria, 27.5/mullet sem revisão, dual-crown, drop bar, stem longo de XC, pneus semi-slick/gravel, rim aero profundo, front derailleur, drivetrain 2x, pedal road clipless, saddle road estreito/reutilizado, brake hardware com leitura road minimalista, coil shock oversized de DH, vermelho dominante, grandes áreas lime, lime no garfo ou stays, grafismo copiado de outro modelo, logo redesenhada, logos reais, cabos em loops excessivos, linkage impossível, shock atravessando frame, seatpost rígido ou elementos sci-fi sem função.
 
 ---
 
@@ -381,8 +458,9 @@ O primeiro Master deve:
 - mostrar o drive side;
 - usar side profile limpo, com perspectiva mínima;
 - manter as duas rodas no mesmo plano visual;
-- mostrar fork, shock, linkage, drivetrain, dropper, pneus e pedais com legibilidade;
-- usar estúdio dark/graphite neutro;
+- mostrar fork, shock, linkage, drivetrain, dropper, saddle, pneus, freios e pedais com legibilidade;
+- materializar o Product Identity Fingerprint, não apenas branding;
+- usar estúdio técnico dark/graphite pertencente à família Velocity, mas com leitura de luz mais robusta e volumétrica que uma apresentação puramente aero;
 - não incluir rider, props, lama ou ação;
 - congelar a geometria física antes de qualquer campanha.
 
@@ -394,9 +472,11 @@ O primeiro Master deve:
 
 - dark graphite studio;
 - alto contraste com leitura mecânica clara;
+- iluminação mais volumétrica e estrutural, adequada à massa da suspensão e pneus;
 - rim light controlada;
 - pouca dramatização de perspectiva nas vistas estruturais;
-- sem poeira/neblina nos Masters de definição.
+- sem poeira/neblina nos Masters de definição;
+- mesma família premium Velocity, sem copiar literalmente o desenho de luz de outro produto.
 
 ### Campaigns após Masters
 
@@ -408,14 +488,16 @@ Montanha, rocha, floresta, trilhas técnicas, poeira, névoa, pôr do sol e ling
 
 - mencionar `Velocity Trail Rift` explicitamente;
 - tratar a bicicleta como produto existente depois do primeiro Master;
-- consultar Vehicle Bible e Masters antes de gerar;
+- consultar Vehicle Bible, `docs/12-product-identity-system.md` e Masters antes de gerar;
 - preservar suspensão/linkage;
 - especificar 29er/full-suspension/1x12/dropper;
+- explicitar component character de trail: saddle, brakes, drivetrain, tires, cockpit, pedal e protections;
+- não reutilizar visualmente componentes de outro modelo apenas para manter consistência de marca;
 - exigir componentes brand-neutral;
 - proibir logos reais;
 - usar `assets/brand/velocity-logo.svg` como autoridade de branding;
 - não aceitar lettering livre como substituto da marca;
-- validar pedal, shock, pivots, chain path, brakes, tires e wheel size antes de aprovação.
+- validar pedal, shock, pivots, chain path, brakes, tires, saddle, dropper e wheel size antes de aprovação.
 
 ---
 
@@ -427,7 +509,7 @@ Definiu a proposta inicial e os pontos abertos para aprovação.
 
 ### v1.0
 
-Congela, após aprovação explícita em 2026-10-07:
+Congelou, após aprovação explícita em 2026-10-07:
 
 - full-suspension 29er;
 - 150/140 mm;
@@ -442,14 +524,28 @@ Congela, após aprovação explícita em 2026-10-07:
 - Rift Fracture dupla/offset;
 - um Velocity Mark pequeno por roda.
 
+### v1.1
+
+Refina a identidade própria do produto após o primeiro candidato visual:
+
+- formaliza a regra de que consistência Velocity não significa reutilização visual de componentes entre modelos;
+- reforça saddle MTB short-nose com traseira mais larga/robusta;
+- diferencia visualmente freios trail 4-piston/200–180 mm de hardware road minimalista;
+- reforça o drivetrain 1x12 wide-range, crank/derailleur/chain management como fonte de robustez sem engrossar artificialmente a corrente;
+- reforça pneus, cockpit, flat pedals, proteção funcional e suspensão como identidade de categoria;
+- revisa a Rift Fracture para dois segmentos curtos, assimétricos e offset, evitando leitura de duas faixas genéricas;
+- proíbe lime no garfo;
+- exige que a identidade do modelo permaneça legível mesmo sem grafismos;
+- reforça que wordmark deformado impede promoção a Master.
+
 ---
 
 ## 24. Current Status
 
-**Vehicle Bible 02 — Velocity Trail Rift v1.0: OFFICIAL / FROZEN CURRENT BASELINE**
+**Vehicle Bible 02 — Velocity Trail Rift v1.1: OFFICIAL / FROZEN CURRENT BASELINE**
 
-Nenhum Master da Rift foi aprovado ainda.
+O primeiro candidato de Side Profile foi visualmente promissor, mas **não foi aprovado como Master**. A revisão identificou necessidade de maior identidade própria nos componentes e de fidelidade total do wordmark oficial.
 
 Próxima etapa oficial:
 
-> **Criar o Prompt Master do Trail Rift Side Profile → gerar e validar o Side Profile Master.**
+> **Revisar o Prompt Master do Trail Rift Side Profile com a baseline v1.1 → gerar novo candidato do zero → validar identidade, mecânica e branding antes de qualquer registro como Master.**

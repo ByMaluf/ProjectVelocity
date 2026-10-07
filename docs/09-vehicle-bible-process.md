@@ -68,10 +68,28 @@ Ela documenta:
 ### 7. Signature Features
 Elementos que tornam o modelo reconhecível.
 
-### 8. Visual Invariants
+### 8. Product Identity Fingerprint
+
+Cada Vehicle Bible deve explicar por que aquele produto é reconhecível **sem depender apenas de logo, cor ou grafismo**.
+
+Seguir `docs/12-product-identity-system.md` e congelar, quando aplicável:
+
+- silhueta;
+- arquitetura mecânica;
+- cockpit;
+- selim/canote;
+- rodas/pneus;
+- freios;
+- drivetrain;
+- suspensão;
+- pedais;
+- proteções;
+- assinatura gráfica exclusiva.
+
+### 9. Visual Invariants
 Itens que **não podem mudar** em imagens futuras.
 
-### 9. Allowed Variations
+### 10. Allowed Variations
 Itens que podem mudar sem alterar a identidade.
 
 Exemplo:
@@ -82,14 +100,20 @@ Exemplo:
 - presença de ciclista;
 - clima.
 
-### 10. Official Views
+### 11. Official Views
 Assets considerados referência oficial.
 
-### 11. Photography Direction
+### 12. Photography Direction
 Regras específicas do modelo.
 
-### 12. Prompt Base
+### 13. Prompt Base
 Prompt estrutural reutilizável para novos assets.
+
+## Regra de identidade entre produtos
+
+A consistência da Velocity deve ser percebida como **família industrial**, não como repetição dos mesmos componentes em bicicletas diferentes.
+
+Uma nova bicicleta não deve copiar automaticamente frame, saddle, freios, drivetrain, cockpit, pneus, pedais ou grafismos de um modelo anterior. Cada componente deve ser validado contra categoria, uso e personalidade do modelo em questão.
 
 ## Consistência entre chats
 
@@ -98,11 +122,25 @@ A Vehicle Bible textual aumenta muito a consistência, mas **não é garantia ma
 Para máxima fidelidade, o pacote deve conter:
 
 1. Vehicle Bible;
-2. assets mestres;
-3. Visual Invariants explícitos;
-4. prompt-base;
-5. logo/branding oficial em arquivo;
-6. referências visuais do produto.
+2. Product Identity Fingerprint;
+3. assets mestres;
+4. Visual Invariants explícitos;
+5. prompt-base;
+6. logo/branding oficial em arquivo;
+7. referências visuais do produto.
+
+## Validação do primeiro Master
+
+Antes de aprovar o Side Profile inicial, validar separadamente:
+
+1. marca;
+2. categoria;
+3. identidade própria do modelo;
+4. plausibilidade mecânica;
+5. assinatura gráfica;
+6. fidelidade do branding oficial.
+
+Um produto pode estar bonito e ainda ser rejeitado se falhar em qualquer desses pontos.
 
 ## Ordem de criação aprovada
 
