@@ -62,11 +62,13 @@ A possibilidade de variantes/famílias está aprovada conceitualmente, mas fica 
 - criar Master Assets primeiro;
 - usar referências oficiais em gerações posteriores;
 - logo SVG oficial não deve ser reinventada por IA;
-- prompts de geração são documentos oficiais no GitHub: se um prompt precisar mudar, ele deve ser atualizado no repositório **antes** da nova geração.
+- prompts de geração são documentos oficiais no GitHub: se um prompt precisar mudar, ele deve ser atualizado no repositório **antes** da nova geração;
+- assets aprovados devem ser salvos como PNG source/master no repositório antes de serem promovidos a fonte de verdade;
+- quando um detalhe de branding gerado divergir do asset oficial, o SVG oficial continua sendo a autoridade superior para geometria da marca.
 
-## Aero Vector v1.0
+## Aero Vector v1.2
 
-A Vehicle Bible da **Velocity Aero Vector** está congelada como baseline oficial `v1.0`.
+A Vehicle Bible da **Velocity Aero Vector** está congelada como baseline oficial `v1.2`.
 
 Decisões principais:
 
@@ -85,12 +87,14 @@ Decisões principais:
 - pneus slick pretos de aparência aproximada de 28 mm;
 - freios hidráulicos a disco;
 - drivetrain eletrônico road 2x12;
+- front derailleur presente;
+- pedal road clipless preto como parte da identidade mecânica congelada;
 - componentes brand-neutral e predominantemente escuros;
 - Carbon Graphite matte/satin como base;
 - **logo completa oficial Velocity** aplicada tonalmente em dark/graphite no down tube;
 - `VECTOR` pequeno no top tube próximo ao seat tube;
 - Vector Line lime como assinatura gráfica direcional do frame;
-- pequeno accent lime no garfo;
+- slashes lime bilaterais/simétricos nas faces externas do garfo, visíveis conforme câmera/oclusão;
 - canote aero e selim estreito de performance;
 - nenhum branding real de terceiros inventado.
 
@@ -98,32 +102,44 @@ Decisões principais:
 
 1. **Logo completa Velocity:** down tube, aplicação principal da marca.
 2. **VECTOR:** identificação pequena do modelo no top tube.
-3. **Velocity Mark:** aplicações secundárias pequenas, principalmente componentes como rodas.
+3. **Velocity Mark:** aplicações secundárias pequenas, principalmente rodas.
 4. **Vector Line:** assinatura gráfica exclusiva do modelo.
 
 A logo completa não deve ser removida do design oficial apenas para facilitar geração por IA. Limitações de ferramenta não definem o produto.
 
-### Side Profile Master
+### Master Asset Set — concluído
 
-O **Velocity Aero Vector — Side Profile Master** foi aprovado oficialmente em 2026-10-05.
+A **Velocity Aero Vector possui 8/8 Master Assets oficiais aprovados**:
 
-Asset:
+1. **Side Profile Master** — `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`
+2. **Front 3/4 Master** — `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png`
+3. **Rear 3/4 Master** — `assets/bikes/aero/vector/master/aero-vector-rear-3-4-master.png`
+4. **Front View Master** — `assets/bikes/aero/vector/master/aero-vector-front-view-master.png`
+5. **Frame Detail Master** — `assets/bikes/aero/vector/master/aero-vector-frame-detail-master.png`
+6. **Cockpit Detail Master** — `assets/bikes/aero/vector/master/aero-vector-cockpit-detail-master.png`
+7. **Wheel / Brake Detail Master** — `assets/bikes/aero/vector/master/aero-vector-wheel-brake-detail-master.png`
+8. **Drivetrain Detail Master** — `assets/bikes/aero/vector/master/aero-vector-drivetrain-detail-master.png`
 
-`assets/bikes/aero/vector/master/aero-vector-side-profile-master.webp`
+O Drivetrain Detail Master foi o oitavo e último asset desta sequência. Seu source PNG foi verificado no `main` com blob SHA:
 
-Documentação:
+`8388d6ec651199b07d98ea7b1460225a8a7a66bb`
 
-`docs/master-assets/aero-vector-side-profile-master.md`
+A fase de Master Assets da Aero Vector está encerrada.
 
-A partir desta aprovação, qualquer novo asset deve representar **a mesma bicicleta física**, usando simultaneamente a Vehicle Bible e o Side Profile Master como referências.
+### Regras de autoridade visual
 
-### Próximo Master Asset
+A partir do encerramento do conjunto:
 
-> **Velocity Aero Vector — Front 3/4 Master**
+- a Vehicle Bible define as invariantes do produto;
+- os oito PNGs aprovados materializam essas invariantes visualmente;
+- o Side Profile Master continua sendo a principal referência lateral/global;
+- Masters de detalhe devem ser usados para suas áreas específicas;
+- `assets/brand/velocity-logo.svg` e `assets/brand/velocity-mark.svg` permanecem autoridades superiores para geometria exata da marca;
+- artefatos generativos não devem criar novos componentes, logos, grafismos ou regras de produto.
 
-Prompt oficial:
+### Próxima etapa
 
-`docs/prompts/aero-vector-front-3-4-master.md`
+> **Vehicle Bible 02 — Velocity Trail Rift**
 
 ## Component System
 
