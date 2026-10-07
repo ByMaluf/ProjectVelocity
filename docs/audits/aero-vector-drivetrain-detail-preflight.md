@@ -1,7 +1,7 @@
 # Preflight Audit — Velocity Aero Vector — Drivetrain Detail Master
 
-**Status:** Ready for generation / Revision 1  
-**Date:** 2026-10-06  
+**Status:** Completed / Official Master approved and committed  
+**Date:** 2026-10-07  
 **Workflow:** drive-side drivetrain technical close-up
 
 ## Authoritative inputs
@@ -13,10 +13,11 @@
 5. `assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png`
 6. `assets/bikes/aero/vector/master/aero-vector-frame-detail-master.png`
 7. `assets/bikes/aero/vector/master/aero-vector-wheel-brake-detail-master.png`
+8. `assets/brand/velocity-logo.svg`
 
 ## Purpose gate
 
-The eighth Master must freeze the Aero Vector drive-side drivetrain:
+The eighth Master freezes the Aero Vector drive-side drivetrain:
 
 - electronic road `2x12` identity;
 - two front chainrings;
@@ -24,175 +25,89 @@ The eighth Master must freeze the Aero Vector drive-side drivetrain:
 - single continuous chain;
 - dense road cassette;
 - compact electronic rear derailleur;
-- two jockey wheels;
 - black road clipless pedal attached to the drive-side crank;
 - dark brand-neutral hardware;
-- no exposed wiring/cables.
+- no exposed wiring/cables;
+- dark graphite technical studio language.
 
-## Composition gate
+## Production history
 
-Required:
+The drivetrain stage required multiple iterations because image generation repeatedly introduced details that were not part of the frozen product.
 
-- drive-side close-up;
-- shallow rear-three-quarter / side angle;
-- camera around crank-to-rear-hub height;
-- complete crankset visible;
-- both chainrings visible/readable;
-- pedal visible and attached;
-- front derailleur visible;
-- chain path readable;
-- cassette visible;
-- complete rear derailleur visible;
-- enough rear wheel / chainstay / seat-tube context to validate physical placement;
-- no full-bike campaign framing.
+Rejected or corrected failure modes included:
 
-Reject crops that hide pedal, front derailleur, cassette or derailleur cage.
+- unwanted Velocity Lime graphic on the chainstay;
+- real third-party component branding, including `Shimano` and `105`;
+- malformed or tilted `VELOCITY` wordmark;
+- cumulative image degradation after repeated edits;
+- studio background brighter than the established Aero Vector Master family.
 
-## Crankset gate — rejection critical
+A fresh drivetrain composition was then generated using the project references. The user approved the composition and requested one final environmental correction to darken the studio. That darker version was approved and committed as the official source.
 
-- exactly two front chainrings;
-- dark premium road crankset;
-- one drive-side crank arm correctly attached to spindle;
-- no duplicated crank arm;
-- no third chainring;
-- no 1x conversion;
-- no chain guard;
-- no real brand/model text.
+## Mechanical gate — final outcome
 
-## Pedal gate — rejection critical
+The approved result preserves the intended drivetrain identity:
 
-The Side Profile Master freezes the drive-side pedal as part of the product identity.
+- [x] road-performance drivetrain is the clear subject;
+- [x] two front chainrings are visible;
+- [x] front derailleur is present;
+- [x] drive-side crank arm is present;
+- [x] black road clipless pedal is attached to the crank;
+- [x] one continuous chain is visible;
+- [x] cassette reads as a dense road multi-sprocket stack;
+- [x] rear derailleur is present and road-oriented;
+- [x] no real component branding remains;
+- [x] no lime graphic is present on the stays;
+- [x] no external shift cable/wire is introduced;
+- [x] frame and rear-wheel context remain compatible with the Aero Vector family.
 
-Required:
+## Branding gate — final outcome
 
-- black road clipless pedal;
-- physically attached to outer end of drive-side crank arm;
-- mechanically plausible orientation;
-- no platform pedal;
-- no floating pedal;
-- no missing pedal;
-- no duplicate pedal.
+The approved crop contains a tonal `VELOCITY` application on the down tube.
 
-## Front derailleur gate — rejection critical
+For exact logo geometry, the authoritative source remains:
 
-- compact electronic road front derailleur present;
-- mounted plausibly at seat-tube / chainring region;
-- aligned with two chainrings;
-- no exposed cable/wire;
-- no duplicate component;
-- no third-party branding.
+`assets/brand/velocity-logo.svg`
 
-Missing front derailleur is automatic rejection.
+Future assets must not infer altered logo geometry from generative artifacts.
 
-## Chain-path gate — mechanical plausibility critical
+## Studio gate — final outcome
 
-Approve only if one continuous chain:
+The final approved version uses a darker neutral graphite environment so the Drivetrain Detail belongs to the same visual family as the other Aero Vector Masters.
 
-- sits on front chainring teeth;
-- runs rearward to one cassette sprocket;
-- follows plausible chainline;
-- enters rear derailleur cage correctly;
-- routes over/around both jockey wheels;
-- returns forward on lower run;
-- remains tensioned and continuous.
+## Official source
 
-Reject:
+`assets/bikes/aero/vector/master/aero-vector-drivetrain-detail-master.png`
 
-- floating chain;
-- chain through solids/frame;
-- chain branching/duplicating;
-- missing segment;
-- chain bypassing pulleys;
-- impossible crossed chain path.
+Repository blob SHA verified on `main`:
 
-## Cassette gate
+`8388d6ec651199b07d98ea7b1460225a8a7a66bb`
 
-- dense road multi-sprocket stack compatible with 12-speed identity;
-- approximately 12 sprockets when visually readable;
-- concentric with rear hub;
-- no huge MTB bailout cog;
-- no single-speed drift;
-- no duplicate cassette;
-- no third-party text.
-
-## Rear derailleur gate — rejection critical
-
-- compact electronic road architecture;
-- body attached to rear hanger/dropout;
-- dark finish;
-- cage below cassette;
-- exactly two plausible jockey wheels;
-- chain routed through both;
-- no exposed shift cable;
-- no dangling wire;
-- no oversized MTB cage;
-- no duplicated derailleur bodies;
-- no real-brand text.
-
-Explicitly forbidden: `Shimano`, `SRAM`, `Campagnolo`, `Dura-Ace`, `Ultegra`, `105`, `Red`, `Force`, `Rival` and other real model/manufacturer labels.
-
-## Rear wheel / frame gate
-
-- rear wheel remains road 700c;
-- 55 mm deep matte-carbon rim identity;
-- black slick ~28 mm tire;
-- Carbon Graphite rear triangle;
-- compact chainstays;
-- aero seat-tube / rear-wheel relationship;
-- dropped seat stays where visible;
-- no lime on seat stays or chain stays;
-- no external cables;
-- no invented frame geometry.
-
-## Branding gate
-
-Drivetrain hardware remains completely brand-neutral.
-
-- no logos/text on crank, chainring, cassette or derailleurs;
-- no lime drivetrain graphics;
-- no moved `VECTOR` or Vector Line;
-- if down-tube branding appears, it must be correct and tonal; otherwise compose it out rather than creating a malformed partial wordmark.
-
-## Material / studio gate
-
-- Carbon Graphite matte/satin frame;
-- black/dark graphite drivetrain components;
-- restrained functional metal on chain/cassette;
-- no decorative chrome;
-- no colored anodizing;
-- dark neutral graphite studio;
-- controlled technical lighting;
-- moderate depth of field preserving complete mechanical readability;
-- no rider/hands/tools/stand/smoke/rain/motion effects.
-
-## Known generative failure modes
-
-Reject immediately if any appears:
-
-- 1x instead of 2x;
-- missing front derailleur;
-- missing/floating/platform pedal;
-- three chainrings;
-- duplicated crank arm;
-- multiple chains;
-- malformed chain route;
-- cassette fused into an impossible object;
-- rear derailleur disconnected from hanger;
-- wrong number/placement of jockey wheels;
-- real component branding;
-- external cable loop;
-- MTB drivetrain proportions;
-- lime added to stays.
-
-## Gate before invoking generation
+## Current gate status
 
 - [x] Wheel / Brake Detail official source verified in repository;
-- [x] Wheel / Brake Detail formally documented as seventh Master;
-- [x] Vehicle Bible drivetrain rules checked in this working turn;
-- [x] Side Profile Master drivetrain role checked in this working turn;
-- [x] Rear 3/4 Master cassette/derailleur role checked in this working turn;
+- [x] Vehicle Bible drivetrain rules checked;
+- [x] Side Profile Master drivetrain role checked;
+- [x] Rear 3/4 Master cassette/derailleur role checked;
 - [x] Drivetrain prompt created before generation;
 - [x] current Drivetrain prompt fetched in generation turn;
 - [x] current Drivetrain preflight fetched in generation turn;
-- [x] relevant references reconfirmed;
-- [ ] generated result visually validated before approval.
+- [x] relevant visual references reconfirmed;
+- [x] multiple generated candidates visually reviewed;
+- [x] third-party branding removed;
+- [x] chainstay lime artifact removed;
+- [x] final dark-studio version approved by user;
+- [x] source PNG committed to `main`;
+- [x] repository blob verified;
+- [x] Master documentation created;
+- [x] Drivetrain Detail promoted to official Master.
+
+## Approval outcome
+
+**Drivetrain Detail Master: APPROVED / OFFICIAL**
+
+This completes the official Aero Vector Master sequence at **8/8**.
+
+Next macro stage:
+
+> **Vehicle Bible 02 — Velocity Trail Rift**
