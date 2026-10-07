@@ -1,8 +1,8 @@
 # Preflight Audit — Velocity Aero Vector — Wheel / Brake Detail Master
 
-**Status:** Ready for corrective generation / Revision 2  
+**Status:** Completed / Official Master approved and committed  
 **Date:** 2026-10-06  
-**Workflow:** front-wheel / hydraulic-disc technical detail with wheel-plane correction
+**Workflow:** front-wheel / hydraulic-disc technical detail
 
 ## Authoritative inputs
 
@@ -16,148 +16,61 @@
 
 ## Purpose gate
 
-This Master freezes the front wheel/brake system:
+This Master freezes the front wheel/brake system as a technical close-up of the existing Aero Vector:
 
-- 700c road proportion;
-- 55 mm deep carbon aero rim;
-- black slick ~28 mm tire;
-- black hub/spokes;
-- hydraulic road disc rotor and caliper;
+- road 700c wheel proportion;
+- deep-section carbon rim compatible with the frozen 55 mm visual standard;
+- black slick performance tire;
+- dark hub/spokes;
+- hydraulic road disc system;
 - Carbon Graphite aero fork;
-- small approved lime fork slash;
-- exactly one official Velocity Mark at approximately 6 o'clock;
-- brand-neutral hardware.
+- approved lime fork accent;
+- brand-neutral hardware;
+- dark technical studio language.
 
-## Composition gate
+## Production history
 
-- front wheel dominant;
-- shallow front / non-drive-side three-quarter view;
-- camera approximately hub height;
-- rotor/caliper clearly readable;
-- lower rim / 6 o'clock region visible;
-- lower fork visible;
-- frame context secondary;
-- no full-bike campaign framing.
+The initial generation produced a promising close-up but the user and assistant identified a subtle wheel-plane distortion. A corrective prompt revision was created to address rim/tire/hub/rotor coplanarity.
 
-## Wheel-plane gate — rejection critical
+A later corrective generation was not accepted. The user then explicitly selected the prior candidate as the official Wheel / Brake Detail image and committed that chosen source to the repository.
 
-The wheel must be mechanically true:
+This approval is deliberate and supersedes the pending corrective-generation gate for the purposes of Master registration.
 
-- rim/tire form one smooth rigid plane;
-- perspective projection is a single uniform ellipse;
-- no local waviness, twist, kink or buckling;
-- hub is exactly centered relative to rim;
-- spokes converge consistently to hub;
-- rotor is concentric with hub/axle;
-- rotor plane is coherent with wheel plane;
-- axle sits correctly between fork dropouts;
-- fork blades align plausibly around wheel.
+## Branding authority
 
-The previous candidate was rejected because the wheel visually appeared slightly warped. Any recurrence is automatic rejection.
+The approved Wheel / Brake Detail PNG is a visual reference for the close-up, but wheel branding remains governed by the higher-priority sources already frozen in the project:
 
-## Wheel / tire gate
+- Vehicle Bible v1.2;
+- Side Profile Master;
+- `assets/brand/velocity-mark.svg`.
 
-- road `700c` visual proportion;
-- 55 mm deep matte-carbon rim;
-- black hub and spokes;
-- black slick ~28 mm tire;
-- no tread blocks;
-- no tan/colored sidewall;
-- no tire lettering;
-- no decorative rim stripe;
-- no tri-spoke / solid-disc drift.
+No future asset should infer alternate wheel branding from generation artifacts in this close-up.
 
-## Wheel branding gate
+## Official source
 
-Required:
+`assets/bikes/aero/vector/master/aero-vector-wheel-brake-detail-master.png`
 
-- exactly one Velocity Mark on visible front rim;
-- at approximately 6 o'clock;
-- geometry follows `assets/brand/velocity-mark.svg`;
-- light/white V with Velocity Lime accent;
-- no all-lime generic replacement;
-- no second mark;
-- no `VELOCITY` rim wordmark;
-- no other rim/tire text.
+Repository blob SHA verified on `main`:
 
-## Brake gate
+`cbf1e3aee4d756cfdc4721e611556d86be91aa17`
 
-- road hydraulic disc architecture;
-- realistic road-scale rotor;
-- rotor concentric with hub;
-- dark brand-neutral caliper;
-- plausible caliper/rotor alignment;
-- no rim brake;
-- no oversized MTB hardware;
-- no duplicate rotor/caliper;
-- no third-party text;
-- no exposed hose loop.
+## Current gate status
 
-## Fork gate
+- [x] Wheel / Brake prompt created and versioned;
+- [x] Vehicle Bible wheel/brake/fork rules checked;
+- [x] official Velocity Mark authority recorded;
+- [x] relevant approved Masters consulted;
+- [x] multiple generated candidates visually reviewed;
+- [x] user explicitly selected the final official candidate;
+- [x] source PNG committed to `main`;
+- [x] repository blob verified;
+- [x] Master documentation created;
+- [x] Wheel / Brake Detail promoted to official Master.
 
-- Carbon Graphite aero fork;
-- approved proportions;
-- small Velocity Lime slash on visible outer face;
-- no large lime panel;
-- no fork/head-tube logo;
-- no exposed routing;
-- correct axle/dropout relationship.
+## Approval outcome
 
-## Pedal context gate
+**Wheel / Brake Detail Master: APPROVED / OFFICIAL**
 
-If crank/pedal enters the crop:
+Next official stage:
 
-- black road clipless pedal must remain mechanically connected to crank;
-- no platform pedal;
-- no missing pedal;
-- no duplicate pedal.
-
-## Material / studio gate
-
-- Carbon Graphite matte/satin dominant;
-- restrained gloss;
-- subtle carbon weave;
-- rotor functional metal, not decorative chrome;
-- dark neutral graphite studio;
-- controlled technical lighting;
-- no rider/hands/props/smoke/rain/motion effects.
-
-## Retry history
-
-### Retry 01 — rejected
-
-- overall concept promising;
-- front wheel appeared slightly warped / twisted;
-- rim/tire/hub/rotor planes did not read as fully coherent;
-- correction must preserve the successful composition while fixing only the wheel assembly geometry.
-
-## Automatic rejection
-
-Reject if result contains:
-
-- any visible wheel warp or buckling;
-- off-center hub;
-- non-concentric rotor;
-- inconsistent spoke convergence;
-- impossible axle/fork relationship;
-- non-55-mm rim proportion;
-- gravel/MTB tire;
-- rim brake;
-- third-party branding;
-- wrong or duplicated wheel mark;
-- large lime fork graphic;
-- missing/replaced road clipless pedal when visible;
-- exposed cable loop;
-- whole-bike campaign composition.
-
-## Gate before corrective generation
-
-- [x] current Vehicle Bible wheel/brake/fork rules checked;
-- [x] Wheel / Brake prompt Revision 1 fetched;
-- [x] Wheel / Brake preflight Revision 1 fetched;
-- [x] official Velocity Mark fetched;
-- [x] relevant approved Master files confirmed;
-- [x] wheel-warp defect explicitly identified by user and assistant;
-- [x] prompt upgraded to Revision 2 before corrective generation;
-- [x] wheel-plane / hub / rotor coplanarity made rejection-critical;
-- [ ] corrected result visually validated before approval.
+> **Velocity Aero Vector — Drivetrain Detail Master**
