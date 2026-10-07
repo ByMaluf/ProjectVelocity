@@ -1,8 +1,8 @@
 # Preflight Audit — Velocity Aero Vector — Wheel / Brake Detail Master
 
-**Status:** Ready for generation / Revision 1  
+**Status:** Ready for corrective generation / Revision 2  
 **Date:** 2026-10-06  
-**Workflow:** front-wheel / hydraulic-disc technical detail
+**Workflow:** front-wheel / hydraulic-disc technical detail with wheel-plane correction
 
 ## Authoritative inputs
 
@@ -16,7 +16,7 @@
 
 ## Purpose gate
 
-This Master must freeze the front wheel/brake system as part of the existing Aero Vector:
+This Master freezes the front wheel/brake system:
 
 - 700c road proportion;
 - 55 mm deep carbon aero rim;
@@ -26,131 +26,138 @@ This Master must freeze the front wheel/brake system as part of the existing Aer
 - Carbon Graphite aero fork;
 - small approved lime fork slash;
 - exactly one official Velocity Mark at approximately 6 o'clock;
-- brand-neutral mechanics.
+- brand-neutral hardware.
 
 ## Composition gate
-
-Required:
 
 - front wheel dominant;
 - shallow front / non-drive-side three-quarter view;
 - camera approximately hub height;
-- rotor and caliper clearly readable;
+- rotor/caliper clearly readable;
 - lower rim / 6 o'clock region visible;
 - lower fork visible;
 - frame context secondary;
 - no full-bike campaign framing.
 
-Reject extreme macro distortion, dramatic hero angle or crop that removes the wheel-mark region.
+## Wheel-plane gate — rejection critical
 
-## Wheel gate
+The wheel must be mechanically true:
 
-Approve only if:
+- rim/tire form one smooth rigid plane;
+- perspective projection is a single uniform ellipse;
+- no local waviness, twist, kink or buckling;
+- hub is exactly centered relative to rim;
+- spokes converge consistently to hub;
+- rotor is concentric with hub/axle;
+- rotor plane is coherent with wheel plane;
+- axle sits correctly between fork dropouts;
+- fork blades align plausibly around wheel.
 
-- road `700c` visual proportion is credible;
-- carbon rim reads as **55 mm deep**;
-- rim remains matte black / carbon;
-- hub is black;
-- spokes are black;
-- no decorative rim stripe appears;
-- no tri-spoke / solid-disc / track-wheel drift;
-- no duplicate wheel graphics.
+The previous candidate was rejected because the wheel visually appeared slightly warped. Any recurrence is automatic rejection.
 
-## Tire gate
+## Wheel / tire gate
 
-- black slick road tire;
-- approximately 28 mm visual width;
-- no gravel/MTB tread;
+- road `700c` visual proportion;
+- 55 mm deep matte-carbon rim;
+- black hub and spokes;
+- black slick ~28 mm tire;
+- no tread blocks;
 - no tan/colored sidewall;
-- no tire manufacturer/model lettering.
+- no tire lettering;
+- no decorative rim stripe;
+- no tri-spoke / solid-disc drift.
 
-## Wheel branding gate — rejection critical
-
-Vehicle Bible + Side Profile Master define the wheel branding authority.
+## Wheel branding gate
 
 Required:
 
-- exactly one Velocity Mark on the visible front rim;
-- lower rim at approximately 6 o'clock;
-- small/discreet scale;
-- exact visual authority: `assets/brand/velocity-mark.svg`;
-- light/white V form with Velocity Lime accent;
+- exactly one Velocity Mark on visible front rim;
+- at approximately 6 o'clock;
+- geometry follows `assets/brand/velocity-mark.svg`;
+- light/white V with Velocity Lime accent;
+- no all-lime generic replacement;
 - no second mark;
-- no all-lime generic V replacement;
 - no `VELOCITY` rim wordmark;
 - no other rim/tire text.
 
-Any lookalike or duplicated mark is automatic rejection.
-
 ## Brake gate
 
-- hydraulic road disc architecture;
-- technically plausible rotor;
-- realistic road-scale rotor, not oversized MTB hardware;
+- road hydraulic disc architecture;
+- realistic road-scale rotor;
+- rotor concentric with hub;
 - dark brand-neutral caliper;
-- caliper/rotor alignment physically plausible;
+- plausible caliper/rotor alignment;
 - no rim brake;
-- no duplicated rotor/caliper;
-- no third-party branding;
-- no exposed cable loop.
+- no oversized MTB hardware;
+- no duplicate rotor/caliper;
+- no third-party text;
+- no exposed hose loop.
 
 ## Fork gate
 
 - Carbon Graphite aero fork;
-- proportions compatible with approved Masters;
+- approved proportions;
 - small Velocity Lime slash on visible outer face;
-- no oversized lime panel;
-- no fork/head-tube Velocity logo/mark;
-- no exposed routing.
+- no large lime panel;
+- no fork/head-tube logo;
+- no exposed routing;
+- correct axle/dropout relationship.
 
-## Material gate
+## Pedal context gate
 
-- matte/satin Carbon Graphite dominant;
-- matte carbon/black rim;
-- dark hardware;
-- rotor reads as functional metal rather than decorative chrome;
-- no loud carbon weave;
-- no metallic-paint redesign.
+If crank/pedal enters the crop:
 
-## Studio gate
+- black road clipless pedal must remain mechanically connected to crank;
+- no platform pedal;
+- no missing pedal;
+- no duplicate pedal.
 
+## Material / studio gate
+
+- Carbon Graphite matte/satin dominant;
+- restrained gloss;
+- subtle carbon weave;
+- rotor functional metal, not decorative chrome;
 - dark neutral graphite studio;
 - controlled technical lighting;
-- sufficient depth of field for rim depth, rotor, caliper, hub and fork;
-- no rider/hands;
-- no props;
-- no outdoor environment;
-- no smoke/rain/motion effects.
+- no rider/hands/props/smoke/rain/motion effects.
+
+## Retry history
+
+### Retry 01 — rejected
+
+- overall concept promising;
+- front wheel appeared slightly warped / twisted;
+- rim/tire/hub/rotor planes did not read as fully coherent;
+- correction must preserve the successful composition while fixing only the wheel assembly geometry.
 
 ## Automatic rejection
 
 Reject if result contains:
 
+- any visible wheel warp or buckling;
+- off-center hub;
+- non-concentric rotor;
+- inconsistent spoke convergence;
+- impossible axle/fork relationship;
 - non-55-mm rim proportion;
 - gravel/MTB tire;
 - rim brake;
-- oversized MTB rotor/caliper;
-- third-party text/logos;
-- tire lettering;
-- wrong wheel-mark geometry;
-- all-lime generic wheel V;
-- multiple wheel marks;
-- VELOCITY rim wordmark;
+- third-party branding;
+- wrong or duplicated wheel mark;
 - large lime fork graphic;
-- fork/head-tube logo;
+- missing/replaced road clipless pedal when visible;
 - exposed cable loop;
-- impossible brake mounting;
 - whole-bike campaign composition.
 
-## Gate before invoking generation
+## Gate before corrective generation
 
 - [x] current Vehicle Bible wheel/brake/fork rules checked;
-- [x] Cockpit Detail formally registered as the sixth Master;
-- [x] Side Profile wheel-branding hierarchy explicitly retained;
-- [x] official `velocity-mark.svg` designated as wheel-mark authority;
-- [x] Wheel / Brake Detail prompt created before generation;
-- [ ] current Wheel / Brake prompt fetched in the generation turn;
-- [ ] current Wheel / Brake preflight fetched in the generation turn;
-- [ ] official Velocity Mark fetched in the generation turn;
-- [ ] relevant approved Master references confirmed;
-- [ ] generated result visually validated before approval.
+- [x] Wheel / Brake prompt Revision 1 fetched;
+- [x] Wheel / Brake preflight Revision 1 fetched;
+- [x] official Velocity Mark fetched;
+- [x] relevant approved Master files confirmed;
+- [x] wheel-warp defect explicitly identified by user and assistant;
+- [x] prompt upgraded to Revision 2 before corrective generation;
+- [x] wheel-plane / hub / rotor coplanarity made rejection-critical;
+- [ ] corrected result visually validated before approval.
