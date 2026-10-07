@@ -1,7 +1,7 @@
 # Prompt Master — Velocity Aero Vector — Wheel / Brake Detail Master
 
-**Status:** Ready for generation with approved visual references  
-**Revision:** 1 — front-wheel / hydraulic-disc technical detail  
+**Status:** Ready for corrective image edit  
+**Revision:** 2 — wheel-plane alignment correction after rejected retry 01  
 **Depends on:** `docs/vehicle-bibles/aero-vector.md`  
 **Primary product references:**  
 - `assets/bikes/aero/vector/master/aero-vector-side-profile-master.png`  
@@ -14,79 +14,83 @@
 
 ## Objective
 
-Create the seventh official Master Asset of the **Velocity Aero Vector**: a premium technical close-up documenting the front wheel, hydraulic disc brake and lower aero fork as a coherent manufactured system.
+Create the seventh official Master Asset of the **Velocity Aero Vector**: a premium technical close-up documenting the front wheel, hydraulic disc brake and lower aero fork as one coherent manufactured system.
 
-This Master must establish at close range:
+Required product identity:
 
-- road 700c wheel proportion;
+- road 700c front wheel;
 - 55 mm deep carbon aero rim;
-- slick black tire with approximately 28 mm visual width;
-- black hub and black spokes;
-- hydraulic road disc rotor and caliper;
+- black slick tire ~28 mm;
+- black hub and spokes;
+- hydraulic road disc rotor and dark brand-neutral caliper;
 - Carbon Graphite aero fork;
-- approved small Velocity Lime fork slash;
-- exactly one official Velocity Mark on the wheel at approximately the 6 o'clock position;
-- brand-neutral mechanical hardware;
-- no external cabling or third-party text.
-
-This is a technical product-definition image, not a campaign shot.
+- small Velocity Lime fork slash;
+- exactly one official Velocity Mark on the lower rim around 6 o'clock;
+- no third-party branding;
+- no exposed cable loop.
 
 ---
 
 ## Authority order
 
-For this Master, use the following hierarchy:
-
 1. Vehicle Bible Sections 6, 7, 13, 14 and 16;
-2. Side Profile Master for wheel depth, tire proportion and **official wheel-mark placement**;
-3. Front 3/4 Master for wheel/fork volumetry and studio family;
-4. Front View Master for frontal tire/fork width;
+2. Side Profile Master for rim depth, tire proportion and wheel-mark placement;
+3. Front 3/4 Master for fork/wheel volumetry;
+4. Front View Master for frontal wheel/fork proportion;
 5. Cockpit Detail Master for current Carbon Graphite material language;
-6. `assets/brand/velocity-mark.svg` for the exact wheel-mark geometry.
-
-The Side Profile Master + Vehicle Bible are authoritative for wheel branding. Do not infer a different simplified mark from oblique views.
+6. `assets/brand/velocity-mark.svg` for exact wheel-mark geometry.
 
 ---
 
 ## Composition lock
 
-Use a **front-wheel technical close-up from a shallow front / non-drive-side three-quarter angle** so the disc rotor and caliper are clearly readable without distorting wheel proportion.
+Use a shallow front / non-drive-side three-quarter technical close-up around hub height.
 
-Target composition:
+The front wheel must dominate. Keep:
 
-- front wheel is the dominant subject;
-- camera approximately around hub height;
-- most or all of the front wheel circumference visible;
-- lower fork and fork crown region visible enough to confirm product identity;
-- rotor and caliper clearly visible;
-- the lower rim at approximately 6 o'clock remains visible for the official Velocity Mark;
-- only a restrained amount of head-tube/front-frame context if needed;
-- no entire bicycle;
-- no drivetrain;
-- no rider or props.
+- most or all wheel circumference visible;
+- hub centered in the wheel plane;
+- rotor and caliper readable;
+- lower fork and axle interface visible;
+- lower rim / 6 o'clock mark region visible;
+- frame context secondary;
+- no full-bike campaign framing.
 
-Avoid dramatic wide-angle distortion, extreme macro perspective or low-angle hero composition.
+---
+
+## Wheel geometry lock — rejection critical
+
+The wheel must look mechanically true and perfectly built.
+
+Mandatory:
+
+- rim and tire form one single rigid circular wheel plane;
+- hub sits exactly at the geometric center of the rim;
+- spokes converge consistently from rim to hub;
+- rotor is concentric with the hub/axle;
+- rotor plane is physically parallel to the wheel plane;
+- axle sits correctly between fork dropouts;
+- left/right fork blades align plausibly around the wheel;
+- the wheel may project as an ellipse because of perspective, but the ellipse must be smooth and uniform;
+- no local bending, waviness, twist, buckle, warped sidewall, inconsistent radius or perspective kink anywhere on rim/tire;
+- no impression of a bent, tacoed or mis-seated wheel.
+
+The previous retry was rejected because the rim/tire/hub/rotor relationship created a subtle warped-wheel impression. That failure must not recur.
 
 ---
 
 ## Wheel lock
 
-The front wheel must remain:
-
-- standard road `700c` visual proportion;
+- road `700c` visual proportion;
 - carbon rim with **55 mm depth**;
-- aero profile;
-- predominantly matte black / carbon;
+- matte black / carbon aero profile;
 - black spokes;
 - black hub;
-- no decorative rim stripes;
+- no decorative rim stripe;
 - no tire lettering;
 - no second wheel mark;
-- no `VELOCITY` wordmark on the rim.
-
-Do not make the rim shallower, deeper, tri-spoke, solid-disc, gravel or track-specific.
-
----
+- no `VELOCITY` wordmark on rim;
+- no tri-spoke, solid-disc, gravel or track drift.
 
 ## Tire lock
 
@@ -94,120 +98,92 @@ Do not make the rim shallower, deeper, tri-spoke, solid-disc, gravel or track-sp
 - black;
 - approximately `28 mm` visual width;
 - no tread blocks;
-- no colored sidewall;
-- no tan wall;
-- no printed manufacturer/model lettering;
-- realistic road inflation and contact shape.
+- no colored/tan sidewall;
+- no manufacturer/model lettering.
 
 ---
 
 ## Official wheel branding — rejection critical
 
-Exactly **one Velocity Mark** must appear on the visible front rim.
+Exactly one Velocity Mark must appear on the visible front rim:
 
-Requirements:
-
-- positioned at the lower rim, approximately `6 o'clock`;
-- small and discreet;
+- lower rim around `6 o'clock`;
+- small/discreet;
 - geometry follows `assets/brand/velocity-mark.svg`;
-- readable light/white `V` form with the official Velocity Lime accent;
-- no second mark elsewhere on the same rim;
-- no `VELOCITY` wordmark;
-- no alternate generic `V`;
-- no all-lime replacement;
-- no rim text.
+- light/white `V` form with official Velocity Lime accent;
+- no second mark;
+- no all-lime generic V;
+- no `VELOCITY` rim wordmark;
+- no other rim/tire text.
 
-If the exact brand geometry cannot be preserved, the result must be rejected rather than accepted with a lookalike.
+If the mark cannot be reproduced faithfully, reject the image.
 
 ---
 
 ## Brake lock
 
-The braking system must read as a premium road hydraulic disc brake:
-
-- technically plausible road disc rotor;
-- realistic rotor thickness and perforation pattern;
-- dark/neutral center carrier if visible;
+- premium road hydraulic disc architecture;
+- realistic road-scale rotor;
+- rotor perfectly concentric with hub;
 - dark brand-neutral caliper;
-- caliper positioned plausibly relative to fork and rotor;
+- caliper aligned plausibly with rotor braking surface;
 - no rim brake;
-- no oversized MTB-style rotor;
-- no decorative colored hardware;
-- no visible brand/model text;
-- no duplicated rotor or caliper;
-- no impossible mounting.
-
-The brake hose must not create an exposed cable loop. Routing should remain visually integrated/hidden.
+- no oversized MTB hardware;
+- no duplicate rotor/caliper;
+- no third-party text;
+- no exposed hose loop.
 
 ---
 
 ## Fork lock
 
-Preserve the Aero Vector fork identity:
-
-- aero carbon fork;
-- Carbon Graphite matte/satin base;
-- blade proportion compatible with approved Masters;
-- one small Velocity Lime slash on the visible outer fork face;
-- the physical product remains bilateral/symmetric, but only the physically visible slash needs to appear at this angle;
-- no large lime block;
+- Carbon Graphite aero fork;
+- proportions compatible with approved Masters;
+- one small Velocity Lime slash on visible outer fork face;
+- no large lime panel;
 - no Velocity Mark or wordmark on fork/head tube;
-- no external cable routing.
+- no exposed routing;
+- axle/dropout relationship mechanically plausible.
 
 ---
 
-## Material lock
+## Pedal / background context
+
+If the drive-side crank enters the crop, preserve the established **black road clipless pedal** mechanically attached to the crank arm. Do not replace it with a platform pedal, remove it, duplicate it or invent a different pedal style. It remains secondary context; the wheel/brake system is still the subject.
+
+---
+
+## Material / studio lock
 
 - Carbon Graphite nearly black;
 - matte/satin dominant;
-- subtle graphite-gloss reflections only where physically plausible;
-- carbon weave extremely restrained;
-- wheel rim matte carbon / black;
-- metal rotor reads as technical metal without becoming chrome-like or decorative;
-- hardware remains black or darkened metal.
-
----
-
-## Studio direction
-
+- subtle technical gloss only;
+- carbon weave restrained;
+- rim matte carbon / black;
+- rotor functional metal, not decorative chrome;
 - dark neutral graphite studio;
-- controlled technical product lighting;
-- lighting reveals rim depth, rotor plane, caliper, hub/spokes and fork section;
-- no rider;
-- no hands;
-- no outdoor environment;
-- no smoke, rain, motion blur or speed effects;
-- moderate depth of field, with wheel/brake system sharply readable.
+- controlled product lighting;
+- no rider, props, smoke, rain or motion effects.
 
 ---
 
-## Forbidden changes
+## Retry history
 
-Reject immediately if the result introduces:
+### Retry 01 — rejected
 
-- wheel depth clearly different from 55 mm;
-- gravel/MTB tire;
-- tan wall or colored tire sidewall;
-- rim brake;
-- oversized MTB brake hardware;
-- non-road wheel architecture;
-- third-party branding;
-- tire lettering;
-- multiple Velocity Marks;
-- generic or all-lime wheel `V` instead of official mark geometry;
-- `VELOCITY` wordmark on rim;
-- large lime fork panel;
-- head-tube/fork logo;
-- exposed cable loop;
-- metallic/chrome redesign;
-- impossible rotor/caliper placement;
-- whole-bike campaign composition.
+Observed issues included:
+
+- visible impression that the front wheel was slightly warped / twisted;
+- rim/tire plane did not read as perfectly consistent with hub and rotor;
+- this defect is Master-critical even though the overall composition was promising.
+
+The correction must preserve the good composition while rebuilding only the front-wheel geometry so rim, tire, hub, rotor and axle are perfectly coherent.
 
 ---
 
-## Generation instruction
+## Corrective edit instruction
 
-> Generate the seventh Master Asset of the existing Velocity Aero Vector: a premium technical close-up of the **front wheel, hydraulic disc brake and lower aero fork** in the established dark graphite studio. Use a shallow front / non-drive-side three-quarter camera around hub height so the disc rotor and dark brand-neutral caliper are clearly visible while the 700c wheel remains proportionally correct. The wheel must use a 55 mm deep matte-carbon aero rim, black hub, black spokes and a black slick road tire of approximately 28 mm visual width. Preserve the Carbon Graphite aero fork and show one small approved Velocity Lime slash on the physically visible outer fork face. At the lower rim around 6 o'clock, show **exactly one official Velocity Mark**, following `assets/brand/velocity-mark.svg`: a small light/white V form with its Velocity Lime accent. Do not substitute an all-lime generic V, add a second mark, add rim/tire lettering or a VELOCITY wordmark. Use a technically plausible road hydraulic disc rotor and dark caliper with no third-party branding and no exposed cable loop. No rim brake, no MTB/gravel drift, no large lime graphics, no head-tube/fork logo, no rider and no campaign effects. This must read as the exact front wheel/brake system of the approved Aero Vector, not a new bicycle design.
+> Correct the current Wheel / Brake Detail candidate without redesigning the bicycle or changing the successful composition. Preserve the existing Aero Vector frame, Carbon Graphite fork, small lime fork slash, brake system style, studio, lighting and overall camera angle. Rebuild only what is necessary in the front wheel assembly so the wheel is mechanically perfect: the rim and tire must form one smooth rigid circular plane with a uniform perspective ellipse; the hub must sit exactly at the geometric center; all spokes must converge consistently; the disc rotor must be concentric with the hub and lie in a physically coherent plane; the axle must sit correctly between the fork blades. Remove any visual impression of a bent, warped, twisted or buckled wheel. Preserve road 700c proportion, 55 mm deep matte-carbon rim, black slick ~28 mm tire, black spokes/hub, dark brand-neutral hydraulic caliper and the official single wheel mark at 6 o'clock. If the drive-side crank remains in frame, preserve the black road clipless pedal mechanically attached to it. Do not introduce third-party text, rim lettering, extra lime graphics, head-tube/fork logos, new branding or campaign effects.
 
 ---
 
@@ -215,25 +191,22 @@ Reject immediately if the result introduces:
 
 Approve only if all are true:
 
-- [ ] same Aero Vector product family as approved Masters;
-- [ ] front wheel is road 700c proportion;
-- [ ] rim visibly matches the frozen 55 mm depth;
-- [ ] rim is matte carbon / black;
-- [ ] hub and spokes are black;
-- [ ] tire is black slick road ~28 mm;
-- [ ] no tire lettering or colored sidewall;
-- [ ] hydraulic disc rotor is technically plausible;
-- [ ] dark caliper is correctly positioned;
-- [ ] no rim brake;
+- [ ] same Aero Vector product family;
+- [ ] front wheel reads as perfectly straight and mechanically true;
+- [ ] rim/tire ellipse is smooth and uniform;
+- [ ] hub is geometrically centered;
+- [ ] spokes converge consistently;
+- [ ] rotor is concentric with hub and aligned in plane;
+- [ ] axle/fork relationship is plausible;
+- [ ] road 700c / 55 mm rim proportion preserved;
+- [ ] slick black ~28 mm tire preserved;
+- [ ] hydraulic road disc system plausible;
 - [ ] no third-party branding;
-- [ ] exactly one official Velocity Mark appears at approximately 6 o'clock;
-- [ ] wheel mark preserves light/white V + lime accent geometry;
-- [ ] no second mark or VELOCITY rim wordmark;
-- [ ] Carbon Graphite aero fork is consistent;
-- [ ] visible fork slash is small and lime;
-- [ ] no fork/head-tube logo;
+- [ ] exactly one official Velocity Mark at ~6 o'clock;
+- [ ] small approved lime fork slash retained;
+- [ ] road clipless pedal retained if crank is visible;
 - [ ] no exposed cable loop;
-- [ ] studio remains dark, neutral and technical;
-- [ ] composition is a wheel/brake detail rather than a campaign image.
+- [ ] studio remains dark and technical;
+- [ ] no other product geometry is unnecessarily changed.
 
-Any failure requires rejection before Master approval.
+Any visible wheel warp, hub/rotor misalignment or pedal substitution requires rejection.
