@@ -2,6 +2,8 @@
 
 Esta pasta contém os Master Assets oficiais aprovados da **Velocity Aero Vector**.
 
+**Status atual:** **8/8 Masters concluídos e aprovados.**
+
 ## Side Profile Master
 
 ### Source / Master original
@@ -152,9 +154,37 @@ Documentação correspondente:
 - `docs/prompts/aero-vector-wheel-brake-detail-master.md`
 - `docs/audits/aero-vector-wheel-brake-detail-preflight.md`
 
+## Drivetrain Detail Master
+
+### Source / Master original
+
+`aero-vector-drivetrain-detail-master.png`
+
+Este PNG é a **fonte visual oficial** da Aero Vector para o Drivetrain Detail Master e completa o conjunto de oito Masters.
+
+O asset foi aprovado em 2026-10-07 após várias iterações destinadas a preservar o drivetrain road 2x12, remover branding real de terceiros, eliminar grafismos lime indevidos, corrigir o tratamento do wordmark e alinhar a ambientação ao estúdio dark/graphite dos demais assets.
+
+Este Master congela em close-up:
+
+- drivetrain road eletrônico com leitura 2x12;
+- duas coroas dianteiras;
+- front derailleur presente;
+- crankset escuro;
+- pedal road clipless preto preso ao crank;
+- corrente, cassette e rear derailleur como conjunto mecânico;
+- componentes brand-neutral;
+- Carbon Graphite matte/satin;
+- estúdio técnico mais escuro e coerente com a família visual.
+
+Documentação correspondente:
+
+- `docs/master-assets/aero-vector-drivetrain-detail-master.md`
+- `docs/prompts/aero-vector-drivetrain-detail-master.md`
+- `docs/audits/aero-vector-drivetrain-detail-preflight.md`
+
 ## Regra de consistência
 
-Novos masters devem representar a **mesma bicicleta física**, sem reinterpretar quadro, componentes, materiais, branding ou proporções.
+Novos assets devem representar a **mesma bicicleta física**, sem reinterpretar quadro, componentes, materiais, branding ou proporções.
 
 Para futuras gerações, usar como referências visuais diretas, sempre que o ângulo ou detalhe for relevante:
 
@@ -165,6 +195,7 @@ Para futuras gerações, usar como referências visuais diretas, sempre que o â
 5. `aero-vector-frame-detail-master.png`
 6. `aero-vector-cockpit-detail-master.png`
 7. `aero-vector-wheel-brake-detail-master.png`
+8. `aero-vector-drivetrain-detail-master.png`
 
 Os PNGs aprovados têm prioridade visual sobre descrições abstratas quando um detalhe já estiver resolvido nos Masters, exceto quando a própria documentação explicitar uma autoridade superior para um detalhe específico.
 
@@ -173,3 +204,11 @@ A Vehicle Bible vigente é:
 `docs/vehicle-bibles/aero-vector.md`
 
 Geração puramente textual não é suficiente para aprovar uma nova vista ou detalhe como Master Asset quando a fidelidade física depende dos Masters existentes.
+
+## Encerramento da fase
+
+A fase de **Master Assets da Velocity Aero Vector está concluída em 8/8**.
+
+Próxima etapa macro:
+
+> **Vehicle Bible 02 — Velocity Trail Rift**
