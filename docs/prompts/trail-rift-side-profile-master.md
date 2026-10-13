@@ -1,189 +1,235 @@
 # Prompt Master — Velocity Trail Rift — Side Profile Master
 
-**Status:** Ready for next Side Profile base candidate  
-**Revision:** 7 — preserve physical direction; deterministic official branding after generation  
+**Status:** Ready for physical-base candidate  
+**Revision:** 8 — physical product only; all branding/model graphics deferred  
 **Depends on:** `docs/vehicle-bibles/trail-rift.md` v1.1  
 **Global identity rule:** `docs/12-product-identity-system.md`  
 **Brand application:** `docs/13-brand-application-workflow.md`  
-**Photography direction:** `docs/photography/trail-rift-master-studio.md`  
-**Brand authorities:** `assets/brand/velocity-logo.svg`, `assets/brand/velocity-mark.svg`
+**Production pipeline:** `docs/14-master-asset-production-pipeline.md`  
+**Photography direction:** `docs/photography/trail-rift-master-studio.md`
 
 ## Objective
 
-Generate **from scratch** a new documentation-grade Side Profile Master **base candidate** of the **Velocity Trail Rift**.
+Generate **from scratch** a documentation-grade **physical Side Profile base** of the Velocity Trail Rift.
 
-The bicycle architecture is already in the correct direction. Do not redesign the model. The next pass must preserve the successful Trail identity while eliminating the recurring branding failures.
+This pass is not responsible for final branding or model graphics.
 
-The generative pass must **not redraw the official VELOCITY wordmark or Velocity wheel marks**. Those are applied afterward from the official SVG files through the deterministic workflow in `docs/13-brand-application-workflow.md`.
+The physical base must contain:
+
+- **no VELOCITY wordmark**;
+- **no Velocity wheel marks**;
+- **no RIFT lettering**;
+- **no Rift Fracture**;
+- **no lime anywhere**;
+- no third-party component branding;
+- no decorative text, numbers, symbols or placeholders.
+
+The goal is to freeze the bicycle itself quickly and reliably. Official branding and Rift-specific graphics are applied afterward according to the deterministic workflow.
 
 ## Authority order
 
 1. `docs/vehicle-bibles/trail-rift.md` v1.1;
 2. `docs/12-product-identity-system.md`;
-3. `docs/13-brand-application-workflow.md`;
-4. `docs/photography/trail-rift-master-studio.md`;
-5. `assets/brand/velocity-logo.svg`;
-6. `assets/brand/velocity-mark.svg`;
-7. this prompt.
+3. `docs/14-master-asset-production-pipeline.md`;
+4. `docs/13-brand-application-workflow.md`;
+5. `docs/photography/trail-rift-master-studio.md`;
+6. this prompt.
 
-Rejected candidates are not source-pixel authorities.
+Rejected image candidates are not source-pixel authorities.
 
 ## Physical product lock — rejection critical
 
-Preserve:
+The bike must be recognizable as the Rift even with all graphics removed:
 
-- size-M 29er carbon full-suspension;
-- modern long/slack geometry and low standover;
-- ~150 mm single-crown fork with **black/dark ~36 mm-class stanchions**;
+- size-M 29er carbon full-suspension Trail MTB;
+- modern long/slack geometry;
+- low standover;
+- long wheelbase;
+- robust sculpted protected down tube;
+- compact carbon rear triangle;
 - four-bar / Horst-link rear suspension;
-- compact **fully dark/black air shock** under top tube;
+- ~150 mm single-crown trail fork;
+- black/dark ~36 mm-class stanchions;
+- robust dark lowers;
+- compact fully dark/black air shock under the top tube;
 - ~140 mm rear-travel visual envelope;
-- wide ~780 mm riser bar + short stem;
+- believable pivots/linkage;
+- wide ~780 mm riser bar;
+- short ~35–45 mm stem;
+- textured black MTB grips;
+- compact brake levers;
+- telescopic dropper post mandatory;
 - short-nose MTB saddle with broader/rounder rear support than road;
-- telescopic dropper;
-- wide low-profile carbon trail rims;
-- aggressive text-free black 2.4–2.5-inch tires;
-- substantial brand-neutral 4-piston brakes, ~200 mm front / ~180 mm rear rotors;
-- wireless brand-neutral 1x12 drivetrain;
-- exactly one front chainring and no front derailleur;
+- 29-inch wheels front and rear;
+- wide low-profile carbon trail rims, never deep aero rims;
+- aggressive text-free black 2.4–2.5-inch tires with readable center/side knobs;
+- substantial hydraulic 4-piston trail brakes;
+- front rotor ~200 mm visual;
+- rear rotor ~180 mm visual;
+- wireless/electronic MTB 1x12 drivetrain;
+- exactly one front chainring;
+- no front derailleur;
 - wide-range MTB cassette;
 - robust clutch-style rear derailleur;
 - realistic narrow silver/neutral-metal 12-speed chain;
-- black premium flat pedals;
-- integrated black downtube and chainstay protection.
+- black premium low-profile flat pedals;
+- integrated black textured downtube protection;
+- integrated black textured drive-side chainstay protection.
 
-No road-style components, e-bike cues or real-world branding.
+No road-style saddle, pedals, rims, brakes or drivetrain proportions. No e-bike cues. No dual-crown fork. No giant downhill coil shock.
 
-## Composition lock
+## Mechanical plausibility lock
 
-- complete bike visible;
-- drive-side near-orthographic profile;
-- both 29-inch wheels aligned in one plane;
-- wheel centers level;
-- front wheel straight;
-- camera around frame height;
-- minimal perspective;
-- no 3/4 drift;
-- no rider, stand or props.
+Reject if any of the following occurs:
 
-## Trail-specific studio lock
+- impossible suspension pivot/linkage;
+- shock intersects frame tubes;
+- duplicated shock;
+- chain passes through solids;
+- duplicated chain;
+- 2x drivetrain;
+- front derailleur;
+- impossible pedal/crank attachment;
+- visibly wrong wheel size;
+- wheel/fork misalignment;
+- road drivetrain hardware;
+- tangled cable mass.
 
-Use the official Rift Master Studio direction:
+Rear shifting is wireless: do not generate a rear shift cable.
 
-- deep charcoal-to-graphite seamless background;
-- subtle abstract mineral microtexture;
-- dark matte/satin mineral floor;
-- grounded shadow;
-- restrained local reflection only;
-- broad side-biased structural key light;
-- low-to-moderate fill;
-- controlled edge separation;
-- deeper but readable mechanical shadows;
-- neutral/slightly-cool graphite tone.
-
-Reject wet/mirror-like floor, literal outdoor scenery, fog/smoke/dust, colored environmental light or polished road-showroom treatment.
+Rear brake/dropper routing should become internal where plausible. Front brake hose may remain visible and orderly.
 
 ## Component color lock — absolute
 
-All functional parts must be black, dark graphite or restrained neutral metal.
+Functional components must use only:
 
-No:
+- black;
+- dark graphite;
+- restrained neutral metal;
+- natural silver/neutral chain and braking surfaces where mechanically appropriate.
 
+Absolutely no:
+
+- lime;
+- red/blue/green/orange adjusters;
 - gold/bronze/Kashima-style stanchions;
-- colored suspension adjusters;
-- lime fork accent;
-- lime on stays, shock, linkage, drivetrain, brakes, pedals, cockpit or saddle;
+- colored anodized hardware;
 - decorative chrome.
 
-## Zero component-text lock — absolute
+## Zero-text / zero-logo lock — absolute
 
-No readable tire, fork, shock, drivetrain, brake, rim, crank, pedal, cassette or derailleur text.
+The physical base must contain **no readable text or brand symbols anywhere on the bicycle**.
 
-Explicitly forbid real/fake marks such as FOX, RockShox, SRAM, Shimano, Maxxis, Dissector, Minion, Schwalbe, DT Swiss, Race Face, Renthal, OneUp, 36, 38, XX, X0, GX, XT, XTR, SLX or similar.
+This includes frame, tires, rims, fork, shock, brakes, drivetrain, cassette, derailleur, crank, pedals, saddle and cockpit.
 
-## Branding generation rule — absolute
+Do not generate:
 
-### Down tube
+- VELOCITY;
+- RIFT;
+- V symbols;
+- chevrons;
+- wheel marks;
+- FOX;
+- RockShox;
+- SRAM;
+- Shimano;
+- Maxxis;
+- Dissector;
+- Minion;
+- Schwalbe;
+- DT Swiss;
+- Race Face;
+- Renthal;
+- OneUp;
+- numeric fork/model decals;
+- fake or invented component branding.
 
-**Do not generate VELOCITY lettering.**
+All branding surfaces must remain clean for Phase B.
 
-Leave the down-tube branding surface clean, uninterrupted and suitable for later placement of the actual `velocity-logo.svg`.
+## Composition lock
 
-No placeholder, fake wordmark, partial letters or generic text.
+Render a complete **drive-side near-orthographic Side Profile**:
 
-### Wheels
+- full bicycle visible;
+- drive side facing camera;
+- both wheel centers visually level;
+- both wheels in one visual plane;
+- front wheel straight;
+- camera around frame height;
+- minimal perspective;
+- enough negative space around bicycle;
+- no 3/4 drift;
+- no dramatic low/high angle;
+- no rider;
+- no stand;
+- no props.
 
-**Do not generate any wheel logo/mark.**
+## Trail Rift Master studio lock
 
-Leave the rim area around 6 o'clock clean on both wheels for later placement of the actual `velocity-mark.svg`.
+Use the official Trail Rift studio direction:
 
-No V, chevron, icon, symbol or placeholder.
+- deep charcoal-to-graphite seamless background;
+- subtle abstract mineral/stone-inspired microtexture;
+- dark matte/satin mineral floor;
+- faint microtexture;
+- grounded contact shadow;
+- very restrained local reflection only;
+- broad side-biased structural key light;
+- low-to-moderate fill;
+- controlled edge separation;
+- deeper localized but readable shadows around suspension/frame cavities;
+- neutral/slightly-cool graphite color temperature.
 
-The final visible branding will be applied from the official SVGs after the base candidate passes physical validation.
+Reject:
 
-## RIFT label
-
-- exactly one small uppercase `RIFT`;
-- Velocity Lime `#D7FB04`;
-- top tube near seat tube;
-- no duplicate.
-
-If it cannot be rendered cleanly, leave the area blank rather than malformed.
-
-## Rift Fracture v1.1 — rejection critical
-
-Use exactly **two short broken lime fault shards** on the upper/front down tube near the head tube:
-
-- first ~35–45 mm visual length;
-- second ~20–30 mm;
-- unequal lengths;
-- slightly different angles;
-- diagonal ~30–40° relative to tube axis;
-- clear lateral displacement;
-- visible gap ~12–20 mm;
-- compact footprint;
-- not tall;
-- not vertical;
-- not parallel racing stripes;
-- not continuous;
-- no arrow/glow.
-
-Velocity Lime is allowed only in `RIFT` and the two Rift Fracture shards during this base-generation pass.
+- wet/mirror-like floor;
+- polished showroom gloss;
+- literal rocks/mountain/forest/trail;
+- fog;
+- smoke;
+- dust;
+- mist;
+- rain;
+- colored environmental light;
+- campaign scenery.
 
 ## Material lock
 
-- Obsidian Carbon / Carbon Graphite nearly black;
+- Obsidian Carbon / Carbon Graphite frame;
+- nearly black;
 - matte/satin dominant;
 - restrained graphite technical gloss;
-- subtle carbon weave;
-- black textured frame protection;
+- subtle carbon weave only where naturally visible;
+- black textured protectors;
 - dark pivots/bolts/axles.
 
 ## Generation instruction
 
-> Generate from scratch a documentation-grade Side Profile Master **base candidate** of the Velocity Trail Rift. Preserve the frozen size-M 29er full-suspension Trail architecture: long/slack stance, 150/140 mm suspension, wide riser bar, short stem, compact fully dark air shock, black/dark fork stanchions, aggressive text-free 2.4–2.5 tires, wide low-profile trail rims, large trail disc brakes, wireless wide-range 1x12 drivetrain, short-nose broader-rear MTB saddle, dropper, black flat pedals and black frame protection. Render a complete drive-side near-orthographic side profile with wheel centers level in the official dark mineral Rift studio: charcoal/graphite seamless background with subtle mineral microtexture, matte dark floor, restrained reflection and structural side-biased light. All functional components must be blank/brand-neutral and dark/neutral, with no colored adjusters and no third-party text. Keep exactly one small lime RIFT label if it renders cleanly. Create exactly two short unequal laterally-offset lime Rift Fracture shards on the upper/front down tube; they must look like a broken geological fault, never parallel stripes. **Do not generate the VELOCITY wordmark and do not generate any wheel logo/mark. Leave those surfaces clean for deterministic application of the official SVG assets afterward.** No lime on fork, stays, suspension, drivetrain, brakes, cockpit, saddle or pedals.
+> Generate from scratch a documentation-grade **unbranded physical Side Profile base** of the Velocity Trail Rift. Show a complete size-M 29-inch premium carbon full-suspension Trail MTB in drive-side near-orthographic profile, with modern long/slack geometry, low standover, 150 mm black single-crown fork, compact fully dark air shock and believable 140 mm four-bar/Horst-link rear suspension, wide riser bar and short stem, short-nose broader-rear MTB saddle, telescopic dropper, wide low-profile trail rims, aggressive text-free 2.4–2.5-inch tires, substantial 4-piston disc brakes with ~200/~180 mm rotors, wireless wide-range 1x12 drivetrain, one chainring, robust rear derailleur, realistic narrow neutral-metal chain, black flat pedals and functional black frame protection. All functional components must be black/dark graphite/neutral metal, with no colored adjusters and no gold/bronze stanchions. **Generate absolutely no readable text, no VELOCITY, no RIFT, no wheel mark, no V symbol, no model graphics, no Rift Fracture and no lime anywhere.** Leave down tube, top tube and rim branding areas clean. Place the bicycle in the official Trail Rift dark mineral studio: charcoal/graphite seamless background with subtle abstract mineral microtexture, matte/satin mineral floor, grounded shadow, restrained reflection, structural side-biased lighting, no fog, no wet floor and no outdoor/campaign scenery.
 
 ## Validation checklist
 
-Approve the base only if:
+Approve the physical base only if all are true:
 
-- [ ] Trail physical identity is strong without branding;
-- [ ] full drive-side near-orthographic profile;
-- [ ] 29-inch wheels aligned and level;
+- [ ] strong Trail identity without graphics;
+- [ ] complete drive-side near-orthographic Side Profile;
+- [ ] wheel centers level and one visual plane;
+- [ ] 29-inch front/rear wheels;
 - [ ] plausible 150/140 suspension;
 - [ ] black/dark fork stanchions;
-- [ ] shock/linkage entirely dark/neutral;
-- [ ] no colored adjusters/hardware;
-- [ ] trail saddle + mandatory dropper;
-- [ ] 1x12 wide-range MTB drivetrain;
+- [ ] fully dark/neutral shock and linkage;
+- [ ] 1x12 wide-range drivetrain;
+- [ ] no front derailleur;
 - [ ] large trail brake hardware;
-- [ ] tires/components text-free;
-- [ ] down tube has no generated VELOCITY lettering;
-- [ ] rims have no generated wheel marks;
-- [ ] one clean RIFT label or blank fallback;
-- [ ] Rift Fracture is two short unequal offset shards;
-- [ ] no lime on fork/stays/components;
-- [ ] studio is matte/mineral, not wet/polished;
-- [ ] no campaign atmosphere or third-party branding.
+- [ ] short-nose MTB saddle + dropper;
+- [ ] black flat pedals;
+- [ ] components mechanically plausible;
+- [ ] no readable text anywhere;
+- [ ] no generated logos/marks/symbols;
+- [ ] no lime anywhere;
+- [ ] clean down tube/top tube/rim branding surfaces;
+- [ ] matte/mineral Trail studio;
+- [ ] restrained floor reflection;
+- [ ] no campaign atmosphere.
 
-After the physical base passes, apply `velocity-logo.svg` and `velocity-mark.svg` according to `docs/13-brand-application-workflow.md` before Master approval.
+After this physical base is approved, branding/model graphics are applied separately. Do not regenerate the whole bicycle to solve graphic identity.
