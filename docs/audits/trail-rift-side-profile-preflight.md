@@ -1,103 +1,165 @@
 # Preflight Audit — Velocity Trail Rift — Side Profile Master
 
-**Status:** Ready for next base candidate  
-**Date:** 2026-10-12  
-**Workflow:** Side Profile physical freeze → deterministic brand application  
-**Revision:** 6 — official branding removed from generative pass
+**Status:** Ready for physical-base generation  
+**Date:** 2026-10-13  
+**Workflow:** physical base → deterministic graphics → final Master  
+**Revision:** 7 — zero-brand / zero-lime generative pass
 
 ## Authoritative inputs
 
 1. `docs/vehicle-bibles/trail-rift.md` v1.1
 2. `docs/12-product-identity-system.md`
 3. `docs/13-brand-application-workflow.md`
-4. `docs/photography/trail-rift-master-studio.md`
-5. `docs/prompts/trail-rift-side-profile-master.md` Revision 7
-6. `assets/brand/velocity-logo.svg`
-7. `assets/brand/velocity-mark.svg`
+4. `docs/14-master-asset-production-pipeline.md`
+5. `docs/photography/trail-rift-master-studio.md`
+6. `docs/prompts/trail-rift-side-profile-master.md` Revision 8
+7. `assets/brand/velocity-logo.svg`
+8. `assets/brand/velocity-mark.svg`
 
-## Why this revision exists
+## Why Revision 7 exists
 
-Repeated candidates reached a good physical Trail direction but failed on exact brand reproduction. The remaining instability came from generative reconstruction of:
+Repeated Side Profile attempts demonstrated that full-image regeneration is too expensive and unstable when branding/model graphics are included in the generative pass.
 
-- the custom VELOCITY wordmark;
-- the Velocity wheel marks;
-- extra lime and malformed graphic details.
+The new production rule is:
 
-The new workflow separates **product generation** from **brand application**.
+> **Generate the physical bicycle once; apply branding and model graphics afterward.**
 
-The base image must now be physically correct and leave clean branding surfaces. Official SVG assets are applied afterward without allowing the generator to redraw them.
+Therefore this preflight validates only the physical bike, camera and studio. Official branding, RIFT and Rift Fracture are intentionally absent during this phase.
 
-## Physical identity gate
+## Physical identity gate — rejection critical
 
-- [x] 29er full-suspension Trail architecture frozen;
-- [x] 150/140 mm direction frozen;
-- [x] four-bar / Horst-link direction frozen;
-- [x] wide/short MTB cockpit frozen;
-- [x] short-nose MTB saddle + dropper frozen;
-- [x] 1x12 wide-range drivetrain frozen;
-- [x] large Trail brake hardware frozen;
-- [x] aggressive text-free tires frozen;
-- [x] black/dark component palette frozen.
+Required:
+
+- premium size-M 29er carbon full-suspension Trail MTB;
+- modern long/slack stance;
+- low standover;
+- long wheelbase;
+- robust protected down tube;
+- compact rear triangle;
+- four-bar / Horst-link rear architecture;
+- ~150 mm single-crown fork;
+- black/dark ~36 mm-class stanchions;
+- dark robust lowers;
+- compact fully dark air shock under top tube;
+- ~140 mm rear-travel visual envelope;
+- wide ~780 mm riser bar;
+- short stem;
+- short-nose broader-rear MTB saddle;
+- telescopic dropper;
+- 29-inch front/rear wheels;
+- wide low-profile trail rims;
+- aggressive black 2.4–2.5 tires;
+- substantial 4-piston Trail brakes;
+- front rotor ~200 mm visual;
+- rear rotor ~180 mm visual;
+- wireless/electronic MTB 1x12;
+- exactly one front chainring;
+- no front derailleur;
+- wide-range cassette;
+- robust rear derailleur;
+- realistic narrow neutral-metal chain;
+- black low-profile flat pedals;
+- integrated black down-tube and chainstay protection.
 
 ## Composition gate
 
-Required:
-
-- complete bicycle visible;
-- drive side;
-- near-orthographic profile;
-- wheel centers level;
+- entire bicycle visible;
+- drive side toward camera;
+- near-orthographic Side Profile;
+- both wheel centers level;
 - wheels in same visual plane;
 - front wheel straight;
 - camera around frame height;
+- minimal perspective;
 - no 3/4 drift;
-- no rider/stand/props.
+- no rider;
+- no stand;
+- no props.
 
-## Suspension / color gate — rejection critical
+## Mechanical plausibility gate — rejection critical
+
+Reject:
+
+- impossible linkage/pivots;
+- shock/frame intersection;
+- duplicated shock;
+- chain through solids;
+- duplicate chain;
+- 2x drivetrain;
+- front derailleur;
+- detached pedal/crank;
+- wrong wheel diameter relationship;
+- wheel/fork misalignment;
+- road drivetrain proportions;
+- tangled cable mass;
+- rear shift cable.
+
+## Suspension / component-color gate
 
 Required:
 
-- single-crown ~150 mm fork;
-- black/dark ~36 mm-class stanchions;
+- black/dark stanchions;
 - dark lowers;
-- compact dark air shock;
-- dark linkage/pivots;
-- no gold/bronze/Kashima treatment;
-- no red/blue/green/lime adjusters;
-- no lime fork accent;
-- no colored anodized hardware.
+- dark shock/linkage;
+- neutral/dark functional hardware.
+
+Reject:
+
+- gold/bronze/Kashima stanchions;
+- red/blue/green/orange/lime adjusters;
+- colored anodized hardware;
+- decorative chrome.
+
+## Zero-brand / zero-graphic gate — absolute
+
+The physical base must contain **no readable text, no logo and no model graphic anywhere on the bicycle**.
+
+Reject any:
+
+- VELOCITY lettering;
+- RIFT lettering;
+- Velocity wheel mark;
+- V/chevron/symbol on rims;
+- Rift Fracture;
+- lime accent;
+- component branding;
+- tire lettering;
+- fork/shock lettering;
+- drivetrain/brake/rim/crank/pedal branding;
+- number/model decal;
+- placeholder text.
+
+Down tube, top tube and rim areas must remain clean for the deterministic graphics pass.
 
 ## Wheels / tires gate
 
 - 29-inch front/rear;
 - same diameter;
-- wide low-profile trail rims;
+- low-profile wide trail rims;
 - black hubs/spokes;
-- aggressive black 2.4–2.5 tires;
-- sidewalls completely text-free;
-- **no generated Velocity Mark in the base image**;
-- rim area near 6 o'clock clean on both wheels.
+- aggressive center blocks and side knobs;
+- text-free black sidewalls;
+- no generated rim marks.
 
 ## Brake gate
 
 - hydraulic 4-piston Trail architecture;
-- front rotor ~200 mm visual;
-- rear rotor ~180 mm visual;
 - substantial dark calipers;
-- mechanically plausible alignment;
-- no component logos/text.
+- plausible large rotors;
+- correct caliper/rotor alignment;
+- organized brake hose;
+- no road-minimalist appearance.
 
 ## Drivetrain gate
 
-- wireless/electronic MTB 1x12;
-- exactly one front chainring;
-- no front derailleur;
-- robust dark crank arms;
-- wide-range MTB cassette;
+- 1x12 only;
+- one chainring;
+- wide-range cassette;
 - robust clutch-style rear derailleur;
-- realistic narrow silver/neutral chain;
+- realistic narrow chain;
+- black trail crank arms;
 - black flat pedals;
-- no drivetrain text/logos;
+- no front derailleur;
 - no rear shift cable.
 
 ## Saddle / dropper gate
@@ -105,119 +167,61 @@ Required:
 - short-nose MTB saddle;
 - broader/rounder rear support than road;
 - black/text-free;
-- telescopic dropper mandatory;
-- no rigid road-style seatpost.
+- dropper mandatory;
+- no rigid road-style post.
 
-## Branding base-image gate — rejection critical
-
-### Down tube
-
-The base image must contain:
-
-- **no generated VELOCITY wordmark**;
-- no fake lettering;
-- no partial letters;
-- no placeholder text;
-- clean, uninterrupted branding surface.
-
-The final wordmark will be applied from `assets/brand/velocity-logo.svg` after base approval.
-
-### Wheels
-
-The base image must contain:
-
-- **no generated wheel V or mark**;
-- no chevron placeholder;
-- no all-lime symbol;
-- clean rim surface near 6 o'clock on both wheels.
-
-The final wheel marks will be applied from `assets/brand/velocity-mark.svg` after base approval.
-
-## RIFT gate
-
-- exactly one small uppercase lime `RIFT` on top tube near seat tube;
-- if malformed, blank is preferable;
-- no duplicate model text.
-
-## Rift Fracture gate — rejection critical
-
-Exactly two short broken lime shards:
-
-- unequal lengths;
-- diagonal orientation;
-- clear lateral offset;
-- visible gap;
-- compact footprint;
-- not tall;
-- not vertical;
-- not parallel racing stripes;
-- not continuous;
-- no arrow/glow.
-
-During base generation, lime is permitted only in:
-
-1. `RIFT`;
-2. Rift Fracture.
-
-No lime elsewhere.
-
-## Studio gate
+## Trail Master Studio gate
 
 Required:
 
-- deep charcoal/graphite seamless background;
-- subtle abstract mineral microtexture;
-- matte/satin mineral floor;
+- deep charcoal-to-graphite seamless background;
+- subtle abstract mineral/stone-inspired microtexture;
+- dark matte/satin mineral floor;
+- faint microtexture;
 - grounded contact shadow;
-- restrained reflection only;
-- structural side-biased light;
-- neutral/slightly-cool tone.
+- restrained local reflection only;
+- structural side-biased lighting;
+- neutral/slightly-cool graphite tone;
+- readable mechanical detail.
 
 Reject:
 
-- wet/mirror floor;
-- literal rocks/mountain/forest/trail;
-- fog/smoke/dust/mist;
+- wet floor;
+- mirror-like/polished showroom floor;
+- rocks/mountain/forest/trail scenery;
+- fog/smoke/dust/mist/rain;
 - colored environmental light;
-- polished road-showroom feel.
-
-## Zero component-text gate
-
-No readable third-party or fake component text anywhere.
-
-Reject tire, fork, shock, rim, brake, drivetrain, crank, pedal or derailleur branding/numbers.
+- campaign staging.
 
 ## Automatic rejection
 
-Reject the base immediately if any appears:
+Reject immediately if any appears:
 
-- generated VELOCITY lettering;
-- generated wheel mark/V/chevron;
-- lime fork accent;
-- extra lime on components;
-- tall/parallel Rift Fracture stripes;
-- colored shock/fork adjusters;
+- any readable text/logo/symbol on bicycle;
+- any lime accent;
 - gold/bronze stanchions;
-- component text/branding;
-- 2x drivetrain/front derailleur;
-- road saddle/pedals/brakes;
-- wrong wheel size;
+- colored shock/fork adjusters;
+- wrong drivetrain architecture;
 - impossible linkage;
+- road-style components;
 - missing dropper;
-- 3/4 drift;
+- wrong wheel size;
+- 3/4 camera drift;
 - wet/glossy floor;
 - campaign scenery.
 
 ## Gate before invoking generation
 
-- [x] deterministic brand-application workflow documented;
-- [x] prompt revised before generation;
+- [x] scalable Master Asset pipeline documented;
+- [x] deterministic branding policy documented;
+- [x] prompt revised to physical-only Revision 8;
 - [x] current Vehicle Bible consulted;
 - [x] current studio direction consulted;
-- [x] official logo and mark fetched from GitHub;
-- [x] generated branding explicitly prohibited in base pass;
-- [ ] new base candidate generated from scratch;
-- [ ] base inspected against all physical/studio gates;
-- [ ] official SVG branding applied deterministically;
+- [x] official brand assets remain the final branding authority;
+- [x] all generative branding/model graphics disabled for this pass;
+- [ ] physical-base candidate generated from scratch;
+- [ ] physical base inspected;
+- [ ] user approval received for physical base;
+- [ ] deterministic brand/model graphics applied;
 - [ ] final branded candidate inspected;
 - [ ] user approval received before Master registration.
