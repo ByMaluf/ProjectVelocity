@@ -1,6 +1,6 @@
 # Branding Placement Spec — Velocity Trail Rift — Side Profile
 
-**Status:** VELOCITY placement iteration 02 prepared / pending user validation  
+**Status:** VELOCITY placement iteration 03 prepared / pending user validation  
 **Date:** 2026-10-14  
 **Base image:** approved Trail Rift physical Side Profile base, `1536 × 1024`  
 **Workflow:** frozen physical base → one branding element at a time
@@ -22,64 +22,67 @@ Do not advance to the next element until the current one is accepted.
 
 `assets/brand/velocity-logo.svg`
 
-Only the custom letter geometry from the official SVG is used for the tonal down-tube application. No typed replacement and no generative reconstruction are allowed.
+Only the exact official custom letter geometry is used. No typed replacement and no generative reconstruction are allowed.
 
 ## Iteration 01 — rejected
 
-The first deterministic placement was rejected on visual review.
+The first deterministic placement was rejected because the wordmark was oversized, visually heavy and read as a flat 2D decal rather than a finish integrated into the frame.
+
+## Iteration 02 — rejected
+
+The second placement reduced scale and tried a surface-aware tonal treatment, but it was also rejected on visual review.
 
 Observed failures:
 
-- wordmark was oversized relative to the usable down-tube face;
-- placement extended too much across the tube and felt visually vertical/heavy;
-- the flat-opacity overlay read as a 2D decal rather than a finish integrated into the frame surface;
-- contrast/scale made the wordmark dominate the bicycle instead of behaving as restrained tonal branding.
+- wordmark became too faint and visually weak;
+- scale was smaller than the established Velocity product-branding language;
+- some letters lost readability against the dark tube;
+- the application still did not feel naturally integrated with the down-tube face.
 
-The first transform must not be reused.
+Iteration 02 must not be reused.
 
-## Iteration 02 — current candidate
+## Iteration 03 — current candidate
+
+Iteration 03 returns to the visual proportion already established by approved Velocity product imagery while keeping the official geometry exact.
 
 ### Placement
 
-The new candidate deliberately reduces scale and recenters the mark inside the usable down-tube face.
-
 On the approved `1536 × 1024` base:
 
-- optical center: approximately `(838, 456)`;
-- source wordmark width before rotation: approximately `265 px`;
-- official aspect ratio preserved;
-- visual tube-axis rotation: approximately `49.5°`;
+- optical center: approximately `(842, 450)`;
+- rendered wordmark width before rotation: approximately `410 px`;
+- official SVG aspect ratio preserved exactly;
+- visual tube-axis rotation: approximately `51.8°`;
+- no perspective taper is introduced because the approved Side Profile is near-orthographic;
 - `V` remains toward the bottom-bracket side;
 - `Y` remains toward the head-tube side;
-- the complete mark remains inside the down-tube surface with significantly more margin than iteration 01.
+- a down-tube surface mask prevents any portion of the wordmark from escaping the usable frame face.
 
 ### Material treatment
 
-Iteration 02 does not use a flat graphite sticker.
+The application is a consistent tonal graphite-gloss finish rather than a flat black sticker or a highly variable adaptive mark.
 
-Instead, the official letter mask modifies the existing frame pixels so the original frame lighting and surface texture remain visible through the mark:
+- tonal graphite target around `#34383C` before blending;
+- strong but restrained opacity;
+- underlying frame texture retained at low contribution;
+- no white/lime wordmark color;
+- no glow, outline or drop shadow;
+- wordmark remains readable across both lit and shadowed sections of the tube.
 
-- tonal graphite / near-black treatment;
-- restrained darkening of the existing Carbon Graphite surface;
-- underlying frame highlight and texture preserved;
-- very subtle clear-coat/specular lift only;
-- no white or lime wordmark color;
-- no glow, outline or drop shadow.
-
-The intended result is **graphite gloss branding integrated into matte Carbon Graphite**, not text placed over the photograph.
+The intended appearance is the same family of treatment already established on Velocity product assets: **large, deliberate, low-contrast graphite branding integrated into Carbon Graphite**, while preserving the Rift's own frame geometry.
 
 ## Validation criteria
 
 Approve VELOCITY only if:
 
 - exact official custom letter geometry is preserved;
-- wordmark follows the physical down-tube axis;
-- scale is subordinate to the bicycle rather than dominant;
+- all letters have consistent proportions;
+- mark follows the down-tube axis naturally;
+- scale feels deliberate and comparable to Velocity's established product-branding language;
 - complete mark remains inside the usable tube face;
+- tonal graphite remains readable without becoming a bright decal;
 - treatment reads as part of the frame material;
-- original tube lighting/texture remains visible;
-- no letter appears independently stretched, cropped or distorted;
-- no other bicycle element has changed.
+- no bicycle geometry or lighting outside the logo mask changes.
 
 ## Pending elements
 
