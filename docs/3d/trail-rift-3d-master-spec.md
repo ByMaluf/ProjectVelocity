@@ -69,7 +69,25 @@ A candidate base is useful only if most of the following are true:
 
 ## First sourcing candidates
 
-### Candidate A — NeoBlend “MTB bike 3D model”
+### Candidate A — free “Canyo Torque Full Suspension MTB Bike Enduro MTB Bicycle 3D”
+
+Current marketplace listing researched on 2026-10-14:
+
+- **free**;
+- detailed full-suspension MTB based on a 2018 enduro/trail platform;
+- native Blender source;
+- `.blend` about 22.5 MB;
+- Cycles renderer;
+- OBJ, FBX and DAE also available;
+- material setup included;
+- Royalty Free License (no AI);
+- model ID: `4026579`.
+
+**Initial assessment:** preferred first pilot because it costs nothing, is already full-suspension, has a native Blender source and is close enough to an enduro/trail architecture to test whether the 3D workflow actually solves our consistency problem before we spend money.
+
+**Risks:** the donor is based on a real Canyon Torque design, so all donor branding must be removed and the frame/silhouette must be adapted enough that the final Rift is governed by our Vehicle Bible rather than presented as a rebadged real product. UV status is unspecified and the listing notes that some plugins may have been used.
+
+### Candidate B — NeoBlend “MTB bike 3D model”
 
 Current marketplace listing researched on 2026-10-14:
 
@@ -84,11 +102,11 @@ Current marketplace listing researched on 2026-10-14:
 - current listed price observed: USD 4;
 - model ID: `4321759`.
 
-**Initial assessment:** best low-cost pilot candidate to inspect first because it is explicitly full-suspension, editable/customisable and has a native `.blend` source.
+**Initial assessment:** best low-cost paid fallback if Candidate A is too branded, too hard to edit or topologically unsuitable.
 
 **Risk:** listing notes that some external plugins may have been used; UV status is unspecified. Must inspect the purchased/downloaded file before committing to it.
 
-### Candidate B — NeoBlend “MTB Bike 3D model 02”
+### Candidate C — NeoBlend “MTB Bike 3D model 02”
 
 Current listing researched on 2026-10-14:
 
@@ -102,9 +120,9 @@ Current listing researched on 2026-10-14:
 - current listed price observed around USD 5;
 - model ID: `4895904`.
 
-**Initial assessment:** strong alternative if its frame architecture is closer to the desired Rift silhouette than Candidate A. PBR/UV readiness is attractive for a render-first workflow.
+**Initial assessment:** strong second paid alternative if its frame architecture is closer to the desired Rift silhouette than Candidate B. PBR/UV readiness is attractive for a render-first workflow.
 
-### Candidate C — “Full Suspension Mountainbike Fully MTB”
+### Candidate D — “Full Suspension Mountainbike Fully MTB”
 
 Current listing researched on 2026-10-14:
 
@@ -122,10 +140,11 @@ Current listing researched on 2026-10-14:
 
 ## Recommended sourcing order
 
-1. Candidate A — inspect first due to very low cost and customisable full-suspension structure;
-2. Candidate B — inspect if A is visually/topologically unsuitable;
-3. search additional alternatives before spending substantially more;
-4. Candidate C only if a high-detail commercial base is clearly justified.
+1. **Candidate A — free pilot first**;
+2. Candidate B — low-cost paid fallback;
+3. Candidate C — low-cost PBR/UV fallback;
+4. search additional alternatives before spending substantially more;
+5. Candidate D only if a high-detail commercial base is clearly justified.
 
 Do not purchase an expensive model merely because it looks polished in preview renders.
 
