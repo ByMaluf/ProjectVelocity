@@ -66,6 +66,37 @@ A possibilidade de variantes/famílias está aprovada conceitualmente, mas fica 
 - assets aprovados devem ser salvos como PNG source/master no repositório antes de serem promovidos a fonte de verdade;
 - quando um detalhe de branding gerado divergir do asset oficial, o SVG oficial continua sendo a autoridade superior para geometria da marca.
 
+## 3D Product Master Pipeline — decisão oficial
+
+Em 2026-10-14, após repetidas falhas de consistência durante a produção da Trail Rift, o projeto mudou a fonte de verdade para os Masters estruturais das linhas ainda não concluídas.
+
+Decisão:
+
+> **Trail Rift, Urban Flow e E-Line Pulse passam a usar um 3D Product Master reutilizável como fonte física oficial para os Master Assets.**
+
+Consequências:
+
+- Blender é a ferramenta de referência para o primeiro pipeline 3D;
+- uma bicicleta é construída/adaptada uma vez e reutilizada em múltiplas câmeras;
+- branding oficial entra no material/decal 3D a partir dos SVGs oficiais;
+- geometria, componentes, logos, materiais e model graphics não devem mudar entre vistas;
+- Side Profile, Front 3/4, Rear 3/4, Front View e detalhes passam a ser principalmente câmeras/renders do mesmo Product Master;
+- AI image generation deixa de ser autoridade física do produto e passa a ser prioritariamente uma ferramenta de campaign/editorial/storytelling;
+- bases 3D de terceiros podem ser adquiridas/adaptadas quando a licença permitir e quando isso for mais eficiente que modelar do zero;
+- a origem/licença de qualquer base 3D deve ser documentada;
+- o source 3D de terceiros não deve ser redistribuído no repositório se a licença não permitir;
+- `docs/15-3d-product-master-pipeline.md` é o workflow oficial;
+- `docs/14-master-asset-production-pipeline.md` permanece como workflow legacy/fallback de imagem/composição.
+
+### Ordem de migração
+
+1. Trail Rift — piloto;
+2. Urban Flow;
+3. E-Line Pulse;
+4. Aero Vector somente se houver necessidade futura.
+
+A Aero Vector mantém os 8/8 Masters já aprovados e não precisa ser refeita agora.
+
 ## Aero Vector v1.2
 
 A Vehicle Bible da **Velocity Aero Vector** está congelada como baseline oficial `v1.2`.
@@ -139,7 +170,7 @@ A partir do encerramento do conjunto:
 
 ### Próxima etapa
 
-> **Vehicle Bible 02 — Velocity Trail Rift**
+> **Trail Rift 3D Product Master pilot**
 
 ## Component System
 
