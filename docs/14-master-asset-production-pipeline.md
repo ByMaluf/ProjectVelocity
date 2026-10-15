@@ -1,5 +1,8 @@
 # 14 — Master Asset Production Pipeline
 
+> **Status: Legacy / fallback workflow.**  
+> For unfinished product lines, the official structural-Master workflow is now `docs/15-3d-product-master-pipeline.md`. This document remains valid as a fallback for local image/compositing work and as historical documentation of the workflow used before the 3D migration. The already-approved Aero Vector Master set remains valid.
+
 ## Objective
 
 Define a scalable production workflow for all Velocity bicycle Master Assets without spending many full regenerations fixing branding, decals or small local defects.
@@ -161,6 +164,6 @@ Failure of one gate should trigger work on that gate, not automatic regeneration
 
 ## Scalability rule
 
-This workflow applies to Aero Vector, Trail Rift, Urban Flow, E-Line Pulse and future Velocity products.
+This workflow was created to prevent the production of 32+ structural Masters from becoming a sequence of repeated full-image retries.
 
-The objective is to prevent the production of 32+ structural Masters from becoming a sequence of repeated full-image retries.
+The Trail Rift pilot demonstrated that, even with these controls, pixel-generation remains insufficiently deterministic for the desired catalog consistency. Therefore the structural source of truth for unfinished lines has moved to the 3D Product Master workflow in `docs/15-3d-product-master-pipeline.md`.
