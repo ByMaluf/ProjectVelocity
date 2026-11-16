@@ -175,3 +175,17 @@ A partir do encerramento do conjunto:
 ## Component System
 
 A versão atual é considerada **v1 provisória** e pode ser refinada durante páginas reais.
+
+
+## Trail Rift — exceção operacional para Masters por imagem (2026-11-16)
+
+Após testar o pipeline 3D, o usuário optou por continuar a produção da **Trail Rift** mediante geração/edição de imagens e aprovou um Side Profile como referência visual de trabalho, posteriormente enviado ao repositório.
+
+- Referência principal: `assets/bikes/trail/rift/master/trail-rift-side-profile-master.png`.
+- O arquivo é a **base visual aprovada** para consistência física entre vistas, sem implicar que toda tipografia e marcas reproduzidas no PNG sejam geometricamente exatas.
+- A Vehicle Bible v1.1 permanece a autoridade para especificação física; os SVGs oficiais permanecem a autoridade superior para marca.
+- Próximo asset: **Front 3/4 drive-side**, com PNG aprovado anexado como imagem de referência direta; prompt em `docs/prompts/trail-rift-front-3-4-master.md`.
+- Text-only sem a imagem como referência não atende ao padrão de continuidade.
+- Falhas de wordmark ou marks em imagem generativa não devem ser propagadas como novas regras oficiais e não justificam regenerações ilimitadas.
+- Esta decisão cria uma exceção operacional para a Rift e não determina automaticamente o método de Urban Flow ou E-Line Pulse. A diretriz 3D documentada permanece como opção de produção caso seja necessária para maior consistência futura.
+
