@@ -550,12 +550,10 @@ O **Side Profile Master** foi selecionado pelo usuário como **referência visua
 
 Esta aprovação congela a base física/visual para as próximas perspectivas, mas **não elimina as ressalvas de fidelidade do wordmark e dos marks das rodas**. Os SVGs oficiais continuam sendo a autoridade superior para a geometria da marca.
 
-**Status de produção: 1/8 imagens registradas.**
+A [Front 3/4 Master](../../assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png) foi aprovada em 2026-12-27. A segunda versão mostra a bicicleta inteira pelo lado da transmissão, com as duas pernas do garfo visíveis e o símbolo branco e verde-limão nos dois aros. O perfil lateral continua sendo a referência física principal. A aprovação da imagem mantém a ressalva sobre a reprodução exata do logotipo do quadro.
 
-**Próximo asset:** Front 3/4 Master, drive-side, com câmera moderadamente deslocada para a frente (aprox. 20–25°), usando o Side Profile aprovado como referência visual direta.
+**2/8 imagens registradas.** A próxima vista é a **Rear 3/4 Master**.
 
-Prompt oficial: `docs/prompts/trail-rift-front-3-4-master.md`.
-
-Uma primeira imagem Front 3/4 foi gerada no chat, mas **ainda não foi aprovada nem enviada ao repositório**.
+[Prompt da Front 3/4](../prompts/trail-rift-front-3-4-master.md)
 
 **Direção operacional:** seguir o fluxo de imagens para a Rift conforme exceção registrada em `docs/11-decisions-log.md`. Não reiniciar a geração do Side Profile sem nova decisão explícita.

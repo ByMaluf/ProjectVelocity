@@ -1,12 +1,17 @@
 # Prompt Master — Velocity Trail Rift — Front 3/4 Master
 
-**Status:** Ready for image-reference generation — reference input required  
+**Status:** [Front 3/4 Master approved](../../assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png) on 2026-12-27 (second image, 1536 × 1024).
+
 **Revision:** 1  
 **Model:** Velocity Trail Rift (Trail / MTB)  
 **Primary visual reference:** `assets/bikes/trail/rift/master/trail-rift-side-profile-master.png`  
 **Product definition:** `docs/vehicle-bibles/trail-rift.md` v1.1  
 **Branding:** `assets/brand/velocity-logo.svg`, `assets/brand/velocity-logo-bike-graphite.svg`, `assets/brand/velocity-mark.svg`  
 **Studio:** `docs/photography/trail-rift-master-studio.md`
+
+## Approved result
+
+The second pass used the Side Profile PNG and raster references rendered from the official graphite wordmark and white/lime rim mark SVGs. The camera target was 25° toward the front. Both fork legs, bar ends and tire contact patches are visible. The down-tube lettering may differ slightly from the vector artwork. The official SVGs remain the branding reference.
 
 ## Goal
 

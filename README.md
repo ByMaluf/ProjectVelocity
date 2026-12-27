@@ -18,7 +18,8 @@ O objetivo é construir uma experiência digital de fabricante premium — não 
 - Processo de Vehicle Bible definido.
 - **Vehicle Bible 01 — Velocity Aero Vector v1.2 oficial / frozen baseline.**
 - **Aero Vector — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório.**
-- Próxima etapa: **Vehicle Bible 02 — Velocity Trail Rift**.
+- **Trail Rift — 2/8 Masters aprovados**. A [Vehicle Bible v1.1](docs/vehicle-bibles/trail-rift.md) registra o [Side Profile](assets/bikes/trail/rift/master/trail-rift-side-profile-master.png) e a [Front 3/4](assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png).
+- A próxima imagem da Trail Rift é a **Rear 3/4 Master**.
 
 ## Produtos da primeira versão
 

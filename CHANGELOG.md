@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27
+
+- [Front 3/4 Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png) aprovada e adicionada em PNG original de 1536 × 1024. O conjunto chegou a **2/8 Masters**.
+- O identificador Git do PNG é `1464690efd71dbffd9364b1034c1abc6f84cce7b`.
+
 ## 2026-10-07
 
 - **Velocity Aero Vector — conjunto de Master Assets concluído oficialmente em 8/8.**
