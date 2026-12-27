@@ -1,5 +1,23 @@
 # 10 — Roadmap
 
+## Status atualizado — Trail Rift (2026-12-27)
+
+Este registro de progresso **substitui qualquer indicação histórica abaixo** de que a Vehicle Bible da Rift ainda precisa ser aprovada ou de que o Side Profile ainda não foi criado.
+
+- **Aero Vector:** 8/8 Master Assets concluídos e aprovados.
+- **Trail Rift:** Vehicle Bible v1.1 oficial; Side Profile Master aprovado como referência visual de trabalho e armazenado em `assets/bikes/trail/rift/master/trail-rift-side-profile-master.png` (1/8).
+- **Próxima entrega:** Front 3/4 Master da Rift. Prompt versionado em `docs/prompts/trail-rift-front-3-4-master.md`. Uma primeira geração foi feita no chat, mas não aprovada ou enviada ao GitHub.
+- **Branding:** o SVG oficial continua sendo a autoridade; a imagem-base aprovada contém ressalvas de fidelidade das marcas.
+- **Método:** o usuário decidiu continuar com geração de imagens para a Rift, como exceção operacional documentada no registro de decisões. O pipeline 3D continua documentado como alternativa, mas não bloqueia esta etapa.
+- **Urban Flow e E-Line Pulse:** ainda não iniciados na produção de Masters.
+
+### Próxima ação imediata
+
+Avaliar a primeira geração Front 3/4 em comparação direta com o Side Profile. Aprovar e registrar o PNG somente se houver continuidade física suficiente; caso contrário, iterar a perspectiva sem refazer o Side Profile.
+
+---
+
+
 ## Concluído
 
 - conceito geral da Velocity;
