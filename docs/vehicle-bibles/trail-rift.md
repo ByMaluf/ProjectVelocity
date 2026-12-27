@@ -544,8 +544,18 @@ Refina a identidade própria do produto após o primeiro candidato visual:
 
 **Vehicle Bible 02 — Velocity Trail Rift v1.1: OFFICIAL / FROZEN CURRENT BASELINE**
 
-O primeiro candidato de Side Profile foi visualmente promissor, mas **não foi aprovado como Master**. A revisão identificou necessidade de maior identidade própria nos componentes e de fidelidade total do wordmark oficial.
+O **Side Profile Master** foi selecionado pelo usuário como **referência visual aprovada de trabalho** e enviado ao repositório:
 
-Próxima etapa oficial:
+`assets/bikes/trail/rift/master/trail-rift-side-profile-master.png`
 
-> **Revisar o Prompt Master do Trail Rift Side Profile com a baseline v1.1 → gerar novo candidato do zero → validar identidade, mecânica e branding antes de qualquer registro como Master.**
+Esta aprovação congela a base física/visual para as próximas perspectivas, mas **não elimina as ressalvas de fidelidade do wordmark e dos marks das rodas**. Os SVGs oficiais continuam sendo a autoridade superior para a geometria da marca.
+
+**Status de produção: 1/8 imagens registradas.**
+
+**Próximo asset:** Front 3/4 Master, drive-side, com câmera moderadamente deslocada para a frente (aprox. 20–25°), usando o Side Profile aprovado como referência visual direta.
+
+Prompt oficial: `docs/prompts/trail-rift-front-3-4-master.md`.
+
+Uma primeira imagem Front 3/4 foi gerada no chat, mas **ainda não foi aprovada nem enviada ao repositório**.
+
+**Direção operacional:** seguir o fluxo de imagens para a Rift conforme exceção registrada em `docs/11-decisions-log.md`. Não reiniciar a geração do Side Profile sem nova decisão explícita.
