@@ -18,8 +18,8 @@ O objetivo é construir uma experiência digital de fabricante premium — não 
 - Processo de Vehicle Bible definido.
 - **Vehicle Bible 01 — Velocity Aero Vector v1.2 oficial / frozen baseline.**
 - **Aero Vector — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório.**
-- **Trail Rift — 7/8 Masters aprovados**. A [Vehicle Bible v1.1](docs/vehicle-bibles/trail-rift.md) registra o [Side Profile](assets/bikes/trail/rift/master/trail-rift-side-profile-master.png), a [Front 3/4](assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png), a [Rear 3/4](assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png), a [Front View](assets/bikes/trail/rift/master/trail-rift-front-view-master.png), o [Frame / Suspension Detail](assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png), o [Cockpit Detail](assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png) e o [Wheel / Brake Detail](assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png).
-- A próxima imagem da Trail Rift é a **Drivetrain Detail Master**.
+- **Trail Rift — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório**. A [Vehicle Bible v1.1](docs/vehicle-bibles/trail-rift.md) registra o [Side Profile](assets/bikes/trail/rift/master/trail-rift-side-profile-master.png), a [Front 3/4](assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png), a [Rear 3/4](assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png), a [Front View](assets/bikes/trail/rift/master/trail-rift-front-view-master.png), o [Frame / Suspension Detail](assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png), o [Cockpit Detail](assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png), o [Wheel / Brake Detail](assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png) e o [Drivetrain Detail](assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png). Consulte o [registro dos oito Masters](assets/bikes/trail/rift/master/README.md).
+- Próxima etapa prevista: **Vehicle Bible 03 — Velocity Urban Flow**.
 
 ## Produtos da primeira versão
 
@@ -62,6 +62,8 @@ A primeira versão oficial terá **4 linhas + 4 modelos + 4 bicicletas**. Varian
 - [10 — Roadmap](docs/10-roadmap.md)
 - [11 — Decisions Log](docs/11-decisions-log.md)
 - [Vehicle Bible 01 — Aero Vector](docs/vehicle-bibles/aero-vector.md)
+- [Vehicle Bible 02 — Trail Rift](docs/vehicle-bibles/trail-rift.md)
+- [Master Asset Registry — Trail Rift](assets/bikes/trail/rift/master/README.md)
 - [Master Asset Registry — Aero Vector](assets/bikes/aero/vector/master/README.md)
 - [Master Asset — Aero Vector Side Profile](docs/master-assets/aero-vector-side-profile-master.md)
 - [Master Asset — Aero Vector Drivetrain Detail](docs/master-assets/aero-vector-drivetrain-detail-master.md)

@@ -189,3 +189,8 @@ Após testar o pipeline 3D, o usuário optou por continuar a produção da **Tra
 - Falhas de wordmark ou marks em imagem generativa não devem ser propagadas como novas regras oficiais e não justificam regenerações ilimitadas.
 - Esta decisão cria uma exceção operacional para a Rift e não determina automaticamente o método de Urban Flow ou E-Line Pulse. A diretriz 3D documentada permanece como opção de produção caso seja necessária para maior consistência futura.
 
+## Trail Rift — encerramento dos Master Assets (2026-12-28)
+
+O usuário aprovou o oitavo Master, [Drivetrain Detail](../assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png), concluindo os oito Masters da Rift. O [registro de assets](../assets/bikes/trail/rift/master/README.md) identifica os PNGs oficiais e as referências de geração. A Vehicle Bible v1.1 segue congelada e os SVGs oficiais mantêm autoridade sobre a marca. As imagens aprovadas são referências fotográficas, com as ressalvas individuais registradas na documentação.
+
+A próxima etapa prevista no roadmap é a Vehicle Bible 03 — Urban Flow. O método de produção dos modelos seguintes permanece a definir, respeitando as decisões já documentadas para cada modelo.

@@ -2,6 +2,11 @@
 
 ## 2026-12-28
 
+- **Velocity Trail Rift — conjunto de Master Assets concluído em 8/8.**
+- [Drivetrain Detail Master](assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png) aprovado na primeira versão e publicado em PNG original de 1774 × 887. A imagem conserva a leitura da transmissão e o estúdio das referências. A oclusão parcial da roldana superior limita a verificação do percurso da corrente.
+- Identificador Git do PNG: `bb4ae4289268245911a8cf21f57550040c904bbf`.
+- Vehicle Bible, README, roadmap, registro de Masters e Decisions Log atualizados. Próxima etapa prevista: Vehicle Bible 03 — Urban Flow.
+
 - [Wheel / Brake Detail Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png) aprovada pelo usuário na segunda versão e publicada em PNG original de 1448 × 1086. A revisão reduziu o rotor, regularizou as perfurações e preservou o símbolo branco e verde-limão no aro. A escala visual do rotor continua ligeiramente superior à especificação nominal, mas próxima do perfil lateral aprovado. O conjunto chegou a **7/8 Masters**.
 - Identificador Git do PNG: `9656a70d7c9e211551315e68433bdfc2b5244580`.
 - Próxima entrega: Drivetrain Detail Master.

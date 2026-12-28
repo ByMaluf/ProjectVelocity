@@ -1,8 +1,15 @@
 # Velocity Trail Rift — Drivetrain Detail Master
 
-Oitava imagem da série, preparada em 28/12/2026. **Aguardando avaliação visual.** O conjunto tem 7/8 Masters aprovados.
+Oitava imagem da série, preparada em 28/12/2026. **APROVADO / OFICIAL.** O conjunto está completo, com 8/8 Masters aprovados.
 
-Após aprovação, salvar o PNG em `assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png`.
+[PNG oficial](../../assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png), 1774 × 887.
+
+## Resultado aprovado
+
+O usuário aprovou a primeira candidata em 28/12/2026, gerada com os sete Masters anteriores. O close horizontal de 2:1 preserva a leitura do cassete escalonado, do câmbio traseiro, da coroa única, do pedivela direito e do pedal de plataforma. O carbono acetinado e a iluminação permanecem coerentes com o estúdio. O recorte deixa o logotipo e o símbolo do aro fora de quadro. A roldana superior fica parcialmente oclusa, de modo que não é possível verificar integralmente o percurso da corrente. A aprovação é fotográfica e não certifica a contagem de pinhões, dimensões ou funcionamento mecânico. O PNG original foi publicado sem nova edição.
+
+- Identificador Git do PNG: `bb4ae4289268245911a8cf21f57550040c904bbf`.
+- Série de Master Assets da Trail Rift concluída.
 
 ## Referências de geração
 
