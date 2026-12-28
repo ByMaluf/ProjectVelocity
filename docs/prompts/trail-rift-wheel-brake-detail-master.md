@@ -1,8 +1,15 @@
 # Velocity Trail Rift — Wheel / Brake Detail Master
 
-Sétima imagem da série, preparada em 28/12/2026. **Aguardando avaliação visual.** O conjunto tem 6/8 Masters aprovados.
+Sétima imagem da série, preparada em 28/12/2026. **APROVADO / OFICIAL.** O conjunto tem 7/8 Masters aprovados.
 
-Após aprovação, salvar o PNG em `assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png`.
+[PNG oficial](../../assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png), 1448 × 1086.
+
+## Resultado aprovado
+
+O usuário aprovou a segunda versão. A primeira geração utilizou os seis Masters e a renderização do símbolo oficial, organizados em cinco arquivos. A segunda geração editou o rotor, suas perfurações e a posição da pinça, com o perfil lateral como referência direta. O diâmetro vertical aparente do rotor ficou próximo de 400 px, ou aproximadamente 31% do diâmetro externo estimado da roda, ainda acima dos 27% nominais, mas próximo da proporção observada no perfil lateral. A especificação de 200 mm não foi alterada. O símbolo permanece na parte inferior do aro, junto à válvula, com as cores e o desenho visualmente coerentes com o SVG. A aprovação é fotográfica e não certifica dimensões ou funcionamento mecânico. O PNG final foi publicado sem nova edição.
+
+- Identificador Git do PNG: `9656a70d7c9e211551315e68433bdfc2b5244580`.
+- Próxima imagem: Drivetrain Detail Master.
 
 ## Referências de geração
 

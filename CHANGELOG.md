@@ -2,9 +2,12 @@
 
 ## 2026-12-28
 
+- [Wheel / Brake Detail Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png) aprovada pelo usuário na segunda versão e publicada em PNG original de 1448 × 1086. A revisão reduziu o rotor, regularizou as perfurações e preservou o símbolo branco e verde-limão no aro. A escala visual do rotor continua ligeiramente superior à especificação nominal, mas próxima do perfil lateral aprovado. O conjunto chegou a **7/8 Masters**.
+- Identificador Git do PNG: `9656a70d7c9e211551315e68433bdfc2b5244580`.
+- Próxima entrega: Drivetrain Detail Master.
+
 - [Cockpit Detail Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png) aprovada pelo usuário na segunda versão e publicada em PNG original de 1672 × 941. A revisão removeu a linha extra do comando sem fio, preservando a leitura dos demais componentes e grafismos. O conjunto chegou a **6/8 Masters**.
 - Identificador Git do PNG: `23027809da551e439045710dd2942426cb3e4e96`.
-- Próxima entrega: Wheel / Brake Detail Master.
 
 - [Frame / Suspension Detail Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png) aprovada e publicada em PNG de 1536 × 1024. Comparação com as vistas lateral e em três quartos confirma a continuidade visual do percurso do cabo sob o top tube e da arquitetura da suspensão. O conjunto chegou a **5/8 Masters**.
 - Identificador Git do PNG: `0382126e7550b43726b62186deb3815c0abdd98a`.

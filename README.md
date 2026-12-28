@@ -18,8 +18,8 @@ O objetivo é construir uma experiência digital de fabricante premium — não 
 - Processo de Vehicle Bible definido.
 - **Vehicle Bible 01 — Velocity Aero Vector v1.2 oficial / frozen baseline.**
 - **Aero Vector — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório.**
-- **Trail Rift — 6/8 Masters aprovados**. A [Vehicle Bible v1.1](docs/vehicle-bibles/trail-rift.md) registra o [Side Profile](assets/bikes/trail/rift/master/trail-rift-side-profile-master.png), a [Front 3/4](assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png), a [Rear 3/4](assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png), a [Front View](assets/bikes/trail/rift/master/trail-rift-front-view-master.png), o [Frame / Suspension Detail](assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png) e o [Cockpit Detail](assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png).
-- A próxima imagem da Trail Rift é a **Wheel / Brake Detail Master**.
+- **Trail Rift — 7/8 Masters aprovados**. A [Vehicle Bible v1.1](docs/vehicle-bibles/trail-rift.md) registra o [Side Profile](assets/bikes/trail/rift/master/trail-rift-side-profile-master.png), a [Front 3/4](assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png), a [Rear 3/4](assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png), a [Front View](assets/bikes/trail/rift/master/trail-rift-front-view-master.png), o [Frame / Suspension Detail](assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png), o [Cockpit Detail](assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png) e o [Wheel / Brake Detail](assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png).
+- A próxima imagem da Trail Rift é a **Drivetrain Detail Master**.
 
 ## Produtos da primeira versão
 

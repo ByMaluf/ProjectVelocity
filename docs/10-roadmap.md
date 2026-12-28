@@ -5,15 +5,15 @@
 Este registro de progresso **substitui qualquer indicação histórica abaixo** de que a Vehicle Bible da Rift ainda precisa ser aprovada ou de que o Side Profile ainda não foi criado.
 
 - **Aero Vector:** 8/8 Master Assets concluídos e aprovados.
-- **Trail Rift** — 6/8 Masters aprovados conforme a [Vehicle Bible v1.1](vehicle-bibles/trail-rift.md). O [Side Profile](../assets/bikes/trail/rift/master/trail-rift-side-profile-master.png) é a referência física principal e a [Front 3/4](../assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png) complementa a leitura de profundidade. A [Rear 3/4](../assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png) registra a vista traseira pelo lado da transmissão. A [Front View](../assets/bikes/trail/rift/master/trail-rift-front-view-master.png) registra o conjunto frontal alinhado e os pedais corrigidos. O [Frame / Suspension Detail](../assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png) mostra a articulação traseira, o amortecedor e o acabamento do carbono. O [Cockpit Detail](../assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png) documenta guidão, manoplas, mesa, manetes, comandos e cabeamento revisado.
-- **Próxima entrega** — [Wheel / Brake Detail Master da Rift](prompts/trail-rift-wheel-brake-detail-master.md).
+- **Trail Rift** — 7/8 Masters aprovados conforme a [Vehicle Bible v1.1](vehicle-bibles/trail-rift.md). O [Side Profile](../assets/bikes/trail/rift/master/trail-rift-side-profile-master.png) é a referência física principal e a [Front 3/4](../assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png) complementa a leitura de profundidade. A [Rear 3/4](../assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png) registra a vista traseira pelo lado da transmissão. A [Front View](../assets/bikes/trail/rift/master/trail-rift-front-view-master.png) registra o conjunto frontal alinhado e os pedais corrigidos. O [Frame / Suspension Detail](../assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png) mostra a articulação traseira, o amortecedor e o acabamento do carbono. O [Cockpit Detail](../assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png) documenta guidão, manoplas, mesa, manetes, comandos e cabeamento revisado. O [Wheel / Brake Detail](../assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png) mostra a roda dianteira, o rotor revisado e o símbolo no aro.
+- **Próxima entrega** — Drivetrain Detail Master da Rift.
 - **Marca** — Os SVGs oficiais continuam sendo a referência para a geometria do logotipo e dos símbolos dos aros.
 - **Método:** o usuário decidiu continuar com geração de imagens para a Rift, como exceção operacional documentada no registro de decisões. O pipeline 3D continua documentado como alternativa, mas não bloqueia esta etapa.
 - **Urban Flow e E-Line Pulse:** ainda não iniciados na produção de Masters.
 
 ### Próxima ação imediata
 
-Gerar e avaliar o [Wheel / Brake Detail Master](prompts/trail-rift-wheel-brake-detail-master.md) com os seis Masters aprovados e o símbolo oficial como referências. Conferir aro, pneu, cravos, raios, cubo, rotor, pinça e aplicação da marca, preservando a identidade visual e o estúdio da Rift.
+Documentar e gerar o Drivetrain Detail Master com os sete Masters aprovados como referências. Conferir transmissão sem fio 1×12, cassete, câmbio traseiro, corrente, coroa, pedivela, pedal e proteções, preservando a identidade visual e o estúdio da Rift.
 
 ---
 
