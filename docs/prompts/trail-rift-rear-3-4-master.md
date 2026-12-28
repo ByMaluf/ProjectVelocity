@@ -1,6 +1,10 @@
 # Velocity Trail Rift — Rear 3/4 Master
 
-Preparação da terceira vista em 27/12/2026. A Rift tem **2/8 Masters aprovados**. Após aprovação, o arquivo desta vista será `assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png`.
+Preparação da terceira vista em 27/12/2026. A imagem foi aprovada e [publicada](../../assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png) em 28/12/2026, em PNG original de 1536 × 1024. A Rift tem **3/8 Masters aprovados**.
+
+## Resultado aprovado
+
+A geração utilizou os dois PNGs aprovados e as duas referências de marca abaixo. A vista traseira, a transmissão e o estúdio apresentam continuidade visual com as imagens anteriores. A perspectiva ficou mais acentuada do que o alvo de aproximadamente 25°, sobretudo na diferença aparente de tamanho entre as rodas. O usuário aprovou a imagem com essa ressalva. Os SVGs oficiais permanecem a autoridade de marca.
 
 ## Referências visuais na ordem de envio
 

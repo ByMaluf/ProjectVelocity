@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-28
+
+- [Rear 3/4 Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png) publicada após aprovação do usuário, em PNG original de 1536 × 1024. O conjunto chegou a **3/8 Masters**.
+- Identificador Git do PNG: `88bd3e94a7379f9aa8aebc6722d68c59b67e02ac`.
+- Próxima entrega: Front View Master.
+
 ## 2026-12-27
 
 - [Front 3/4 Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png) aprovada e adicionada em PNG original de 1536 × 1024. O conjunto chegou a **2/8 Masters**.
