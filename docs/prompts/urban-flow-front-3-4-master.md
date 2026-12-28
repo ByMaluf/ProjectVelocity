@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Front 3/4 Master
 
-**28/12/2026 · Candidata em produção · 1/8 Masters aprovados**
+**28/12/2026 · Candidata aguardando aprovação · 1/8 Masters aprovados**
 
 ## Referências verificadas
 
@@ -36,3 +36,12 @@ Preserve the exact smooth silver diamond frame with thin straight subtly ascendi
 Preserve the single large black five-spoke front belt pulley, compact black cylindrical internal-gear rear hub and single small rear pulley. The one black toothed belt must be a continuous loop with exactly two taut straight runs; upper and lower teeth face inward toward the pulleys. The near (right) crank projects forward and down slightly from its spindle, with one compact matte black low rectangular horizontal city platform pedal. The left crank must project precisely opposite (180 degrees) to the right crank from the same axis and attach to a matching pedal, naturally occluded where appropriate. No duplicate or floating pedal. No chain, external derailleur, suspension, battery, fenders, rack, kickstand, bottle, headlight, reflectors, invented seams or new hardware.
 
 Keep the one short thin acid lime filete on the SIDE of the top tube near the seat tube, matching the reference. The graphite VELOCITY logo and small FLOW name and two white-lime rim marks in the supplied reference are position guides only; leave those specific surfaces CLEAN and blank for later application of the real original vector marks. No letters, fake logos, rim decals or additional lime accents. Keep the front three-quarter visible side of the downtube smooth and large enough for its graphite wordmark in the same position on that tube. The near-facing black surface of each rim just beneath its valve should be unobstructed and legible. Same material, lighting, and scale as the approved profile. One photograph, no collage.
+
+
+## Revisão da candidata (28/12/2026)
+
+- A geração utilizou diretamente o PNG aprovado, verificado pelo hash Git indicado acima. Candidata em 1536 × 1024 px.
+- Aplicação posterior dos caminhos oficiais de `velocity-logo-bike-graphite.svg` e `velocity-mark.svg`, com posicionamento e transformação geométrica ajustados à vista em perspectiva. O nome FLOW e o filete lime foram aplicados nas posições correspondentes à referência lateral; o gerador omitiu o filete.
+- A conferência dos pixels confirmou 2.633 pixels RGB modificados (0,167% da imagem) exclusivamente nas cinco regiões de marca e filete; o restante da geração permaneceu intacto.
+- Conferência visual: quadro prateado, garfo rígido, guidão e componentes pretos, estúdio e piso coerentes com a referência, ambas as rodas completas, dois pedais visíveis. O braço esquerdo está parcialmente oculto pelo quadro e pela transmissão; a posição é plausível em perspectiva, mas não equivale a uma validação de engenharia 3D. A candidata permanece sujeita à avaliação visual do proprietário.
+- Não publicar o PNG no diretório oficial de masters até aprovação. O contador permanece 1/8 para a Urban Flow.
