@@ -13,7 +13,7 @@ Este registro de progresso **substitui qualquer indicação histórica abaixo** 
 
 ### Próxima ação imediata
 
-Documentar a Front 3/4 Master da Flow usando o [Side Profile aprovado](../assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) e os SVGs de marca. Conferir volume e junções do quadro, garfo rígido, cockpit, correia, pedais, cubo traseiro, freios e acabamento. Preservar a ambientação e a aplicação da marca. A produção das demais vistas deve respeitar o resultado aprovado.
+Gerar e avaliar a [Front 3/4 Master da Flow](prompts/urban-flow-front-3-4-master.md) usando o [Side Profile aprovado](../assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) e os SVGs de marca. Conferir volume e junções do quadro, garfo rígido, cockpit, correia, pedais, cubo traseiro, freios e acabamento. Preservar a ambientação e a aplicação da marca. A produção das demais vistas deve respeitar o resultado aprovado.
 
 ---
 
