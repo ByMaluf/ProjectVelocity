@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Cockpit Detail Master
 
-**28/12/2026 · Preparação do sexto Master · 5/8 Masters aprovados**
+**28/12/2026 · Candidata aguardando aprovação · 5/8 Masters aprovados**
 
 ## Referências diretas
 
@@ -36,3 +36,11 @@ Maintain the exact approved brand placement: cockpit, stem, front of head tube a
 ## Publicação
 
 Após aprovação, publicar `assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png` e atualizar registro, Vehicle Bible, README, roadmap, changelog e decisões.
+
+## Revisão visual da candidata (28/12/2026)
+
+A candidata foi produzida com cinco PNGs oficiais, conforme referência acima, em 1672 × 941 px. As duas manoplas e os dois manetes estão inteiros, com mesa de quatro parafusos, headset e head tube prateado compatíveis com as vistas anteriores. Os dois arcos de cabos se mantêm em uma leitura visual semelhante às vistas de referência. O enquadramento e a oclusão não permitem identificar com segurança o comando de marchas do cubo nem comprovar todas as terminações dos cabos. O quadro e o garfo seguem sem logotipos nas superfícies frontais; o wordmark e o filete lime estão fora do recorte.
+
+Como a região de FLOW no lado do tubo superior é visível, foi aplicada a inscrição em grafite, na escala e orientação aproximadas da Frame Detail, sem alterar a base em outros locais. A comparação RGB confirmou 1.202 pixels modificados (0,076%) somente na região de FLOW. Nenhum wordmark foi deslocado e não houve aplicação de SVG de marca porque a zona correta do tubo inferior está fora do recorte.
+
+**Candidata final:** `urban-flow-cockpit-detail-candidate.png`, 1672 × 941 px, blob Git local `a5a150c918c4c7ae7167b1c8a930791e899f26c5`. Aguardar aprovação do proprietário para publicar como Master oficial.
