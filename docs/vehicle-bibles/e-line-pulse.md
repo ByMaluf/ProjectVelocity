@@ -52,3 +52,6 @@ Estúdio técnico escuro de tecnologia elétrica: parede grafite antracito de te
 
 ## 14. Estado
 Proposta textual documentada antes da geração. O método inicialmente adotado nesta etapa é a geração fotográfica da base e aplicação vetorial, continuidade operacional do fluxo Flow/Rift; a alternativa 3D permanece registrada. O usuário aprovou a direção do modelo inicial e a cor Ion Blue, solicitando suavização das soldas. A configuração final e o primeiro Master ainda dependem de aprovação. Validar categoria, identidade, mecânica, cor, estúdio e grafismos com o usuário antes de congelar v1.0.
+
+## 15. Primeira candidata com marca
+A proposta física foi refinada segundo o comentário do usuário sobre as soldas. Wordmark, símbolos dos aros, PULSE e Pulse Signal aplicados deterministicamente. Referência candidata de 1536 × 1024: blob `07cf57d7b23b7ed0cfeb96565236748a4d354be2`. [Revisão e posições](../prompts/e-line-pulse-side-profile-concept.md). Pedal distante ocluso; verificar em outras vistas. A candidata permanece não oficial até aprovação.

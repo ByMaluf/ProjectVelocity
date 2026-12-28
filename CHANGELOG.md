@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- **E-Line Pulse — candidata inicial refinada com marca.** Vehicle Bible v0.2 registra acabamento visual de soldas suavizadas; primeira candidata com grafismos oficiais aguardando aprovação. [Revisão](docs/prompts/e-line-pulse-side-profile-concept.md).
+
 - **Velocity Urban Flow — Drivetrain Detail Master v02 aprovado; 8/8 Masters concluídos.** PNG original [oficial](assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png), 1774 × 887, blob `92c00574e8dfae2ea534f78e357207ec520b6895`, sem novas alterações. O conjunto completo preserva a Vehicle Bible v1.0. Ressalvas mecânicas registradas no [prompt e revisão](docs/prompts/urban-flow-drivetrain-detail-master.md).
 - **E-Line Pulse — proposta de Vehicle Bible 04 v0.1** e [prompt de exploração](docs/prompts/e-line-pulse-side-profile-concept.md) documentados antes da geração; ainda sem aprovação.
 
