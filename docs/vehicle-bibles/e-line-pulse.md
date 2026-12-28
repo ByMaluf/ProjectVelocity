@@ -1,6 +1,6 @@
 # Vehicle Bible 04 — Velocity E-Line Pulse
 
-**v0.1 · Proposta de identidade para validação · 28/12/2026 · 0/8 Masters aprovados**
+**v0.2 · Direção visual refinada, pendente de aprovação final · 28/12/2026 · 0/8 Masters aprovados**
 
 ## 1. Identidade
 Velocity E-Line Pulse, bicicleta elétrica premium de pedal assistido para deslocamentos urbanos longos e trajetos de pavimento irregular. Combina mobilidade, autonomia e tecnologia integrada; não é uma Flow motorizada nem uma Rift com bateria. A ficha abaixo é uma proposta visual de catálogo fictício, sujeita à aprovação do primeiro perfil; números são especificações nominais, não resultados de ensaio.
@@ -9,7 +9,7 @@ Velocity E-Line Pulse, bicicleta elétrica premium de pedal assistido para deslo
 Precision, energy, integrated technology. Presença sólida sem volume de moto; desenho limpo, progressivo e funcional. Sem acelerador, motor no cubo ou suspensão traseira.
 
 ## 3. Quadro e geometria
-Alumínio hidroformado 6061, diamond frame esportivo de passagem moderadamente baixa: tubo superior retilíneo com queda perceptível em direção ao selim, tubo inferior mais largo de seção poligonal arredondada que acomoda bateria dentro do quadro; emenda fina da tampa removível na face inferior, sem caixa externa. Motor central compacto escuro integrado ao movimento central, com junções estruturais coerentes. Escoras superiores sob o encontro do tubo superior, traseira rígida, sem pivôs ou amortecedor. Frente moderadamente alta e postura de conforto esportivo.
+Alumínio hidroformado 6061, diamond frame esportivo de passagem moderadamente baixa: tubo superior retilíneo com queda perceptível em direção ao selim, tubo inferior mais largo de seção poligonal arredondada que acomoda bateria dentro do quadro; emenda fina da tampa removível na face inferior, sem caixa externa. Motor central compacto escuro integrado ao movimento central, com junções estruturais coerentes. Escoras superiores sob o encontro do tubo superior, traseira rígida, sem pivôs ou amortecedor. Frente moderadamente alta e postura de conforto esportivo. Acabamento visual das junções de alumínio com transições suaves (smooth welding), sem cordões de solda salientes; manter juntas e contornos estruturais, sem inferir processo produtivo ou resistência mecânica.
 
 ## 4. Componentes
 | Conjunto | Configuração visual nominal |
@@ -51,4 +51,4 @@ Estúdio técnico escuro de tecnologia elétrica: parede grafite antracito de te
 > Velocity E-Line Pulse premium pedal-assist city/all-road ebike, distinctive desaturated satin metallic Ion Blue hydroformed aluminum frame, integrated down-tube battery and compact mid-drive, mildly descending top tube, short-travel black fork, 27.5 × 2.15 urban all-road tires, 1×10 external chain drivetrain, restrained central display, subtle integrated headlight, graphite technical-electric studio. Leave all official graphics blank for precise vector application.
 
 ## 14. Estado
-Proposta textual documentada antes da geração. O método inicialmente adotado nesta etapa é a geração fotográfica da base e aplicação vetorial, continuidade operacional do fluxo Flow/Rift; a alternativa 3D permanece registrada. Nenhuma imagem nem configuração desta Vehicle Bible é oficial ainda. Validar categoria, identidade, mecânica, cor, estúdio e grafismos com o usuário antes de congelar v1.0.
+Proposta textual documentada antes da geração. O método inicialmente adotado nesta etapa é a geração fotográfica da base e aplicação vetorial, continuidade operacional do fluxo Flow/Rift; a alternativa 3D permanece registrada. O usuário aprovou a direção do modelo inicial e a cor Ion Blue, solicitando suavização das soldas. A configuração final e o primeiro Master ainda dependem de aprovação. Validar categoria, identidade, mecânica, cor, estúdio e grafismos com o usuário antes de congelar v1.0.
