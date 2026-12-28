@@ -1,6 +1,6 @@
 # Vehicle Bible 03 — Velocity Urban Flow
 
-**v1.0 · Referência visual oficial · 28/12/2026 · 4/8 Masters aprovados**
+**v1.0 · Referência visual oficial · 28/12/2026 · 5/8 Masters aprovados**
 
 A direção escolhida combina Urban Minimalist e Urban Performance. A combinação foi aprovada pelo usuário com a cor, a ambientação, o desenho e o perfil lateral corrigido. As especificações nominais abaixo definem o produto para fins de catálogo, sujeitas às ressalvas de validação fotográfica registradas na seção 14.
 
@@ -67,7 +67,7 @@ O [Side Profile Master](../../assets/bikes/urban/flow/master/urban-flow-side-pro
 | [Front 3/4 — aprovado](../../assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png) | Lâminas do garfo, seção dos tubos e profundidade do cockpit |
 | [Rear 3/4 — aprovado](../../assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png) | Cubo, passagem da correia, junção da escora e largura do selim |
 | [Front View — aprovado](../../assets/bikes/urban/flow/master/urban-flow-front-view-master.png) | Recuo das manoplas, simetria do garfo e largura do pneu |
-| Frame Detail | Encontro rebaixado das escoras, acabamento e filete |
+| [Frame Detail — aprovado](../../assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png) | Encontro rebaixado das escoras, acabamento e filete |
 | Cockpit Detail | Manetes, comando direito, manoplas e entrada dos cabos |
 | Wheel / Brake Detail | Disco dianteiro, pinça, sulcos e símbolo no aro |
 | Drivetrain Detail | Polias, correia, cubo, pedal e ajuste das gancheiras |
@@ -119,7 +119,17 @@ O usuário aprovou a segunda versão em 28/12/2026. A geração frontal utilizou
 - **PNG oficial:** [urban-flow-front-view-master.png](../../assets/bikes/urban/flow/master/urban-flow-front-view-master.png).
 - Identificador Git: `a0a0368e5bbb405cd20fb09413b9a87b2f14c051`.
 - [Prompt e revisão](../prompts/urban-flow-front-view-master.md).
-- Próxima imagem: [Frame Detail Master](../prompts/urban-flow-frame-detail-master.md), com os quatro Masters oficiais de referência.
+- O Frame Detail complementa a leitura de material e junções.
+
+## 18. Current Status — Frame Detail Master
+
+O usuário aprovou a candidata final em 28/12/2026. A geração usou as quatro vistas oficiais, seguida de limpeza generativa das inscrições e aplicação vetorial dos paths originais do wordmark grafite, com FLOW e filete lime nas posições previstas. O recorte revela junções e acabamento do quadro; não comprova fabricação, dimensões ou funcionamento mecânico. A Vehicle Bible v1.0 permanece inalterada em suas especificações.
+
+- **PNG oficial:** [urban-flow-frame-detail-master.png](../../assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png).
+- Identificador Git: `6f5c53e3c9629e81d6b0981b635fc045cfb714fc`.
+- [Prompt e revisão](../prompts/urban-flow-frame-detail-master.md).
+- Próxima imagem: [Cockpit Detail Master](../prompts/urban-flow-cockpit-detail-master.md), com cinco Masters oficiais de referência.
+
 
 
 

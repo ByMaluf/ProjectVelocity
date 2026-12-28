@@ -213,3 +213,8 @@ O usuário aprovou a [Rear 3/4 Master](../assets/bikes/urban/flow/master/urban-f
 ## Urban Flow — aprovação da Front View (2026-12-28)
 
 O usuário aprovou a segunda [Front View Master](../assets/bikes/urban/flow/master/urban-flow-front-view-master.png), com edição generativa dos pedais e sem grafismos deslocados para a frontal. A oclusão do pedivela e a pequena variação de pixels da edição estão registradas no prompt. Agora são 4/8 Masters. Próxima imagem: [Frame Detail](prompts/urban-flow-frame-detail-master.md), com as quatro vistas oficiais e aplicação de marca vetorial conforme a Vehicle Bible v1.0.
+
+
+## Urban Flow — aprovação da Frame Detail (2026-12-28)
+
+O usuário aprovou a [Frame Detail Master](../assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png), com a geometria original da marca grafite aplicada após limpeza generativa das inscrições. O PNG final foi preservado sem alterações. A Flow tem 5/8 Masters, a Vehicle Bible v1.0 segue como autoridade física e os grafismos seguem seus SVGs. Próximo asset: [Cockpit Detail](prompts/urban-flow-cockpit-detail-master.md), com os cinco PNGs oficiais.

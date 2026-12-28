@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Frame Detail Master
 
-**28/12/2026 · Candidata aguardando aprovação · 4/8 Masters aprovados**
+**28/12/2026 · Aprovada e publicada · 5/8 Masters aprovados**
 
 ## Referências diretas
 
@@ -45,4 +45,4 @@ Edit this existing photograph precisely. REMOVE ONLY the black VELOCITY wordmark
 
 Na base sem inscrições, aplicaram-se os paths oficiais de `velocity-logo-bike-graphite.svg` em grafite, com alinhamento e escala ajustados ao tubo, e o nome FLOW em grafite conforme os Masters anteriores. A escala do wordmark permanece próxima da proporção física congelada; as válvulas e símbolos dos aros estão fora do enquadramento. A comparação RGB entre a base limpa e o PNG final constatou 9.325 pixels diferentes (0,593%), todos nas duas regiões de inscrição, sem alterações em outros pixels durante a aplicação vetorial. A etapa generativa anterior preservou a aparência, não garante identidade pixel a pixel.
 
-A vista não comprova a fabricação ou dimensões dos tubos; o recorte exclui parte da transmissão deliberadamente. **Candidata:** `urban-flow-frame-detail-candidate.png`, 1536 × 1024 px, blob Git local `6f5c53e3c9629e81d6b0981b635fc045cfb714fc`. Aguardar aprovação antes de publicar a imagem no diretório oficial.
+A vista não comprova a fabricação ou dimensões dos tubos; o recorte exclui parte da transmissão deliberadamente. **Candidata:** `urban-flow-frame-detail-candidate.png`, 1536 × 1024 px, blob Git local `6f5c53e3c9629e81d6b0981b635fc045cfb714fc`. O proprietário aprovou a candidata e o PNG foi publicado sem alterações: [PNG oficial](../../assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png).
