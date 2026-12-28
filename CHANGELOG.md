@@ -2,9 +2,12 @@
 
 ## 2026-12-28
 
+- [Front View Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-front-view-master.png) aprovada e publicada em PNG de 1448 × 1086. Pedais de plataforma corrigidos localmente, preservando o restante da imagem. O conjunto chegou a **4/8 Masters**.
+- Identificador Git do PNG: `7f69c403482d260e1de922ea959b6c66c91b0fcd`.
+- Próxima entrega: Frame / Suspension Detail Master.
+
 - [Rear 3/4 Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png) publicada após aprovação do usuário, em PNG original de 1536 × 1024. O conjunto chegou a **3/8 Masters**.
 - Identificador Git do PNG: `88bd3e94a7379f9aa8aebc6722d68c59b67e02ac`.
-- Próxima entrega: Front View Master.
 
 ## 2026-12-27
 

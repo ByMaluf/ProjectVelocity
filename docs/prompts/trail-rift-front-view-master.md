@@ -1,6 +1,13 @@
 # Velocity Trail Rift — Front View Master
 
-Preparação em 28/12/2026. A vista frontal é a quarta imagem da série. A Rift tem **3/8 Masters aprovados**. Após aprovação, salvar a nova vista em `assets/bikes/trail/rift/master/trail-rift-front-view-master.png`.
+Preparação em 28/12/2026. A quarta imagem da série está **APROVADA / OFICIAL**. A Rift tem **4/8 Masters aprovados**. [PNG oficial](../../assets/bikes/trail/rift/master/trail-rift-front-view-master.png), 1448 × 1086.
+
+## Resultado e correção localizada
+
+A primeira candidata foi revisada por aparentar pedais conectados à região do eixo dianteiro. A correção aplicou uma edição localizada aos pedais, com composição restrita à região corrigida para preservar o restante da imagem. A versão final mantém pedais de plataforma em alturas diferentes, atrás do conjunto do garfo em projeção. A conexão do pedivela é parcialmente ocultada pela perspectiva frontal. O prompt original abaixo é preservado como registro da geração, não como especificação da posição final dos pedais.
+
+- Identificador Git do PNG oficial: `7f69c403482d260e1de922ea959b6c66c91b0fcd`.
+- Próxima imagem: Frame / Suspension Detail Master.
 
 ## Referências diretas
 

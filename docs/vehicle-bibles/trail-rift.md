@@ -554,8 +554,10 @@ A [Front 3/4 Master](../../assets/bikes/trail/rift/master/trail-rift-front-3-4-m
 
 A [Rear 3/4 Master](../../assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png) foi aprovada pelo usuário e publicada em 2026-12-28. A imagem preserva a leitura da transmissão, a arquitetura da suspensão, os grafismos e o estúdio. A perspectiva é mais acentuada do que a planejada, com a roda traseira bem maior em projeção que a dianteira. Os SVGs continuam sendo a referência para a fidelidade da marca.
 
-**3/8 imagens registradas.** A próxima vista é a **Front View Master**.
+A [Front View Master](../../assets/bikes/trail/rift/master/trail-rift-front-view-master.png) foi aprovada como imagem oficial em 2026-12-28. A vista mantém o formato 4:3, o eixo frontal alinhado, o estúdio escuro e a identidade visual sem novas marcas. Os pedais de plataforma foram corrigidos localmente, em alturas distintas e atrás do garfo em projeção; o restante da imagem foi preservado. A conexão do pedivela permanece parcialmente ocultada pelo conjunto frontal. A imagem é uma referência fotográfica, não uma validação dimensional ou CAD.
 
-[Prompt da Front 3/4](../prompts/trail-rift-front-3-4-master.md) · [Prompt da Rear 3/4](../prompts/trail-rift-rear-3-4-master.md)
+**4/8 imagens registradas.** A próxima vista é a **Frame / Suspension Detail Master**.
+
+[Prompt da Front 3/4](../prompts/trail-rift-front-3-4-master.md) · [Prompt da Rear 3/4](../prompts/trail-rift-rear-3-4-master.md) · [Prompt da Front View](../prompts/trail-rift-front-view-master.md)
 
 **Direção operacional:** seguir o fluxo de imagens para a Rift conforme exceção registrada em `docs/11-decisions-log.md`. Não reiniciar a geração do Side Profile sem nova decisão explícita.
