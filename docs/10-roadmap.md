@@ -6,14 +6,14 @@ Este registro de progresso **substitui qualquer indicação histórica abaixo** 
 
 - **Aero Vector:** 8/8 Master Assets concluídos e aprovados.
 - **Trail Rift** — 3/8 Masters aprovados conforme a [Vehicle Bible v1.1](vehicle-bibles/trail-rift.md). O [Side Profile](../assets/bikes/trail/rift/master/trail-rift-side-profile-master.png) é a referência física principal e a [Front 3/4](../assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png) complementa a leitura de profundidade. A [Rear 3/4](../assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png) registra a vista traseira pelo lado da transmissão.
-- **Próxima entrega** — Front View Master da Rift.
+- **Próxima entrega** — [Front View Master da Rift](prompts/trail-rift-front-view-master.md).
 - **Marca** — Os SVGs oficiais continuam sendo a referência para a geometria do logotipo e dos símbolos dos aros.
 - **Método:** o usuário decidiu continuar com geração de imagens para a Rift, como exceção operacional documentada no registro de decisões. O pipeline 3D continua documentado como alternativa, mas não bloqueia esta etapa.
 - **Urban Flow e E-Line Pulse:** ainda não iniciados na produção de Masters.
 
 ### Próxima ação imediata
 
-Preparar o prompt da Front View Master com as três vistas aprovadas como referências diretas. Conferir simetria, alinhamento da roda dianteira, guidão, garfo e identidade visual antes da aprovação.
+Gerar e avaliar a Front View Master com os PNGs do Side Profile, da Front 3/4 e da Rear 3/4 como referências diretas. Conferir simetria, alinhamento da roda dianteira, guidão, garfo e identidade visual antes da aprovação.
 
 ---
 
