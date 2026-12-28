@@ -194,3 +194,7 @@ Após testar o pipeline 3D, o usuário optou por continuar a produção da **Tra
 O usuário aprovou o oitavo Master, [Drivetrain Detail](../assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png), concluindo os oito Masters da Rift. O [registro de assets](../assets/bikes/trail/rift/master/README.md) identifica os PNGs oficiais e as referências de geração. A Vehicle Bible v1.1 segue congelada e os SVGs oficiais mantêm autoridade sobre a marca. As imagens aprovadas são referências fotográficas, com as ressalvas individuais registradas na documentação.
 
 A próxima etapa prevista no roadmap é a Vehicle Bible 03 — Urban Flow. O método de produção dos modelos seguintes permanece a definir, respeitando as decisões já documentadas para cada modelo.
+
+## Urban Flow — aprovação do Side Profile (2026-12-28)
+
+O usuário aprovou a direção Urban Minimalist + Urban Performance, a cor prata acetinada, o estúdio de grafite arquitetônico e o [Side Profile final](../assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) com os dois pedais corrigidos e a identidade vetorial aplicada. A [Vehicle Bible 03 v1.0](vehicle-bibles/urban-flow.md) passa a reger a identidade do modelo. O perfil aprovado é a referência visual para as demais vistas. A geração da base seguida de edição localizada e aplicação dos SVGs foi validada para este primeiro Master. A decisão não pressupõe validação dimensional ou funcionamento mecânico, nem altera automaticamente o método de produção da E-Line Pulse. Próxima vista: Front 3/4 Master.

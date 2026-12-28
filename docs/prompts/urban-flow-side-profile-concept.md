@@ -1,6 +1,8 @@
 # Velocity Urban Flow — estudo lateral 01
 
-**28/12/2026 · Exploração de conceito · Sem aprovação como Master**
+**28/12/2026 · APROVADO / OFICIAL · 1/8 Masters concluídos**
+
+[PNG oficial](../../assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) · 1536 × 1024 px.
 
 ## Objetivo
 
@@ -44,3 +46,14 @@ Usar o recorte de 576 × 288 px a partir de (384, 544), ampliado em 2× para a e
 ### Prompt de ajuste local
 
 Retouch only the left pedal on this tight photograph of a city bike belt transmission. Keep the entire 2:1 framing as-is. The center of the big black pulley is at 53% across and 53.5% down. The existing right pedal at 78.4% across and 74% down is perfect; keep it. Correct the FAR pedal on the LEFT, directly under the upper run of the belt: it is currently too far to the left and appears to have two axles. Move it slightly RIGHT, closer to the pulley, until the single pedal axle is centered at 27.6% across and 33.4% down the photo, directly in front of the left edge of the rear tire. The left pedal must match the right pedal: a low, level, matte black rectangular platform with subtle top grip surface. The black left crank arm passes in FRONT of the far pedal and behind the silver stay, terminating at the pedal's exact midpoint, with one circular bolt at this center and equal halves of the pedal extending to either side of the bolt. The crank arms must form one perfectly straight diagonal through the center of the big pulley, equal length and exactly opposite. Preserve the full silver chainstay in front of that crank arm, and preserve the entire straight top belt with the teeth facing down and a small clear gap above the pedal. Keep all other pixels as they are. No text, no arrows, no labels, no added objects.
+
+
+## Resultado aprovado
+
+O usuário aprovou a versão final `urban-flow-side-profile-v02.png` em 28/12/2026. A composição foi exportada sem redimensionamento (1536 × 1024 px). A edição generativa do recorte do pedal esquerdo foi recomposta localmente na imagem anterior, usando a versão sem pedal para restaurar apenas a região ocupada pela peça anterior. O logo grafite e os símbolos dos aros foram aplicados diretamente dos SVGs oficiais, conservando sua geometria. FLOW foi aplicado em grafite no tubo superior. A comparação de pixels confirmou 6.571 pixels diferentes da segunda candidata sem marca: 4.052 na região do pedal esquerdo e 2.519 nas quatro regiões de inscrição/símbolos. Todos os pixels fora dessas cinco regiões permaneceram iguais. Entre as duas versões com marca, a alteração se restringe à região do pedal (135 × 50 px). O centro aparente do pedal corrigido está aproximadamente em (543, 640), oposto ao direito (835, 756), em relação ao movimento central (689, 698).
+
+A aprovação estabelece a identidade física e visual da Flow como referência fotográfica de catálogo. As medidas nominais da ficha, o número de marchas internas, a estrutura do quadro, a abertura da escora para a correia e as conexões dos freios continuam sendo especificações de projeto. A fotografia não comprova suas dimensões, funcionamento ou montagem interna. Conferir a correia, as oclusões e os encaixes nas próximas vistas.
+
+- Identificador Git do PNG: `6258793fa2405a3c5a34027e4c46db8d0adb8ab3`.
+- O PNG foi publicado exatamente como aprovado.
+- Próxima vista: Front 3/4 Master.

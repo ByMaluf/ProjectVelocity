@@ -2,6 +2,11 @@
 
 ## 2026-12-28
 
+- **Velocity Urban Flow — Vehicle Bible 03 v1.0 e primeiro Master (1/8) aprovados.**
+- [Side Profile Master](assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) publicado no PNG aprovado de 1536 × 1024, com ajuste localizado do pedal esquerdo e aplicação dos SVGs de marca. A comparação confirmou a preservação dos demais pixels.
+- Identificador Git do PNG: `6258793fa2405a3c5a34027e4c46db8d0adb8ab3`.
+- README, roadmap, registro de Masters e decisões atualizados. Próxima vista: Front 3/4 Master.
+
 - **Velocity Trail Rift — conjunto de Master Assets concluído em 8/8.**
 - [Drivetrain Detail Master](assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png) aprovado na primeira versão e publicado em PNG original de 1774 × 887. A imagem conserva a leitura da transmissão e o estúdio das referências. A oclusão parcial da roldana superior limita a verificação do percurso da corrente.
 - Identificador Git do PNG: `bb4ae4289268245911a8cf21f57550040c904bbf`.
