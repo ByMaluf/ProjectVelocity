@@ -203,3 +203,8 @@ O usuário aprovou a direção Urban Minimalist + Urban Performance, a cor prata
 ## Urban Flow — aprovação da Front 3/4 (2026-12-28)
 
 O usuário aprovou a [Front 3/4 Master](../assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png), produzida com o Side Profile oficial de referência e aplicação geométrica dos SVGs originais. O PNG aprovado é preservado sem alterações. A Flow tem 2/8 Masters; as duas imagens são referência visual para a Rear 3/4, sem alterar a Vehicle Bible v1.0. A oclusão do pedivela distante não permite comprovar sua posição mecânica exata. A próxima vista será preparada conforme o [prompt específico](prompts/urban-flow-rear-3-4-master.md).
+
+
+## Urban Flow — aprovação da Rear 3/4 (2026-12-28)
+
+O usuário aprovou a [Rear 3/4 Master](../assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png), com o PNG original preservado e grafismos dos SVGs oficiais. A perspectiva mais acentuada e a oclusão parcial do pedivela foram aceitas como características fotográficas da vista, sem modificar a especificação física. Agora são 3/8 Masters aprovados. A próxima vista será a [Front View](prompts/urban-flow-front-view-master.md), usando os três Masters aprovados e mantendo a marca nas superfícies laterais, mesmo quando ocultas.

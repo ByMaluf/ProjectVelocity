@@ -1,6 +1,6 @@
 # Vehicle Bible 03 — Velocity Urban Flow
 
-**v1.0 · Referência visual oficial · 28/12/2026 · 2/8 Masters aprovados**
+**v1.0 · Referência visual oficial · 28/12/2026 · 3/8 Masters aprovados**
 
 A direção escolhida combina Urban Minimalist e Urban Performance. A combinação foi aprovada pelo usuário com a cor, a ambientação, o desenho e o perfil lateral corrigido. As especificações nominais abaixo definem o produto para fins de catálogo, sujeitas às ressalvas de validação fotográfica registradas na seção 14.
 
@@ -65,7 +65,7 @@ O [Side Profile Master](../../assets/bikes/urban/flow/master/urban-flow-side-pro
 | --- | --- |
 | [Side Profile — aprovado](../../assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) | Silhueta, posição de uso, correia completa e marca |
 | [Front 3/4 — aprovado](../../assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png) | Lâminas do garfo, seção dos tubos e profundidade do cockpit |
-| Rear 3/4 | Cubo, passagem da correia, junção da escora e largura do selim |
+| [Rear 3/4 — aprovado](../../assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png) | Cubo, passagem da correia, junção da escora e largura do selim |
 | Front View | Recuo das manoplas, simetria do garfo e largura do pneu |
 | Frame Detail | Encontro rebaixado das escoras, acabamento e filete |
 | Cockpit Detail | Manetes, comando direito, manoplas e entrada dos cabos |
@@ -101,5 +101,15 @@ O usuário aprovou a candidata de 1536 × 1024 em 28/12/2026. A geração partiu
 - **PNG oficial:** [urban-flow-front-3-4-master.png](../../assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png).
 - Identificador Git: `973f459c250153b1a5c79a72231229083161ff24`.
 - [Prompt e revisão](../prompts/urban-flow-front-3-4-master.md).
-- Próxima vista: [Rear 3/4 Master](../prompts/urban-flow-rear-3-4-master.md), referenciada nos dois Masters aprovados.
+- A Rear 3/4 complementa a leitura do cubo, correia e escoras.
+
+## 16. Current Status — Rear 3/4 Master
+
+O usuário aprovou a vista traseira em 28/12/2026. A geração utilizou os dois Masters anteriores, com aplicação posterior dos SVGs originais e visualização coerente do material e dos componentes. Perspectiva ligeiramente mais acentuada do que o alvo nominal. A identificação visual do cubo e da correia não equivale a validação dimensional ou funcional. A Vehicle Bible v1.0 permanece inalterada em suas especificações.
+
+- **PNG oficial:** [urban-flow-rear-3-4-master.png](../../assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png).
+- Identificador Git: `f14b8d67bc81b27acfcf9264e1befe46b99a2e0d`.
+- [Prompt e revisão](../prompts/urban-flow-rear-3-4-master.md).
+- Próxima vista: [Front View Master](../prompts/urban-flow-front-view-master.md), baseada nos três PNGs aprovados.
+
 
