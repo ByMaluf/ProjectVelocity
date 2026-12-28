@@ -1,0 +1,83 @@
+# Vehicle Bible 03 — Velocity Urban Flow
+
+**v0.1 · Proposta para avaliação · 28/12/2026 · 0/8 Masters aprovados**
+
+A direção escolhida combina Urban Minimalist e Urban Performance. Os materiais, as medidas nominais, os grafismos e a montagem abaixo são propostas para o primeiro estudo. O perfil lateral permite decidir quais características levar à v1.0.
+
+## 1. Identidade
+
+A Flow é a bicicleta urbana de propulsão humana da [Velocity Urban](../07-product-catalog.md). Destina-se a quem pedala diariamente entre casa, trabalho e compromissos na cidade. A posição deve facilitar a leitura do trânsito e permitir acelerar ao sair de um cruzamento.
+
+## 2. Personalidade
+
+O minimalismo aparece no espaço livre dentro do quadro, nos cabos curtos e na transmissão por correia. A esportividade vem do triângulo traseiro compacto, da frente esguia e da pequena inclinação do tronco. A Flow deve continuar reconhecível em silhueta.
+
+## 3. Quadro e geometria
+
+Quadro diamante em alumínio 6061, com junções suavizadas. Tubo superior fino, discretamente achatado, com leve subida até a direção. Tubo inferior reto, ovalado e com uma face lateral contínua para a marca. As escoras superiores finas encontram o tubo do selim cerca de 55 mm abaixo da junção com o tubo superior. Garfo rígido de lâminas afiladas na cor do quadro. Sem articulações de suspensão, motor, bateria ou volume adicional no movimento central.
+
+O guidão fica aproximadamente na altura do selim. Alcance moderado e frente mais alta que a de uma bicicleta de competição. Essas relações orientam a leitura visual. O dimensionamento final depende do tamanho do quadro e do projeto mecânico.
+
+## 4. Componentes propostos
+
+| Conjunto | Configuração e conferência visual |
+| --- | --- |
+| Cockpit | Guidão preto quase reto, largura nominal de 620 mm e leve recuo. Mesa de 70 mm, manoplas ergonômicas, manetes curtos e comando de marchas à direita. Trechos externos curtos até a entrada na direção. |
+| Selim e canote | Selim urbano de largura média com acolchoamento discreto e nariz estreito. Canote redondo preto fixo de 27,2 mm. |
+| Rodas | Aros pretos de perfil baixo, cerca de 25 mm de altura, raios pretos finos e válvulas discretas. Pneus pretos 38-622, com centro liso e sulcos rasos nos ombros. |
+| Transmissão | Cubo traseiro de oito marchas internas, uma polia dianteira preta de cinco braços, uma polia traseira e correia dentada preta. Os dois ramos da correia ficam retos e alinhados. Sem cassete, corrente ou câmbio externo. |
+| Montagem da correia | Prever abertura aparafusada na escora superior direita junto à gancheira para instalar a correia contínua. Gancheiras deslizantes para ajuste de tensão, com suporte da pinça acompanhando o eixo. Conferir esses detalhes na vista traseira e no detalhe da transmissão. |
+| Freios | Discos hidráulicos de 160 mm nas duas rodas, pinças compactas de dois pistões no lado esquerdo. O cubo de marchas oculta parte do rotor traseiro na vista direita. |
+| Pedais e proteção | Plataformas pretas baixas com borracha aderente e sem pinos salientes. Aba externa discreta na polia dianteira para proteger a roupa. |
+| Montagem de catálogo | Sem para-lamas, bagageiro, descanso, bolsa, garrafa ou luzes externas nesta configuração. |
+
+## 5. Cor e acabamento
+
+Prata acetinada de fundo levemente quente, com grão metálico fino. Quadro e garfo recebem o mesmo acabamento. Componentes e aros em preto acetinado, borracha fosca e rotores em aço escovado. O prata deve conservar detalhe nas altas luzes. A cor proposta é específica do produto e não altera os tokens da interface.
+
+## 6. Marca
+
+Seguir o [fluxo de aplicação](../13-brand-application-workflow.md). Reservar a face central do tubo inferior ao [logo em grafite](../../assets/brand/velocity-logo-bike-graphite.svg), ocupando cerca de 50% a 60% do comprimento útil e com respiro nas bordas. Alinhar o eixo da palavra do movimento central para a direção. Manter os paths e a proporção do [logo oficial](../../assets/brand/velocity-logo.svg).
+
+Aplicar um [símbolo oficial](../../assets/brand/velocity-mark.svg) branco e lima junto à válvula de cada aro, às seis horas no perfil. Usar a mesma escala nos dois aros. Reservar FLOW em letras pequenas de grafite na frente do tubo superior. Sem textos técnicos ou marcas de terceiros. Na exploração, separar a foto sem inscrições da simulação vetorial para avaliar cada camada.
+
+## 7. Assinatura da Flow
+
+Um único filete Velocity Lime (`#D7FB04`) de aproximadamente 65 × 2 mm na lateral do tubo superior, junto ao selim. Acompanhar a linha superior do tubo. A extremidade dianteira afina suavemente. Manter o garfo prata e as escoras limpas.
+
+## 8. Como reconhecer o modelo sem a marca
+
+Em uma miniatura, procurar o triângulo traseiro baixo, o garfo fino que continua a frente do quadro, o guidão na altura do selim e os dois segmentos retos da correia que terminam num cubo cilíndrico. Na ampliação, confirmar as plataformas emborrachadas, o perfil urbano dos pneus e os discos compactos. Esses elementos materializam o [sistema de identidade](../12-product-identity-system.md).
+
+## 9. Invariantes propostas para as próximas vistas
+
+Após a aprovação do desenho, conservar as junções do quadro, seção dos tubos, garfo, altura do cockpit e do canote, formato do selim, pneus, cubos, pedais, transmissão, rotores, acabamento e posições da marca. No perfil, manter a roda dianteira à direita e o pedivela direito apontando para a frente, pouco abaixo da horizontal. Qualquer divergência da imagem em relação à ficha deve ser analisada antes de alterar o projeto.
+
+## 10. Variações permitidas
+
+Variar câmera, distância, enquadramento e intensidade da luz de preenchimento. Oclusões devem seguir a perspectiva. Reservar rua, ciclista, acessórios de uso e clima para campanhas posteriores.
+
+## 11. Vistas previstas e método
+
+A [exploração lateral](../prompts/urban-flow-side-profile-concept.md) serve para avaliar o conceito. A aprovação do desenho, a definição das invariantes e a revisão da marca precedem a publicação de Masters. A [diretriz 3D](../15-3d-product-master-pipeline.md) continua sendo a referência de produção estrutural. A exceção de geração da Rift segue restrita à Rift.
+
+| Vista | Principal verificação |
+| --- | --- |
+| Side Profile | Silhueta, posição de uso, correia completa e marca |
+| Front 3/4 | Lâminas do garfo, seção dos tubos e profundidade do cockpit |
+| Rear 3/4 | Cubo, passagem da correia, junção da escora e largura do selim |
+| Front View | Recuo das manoplas, simetria do garfo e largura do pneu |
+| Frame Detail | Encontro rebaixado das escoras, acabamento e filete |
+| Cockpit Detail | Manetes, comando direito, manoplas e entrada dos cabos |
+| Wheel / Brake Detail | Disco dianteiro, pinça, sulcos e símbolo no aro |
+| Drivetrain Detail | Polias, correia, cubo, pedal e ajuste das gancheiras |
+
+## 12. Fotografia
+
+Estúdio de grafite escuro com parede de textura fina e piso seco de microcimento. Uma faixa vertical larga de luz difusa sugere uma abertura arquitetônica fora de quadro. Luz principal alta à esquerda e reflexos longos nas arestas. Preservar separação entre correia, raios, pneus e fundo. Evitar neon, cenário de rua, fumaça e piso espelhado. No perfil, usar quadro horizontal 3:2, perspectiva longa, rodas circulares completas e sombras de contato no mesmo nível.
+
+## 13. Prompt-base
+
+> Velocity Urban Flow, a human-powered athletic city commuter with a warm satin silver aluminum diamond frame, slim dropped seat stays, matching rigid fork, gently backswept black flat bar near saddle height, medium-width urban saddle, fixed seatpost, rubber platform pedals, low black rims, 700 × 38 semi-slick tires, small hydraulic discs, black toothed belt and internal-gear rear hub. One fine lime line near the seat end of the top tube. Dark architectural graphite studio, dry microcement, broad soft vertical light, clear metal highlights. Reserve blank decal surfaces for official vector assets.
+
+O [prompt integral do estudo](../prompts/urban-flow-side-profile-concept.md) registra a câmera e os critérios de avaliação desta versão.

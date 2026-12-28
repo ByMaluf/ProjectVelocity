@@ -1,0 +1,28 @@
+# Velocity Urban Flow — estudo lateral 01
+
+**28/12/2026 · Exploração de conceito · Sem aprovação como Master**
+
+## Objetivo
+
+Avaliar a combinação Urban Minimalist + Urban Performance proposta na [Vehicle Bible 03 v0.1](../vehicle-bibles/urban-flow.md). Gerar uma única vista direita sem usar outra bicicleta como molde. Manter as áreas de inscrição livres. A prévia de posicionamento pode sobrepor os SVGs oficiais em uma camada independente, sem alterar a imagem original.
+
+## Revisão
+
+1. **Família.** Conferir a disciplina da paleta, o acabamento e a fotografia de catálogo.
+2. **Categoria.** Verificar a posição de uso, pneus urbanos, garfo rígido e guidão.
+3. **Modelo.** Verificar se a silhueta e a transmissão permitem reconhecer a Flow com as marcas ocultas.
+4. **Mecânica.** Seguir os dois ramos da correia até as polias, inspecionar pedais, cubos e posição dos discos. Reservar a validação dos encaixes e da abertura do quadro para as vistas de detalhe.
+5. **Assinatura.** Conferir o filete único no tubo superior e a ausência de ornamentos adicionais.
+6. **Marca.** Conferir os vetores, escala, orientação, áreas livres e contraste no quadro e nos dois aros.
+
+## Prompt de geração
+
+Make one exquisitely realistic high-end industrial design studio photograph of an original, non-electric, human-powered premium city commuter bicycle. Horizontal 3:2 composition. True orthogonal right DRIVE SIDE elevation, bicycle perfectly upright pointing RIGHT, both contact patches on the same floor line, both wheels equally sized perfect circles. Long 100mm lens, camera centered perpendicular to the frame, no perspective twist. Fill 88% of image width, space beyond both tires, breathing room over bars and under the two contact shadows. Entire bicycle tack sharp. No people, no stand.
+
+Design intent: restrained athletic city bike, elegant and purposeful, light on its wheels. Satin warm silver anodized-looking aluminum with a very fine metallic grain, subtle warm titanium undertone, a precise highlight along the top edges. A clean diamond silhouette, thin gently flattened top tube rises slightly toward the front, level visual transition to a neatly sculpted head tube. Moderately slender straight oval down tube with a broad flat side for a future decal. Very thin straight seat stays join the seat tube about 55 mm BELOW the top tube, forming a compact rear triangle. Slim rigid two-blade fork painted to match the silver frame with neatly tapered blades. Smooth integrated weld transitions. One very short hairline of acid lime paint on the side of the top tube near the seatpost, parallel to the top edge. All other surfaces completely blank, absolutely NO lettering, logos, badges, symbols or graphics anywhere, including rims. No motor, battery bulge, suspension, or bolt-on accessories.
+
+Comfortable yet brisk riding position. Moderate reach, black low-rise gently backswept flat city handlebar seen end on, ergonomic grips, compact levers with two neat short cable arcs routed into the headset. Medium short black stem and black grips roughly level with the black saddle. Slim round fixed black seatpost, medium-width gently padded black urban saddle with a shallow curve, flat top and slender nose. Black low-profile rubber tread city platform pedals, both properly attached to opposing crank arms, right crank forward and angled slightly down.
+
+Hero mechanical detail: a taut narrow black toothed rubber BELT with two perfectly straight runs on the right side. One large round black front belt pulley with five clean open spokes, one small rear pulley concentric with a distinct cylindrical black internal-gear rear hub. No chain, no cassette, no derailleur or tensioner. Small rear sliding dropout plates. Two matching 700c black wheels, shallow satin-black 25mm rims, evenly spaced fine black spokes, subtle black valves at six o'clock. Black 38mm urban semi-slick tires, fine shallow tread, smooth unbranded sidewalls. Small brushed steel 160mm disc rotors on the far side of both wheels visible naturally through spokes, compact black calipers. No fenders, rack, kickstand, bottle or mud.
+
+Architectural dark graphite studio, quiet smooth charcoal plaster wall, subtle broad vertical bands of soft light like daylight falling past a tall opening out of frame, seamless dark microcement floor. Large diffused key above left and long gentle strip highlights defining the satin silver. Small amount of fill revealing the dark belt, spokes and pedal edges. Soft shadows directly under tires, no mirror reflections. Realistic scale, premium understated catalogue photography. No landscape, street scene, props, text or watermark.
