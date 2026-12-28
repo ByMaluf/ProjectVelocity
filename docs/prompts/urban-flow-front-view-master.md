@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Front View Master
 
-**28/12/2026 · Preparação da quarta vista · 3/8 Masters aprovados**
+**28/12/2026 · Candidata aguardando aprovação · 3/8 Masters aprovados**
 
 ## Referências diretas
 
@@ -38,3 +38,13 @@ Reproduce the exact approved graphite architectural studio, with broad soft vert
 ## Publicação
 
 Após aprovação, publicar o PNG original em `assets/bikes/urban/flow/master/urban-flow-front-view-master.png` e atualizar registro, Vehicle Bible, README, changelog, roadmap e decisões.
+
+## Revisão da candidata (28/12/2026)
+
+A primeira geração foi produzida com os três PNGs oficiais anexados. Enquadramento frontal consistente, com garfo rígido prata, guidão, selim, pneu urbano estreito e estúdio alinhados às referências. Entretanto, os braços longos pareciam sair do eixo da roda dianteira. Foi solicitada uma edição generativa dedicada aos pedais, incluindo as referências lateral e Front 3/4, com o seguinte prompt:
+
+Edit IMAGE 1 only, the straight-on Urban Flow front photograph. Images 2 and 3 are the approved same-bike mechanical references. Preserve the ENTIRE image 1 literally: camera, crop, studio, light, background, ground, saddle, grips, handlebar, controls, brake hoses, head tube, silver rigid fork and front tire, brake rotor/caliper and axle. The ONLY correction is the pair of pedals and crank arms. The erroneous long black arms in image 1 appear to grow out of the front axle caps. Remove those arms and pedals and restore the original dark background in their vacated area. Then place two realistic matching flat platform pedals on the actual rearward bottom bracket crankset, well behind the front wheel in 3D, not on the front wheel axle. The front wheel axle caps, both silver fork dropouts, brake rotor and tire must remain DISTINCT and unobstructed in the foreground. Both crank arms must be mostly HIDDEN behind the tire and silver fork in this straight-on photograph; do NOT draw elongated diagonal black crank arms extending from the visible front wheel axle or its fork ends. Only a short black outboard portion of each real crank/pedal spindle may emerge from BEHIND the tire/fork at pedal height, horizontally connecting the respective black platform pedal to its hidden crank; realistic occlusion and sense of depth, not floating. Use the right-drive pedal on the viewer's LEFT below the front hub axle, near the lower end of current pedal area, with the left pedal on viewer's RIGHT modestly higher, near but a little above the hub axle height (not dramatically high). Both actual pedal platforms should be slightly behind the fork plane, correctly sized. The crank arms in the approved side and front 3/4 photos are oriented forward/down on right and back/up on left. Preserve all other pixels visually. No extra objects, no logo, no crop, no other changes. One full original front view photograph.
+
+A segunda candidata reduz a exposição dos braços do pedivela na imagem, com os pedais em alturas diferentes atrás do plano do garfo e eixo dianteiro visualmente separado. A aparência do restante da foto se mantém, embora a edição generativa não seja pixel a pixel idêntica: a comparação RGB encontrou diferenças pequenas também fora da região dos pedais. A oclusão frontal impede comprovar a conexão mecânica exata do eixo do pedivela. A marca e filete laterais permanecem naturalmente ocultos, conforme a Vehicle Bible; não há aplicação frontal de logotipo.
+
+**Candidata:** `urban-flow-front-view-candidate.png`, 1448 × 1086 px, blob Git local `a0a0368e5bbb405cd20fb09413b9a87b2f14c051`. Segunda geração. Ainda não publicar como Master oficial até aprovação do proprietário.
