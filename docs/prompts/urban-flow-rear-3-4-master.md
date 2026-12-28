@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Rear 3/4 Master
 
-**28/12/2026 · Preparação da terceira vista · 2/8 Masters aprovados**
+**28/12/2026 · Candidata aguardando aprovação · 2/8 Masters aprovados**
 
 ## Referências verificadas
 
@@ -35,3 +35,10 @@ The two supplied photos define the same frame and material, proportions, styling
 ## Publicação
 
 Somente após aprovação, salvar o PNG original em `assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png` e atualizar registro, Vehicle Bible, README, changelog, roadmap e decisões.
+
+## Revisão visual da candidata (28/12/2026)
+
+- A geração partiu dos dois PNGs oficiais, conferidos pelos identificadores Git. A câmera está no lado direito traseiro, com uma perspectiva um pouco mais acentuada do que o alvo: a roda traseira fica visivelmente maior na imagem. As rodas permanecem completas e alinhadas no piso; isso não certifica dimensões reais.
+- A prata acetinada, os tubos, garfo rígido, selim, cockpit e estúdio mantêm continuidade. Cubo traseiro, as duas polias, correia e pedais estão visíveis; a oclusão do braço distante limita a conferência do ângulo exato. A vista não comprova o funcionamento interno do cubo ou a montagem da correia.
+- Aplicação dos paths originais de `velocity-logo-bike-graphite.svg` e `velocity-mark.svg` com projeção ajustada ao tubo e a cada aro, além do nome FLOW. O filete lime já veio correto na geração e foi preservado. A verificação RGB contou 2.141 pixels modificados (0,136%) exclusivamente nas quatro regiões de marca; nenhum outro pixel foi alterado.
+- Candidata `urban-flow-rear-3-4-candidate.png`, 1536 × 1024 px, identificador Git local `f14b8d67bc81b27acfcf9264e1befe46b99a2e0d`. Ainda não é Master oficial: aguardar aprovação do usuário.
