@@ -1,8 +1,15 @@
 # Velocity Trail Rift — Frame / Suspension Detail Master
 
-Quinta imagem da série, preparada em 28/12/2026. **Candidata em avaliação.** A Rift mantém 4/8 Masters aprovados até a validação desta vista.
+Quinta imagem da série, preparada em 28/12/2026. **APROVADO / OFICIAL.** A Rift tem 5/8 Masters aprovados.
 
-Arquivo previsto após aprovação em `assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png`.
+[PNG oficial](../../assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png), 1536 × 1024.
+
+## Resultado da revisão
+
+As três vistas com leitura lateral mostram o cabo seguindo em arco da região posterior do olhal sob o top tube. A candidata mantém esse percurso, sem interferência visual com o amortecedor. O guia do cabo está mais definido no detalhe. As imagens não permitem confirmar a função nem as terminações do cabo; a avaliação é de continuidade visual, não de viabilidade de engenharia. O amortecedor, os encaixes, o balancim, os acabamentos e a ambientação foram considerados consistentes. PNG original preservado, sem edição adicional.
+
+- Identificador Git do PNG: `0382126e7550b43726b62186deb3815c0abdd98a`.
+- Próxima imagem: Cockpit Detail Master.
 
 ## Referências de geração
 

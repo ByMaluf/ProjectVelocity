@@ -556,8 +556,10 @@ A [Rear 3/4 Master](../../assets/bikes/trail/rift/master/trail-rift-rear-3-4-mas
 
 A [Front View Master](../../assets/bikes/trail/rift/master/trail-rift-front-view-master.png) foi aprovada como imagem oficial em 2026-12-28. A vista mantém o formato 4:3, o eixo frontal alinhado, o estúdio escuro e a identidade visual sem novas marcas. Os pedais de plataforma foram corrigidos localmente, em alturas distintas e atrás do garfo em projeção; o restante da imagem foi preservado. A conexão do pedivela permanece parcialmente ocultada pelo conjunto frontal. A imagem é uma referência fotográfica, não uma validação dimensional ou CAD.
 
-**4/8 imagens registradas.** A próxima vista é a **Frame / Suspension Detail Master**.
+O [Frame / Suspension Detail Master](../../assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png) foi aprovado em 2026-12-28 após comparação visual com as vistas lateral e em três quartos. O detalhe preserva o amortecedor inclinado, os dois olhais, o balancim, a escora, o acabamento grafite e o anel de tom bronze. O percurso visível do cabo acompanha as referências sob o top tube, com um pequeno guia mais definido. A função e as terminações do cabo não são verificáveis nas imagens; a aprovação é de consistência fotográfica, sem validação de engenharia. O recorte deixa os grafismos fora de quadro.
 
-[Prompt da Front 3/4](../prompts/trail-rift-front-3-4-master.md) · [Prompt da Rear 3/4](../prompts/trail-rift-rear-3-4-master.md) · [Prompt da Front View](../prompts/trail-rift-front-view-master.md)
+**5/8 imagens registradas.** A próxima vista é a **Cockpit Detail Master**.
+
+[Prompt da Front 3/4](../prompts/trail-rift-front-3-4-master.md) · [Prompt da Rear 3/4](../prompts/trail-rift-rear-3-4-master.md) · [Prompt da Front View](../prompts/trail-rift-front-view-master.md) · [Prompt do Frame / Suspension Detail](../prompts/trail-rift-frame-suspension-detail-master.md)
 
 **Direção operacional:** seguir o fluxo de imagens para a Rift conforme exceção registrada em `docs/11-decisions-log.md`. Não reiniciar a geração do Side Profile sem nova decisão explícita.
