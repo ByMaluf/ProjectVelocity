@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Wheel / Brake Detail Master
 
-**28/12/2026 · Preparação do sétimo Master · 6/8 Masters aprovados**
+**28/12/2026 · Candidata aguardando aprovação · 6/8 Masters aprovados**
 
 ## Referências diretas
 
@@ -39,3 +39,10 @@ Leave the black rim face just underneath/next to the valve at 6 o'clock CLEAN, s
 ## Publicação
 
 Somente após aprovação publicar `assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png` e atualizar registro, Vehicle Bible, README, roadmap, changelog e decisões.
+
+## Revisão da candidata (28/12/2026)
+
+- Geração com as seis referências listadas, quatro PNGs individuais e a prancha composta do Frame e Cockpit; não houve regeneração após a composição.
+- Candidata `urban-flow-wheel-brake-detail-candidate.png`, PNG 1448 × 1086, Git blob `9ec925cc16b659b022dd9757c38f59cc80a6a3bc`. Mantém aro de perfil baixo, pneu urbano, garfo rígido prateado, disco à esquerda, pinça e mangueira visualmente integradas. O enquadramento resultou no eixo a cerca de 39% da altura e rotor levemente maior na projeção (aprox. 26% da largura externa da roda, versus 23% nominal); diferenças aceitáveis como interpretação visual, não comprovação dimensional nem mecânica.
+- Marca oficial aplicada diretamente a partir de `assets/brand/velocity-mark.svg`, junto à válvula, sem geração de tipografia. Comparação RGB com o PNG gerado: exatamente 326 pixels alterados, limitados a x=732–765 e y=985–1010; nenhum outro pixel alterado.
+- Candidata salva para avaliação, ainda não publicada como Master. Próximo asset após aprovação: Drivetrain Detail Master.
