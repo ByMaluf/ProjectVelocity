@@ -6,14 +6,14 @@ Este registro de progresso **substitui qualquer indicação histórica abaixo** 
 
 - **Aero Vector:** 8/8 Master Assets concluídos e aprovados.
 - **Trail Rift** — 4/8 Masters aprovados conforme a [Vehicle Bible v1.1](vehicle-bibles/trail-rift.md). O [Side Profile](../assets/bikes/trail/rift/master/trail-rift-side-profile-master.png) é a referência física principal e a [Front 3/4](../assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png) complementa a leitura de profundidade. A [Rear 3/4](../assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png) registra a vista traseira pelo lado da transmissão. A [Front View](../assets/bikes/trail/rift/master/trail-rift-front-view-master.png) registra o conjunto frontal alinhado e os pedais corrigidos.
-- **Próxima entrega** — Frame / Suspension Detail Master da Rift.
+- **Próxima entrega** — [Frame / Suspension Detail Master da Rift](prompts/trail-rift-frame-suspension-detail-master.md).
 - **Marca** — Os SVGs oficiais continuam sendo a referência para a geometria do logotipo e dos símbolos dos aros.
 - **Método:** o usuário decidiu continuar com geração de imagens para a Rift, como exceção operacional documentada no registro de decisões. O pipeline 3D continua documentado como alternativa, mas não bloqueia esta etapa.
 - **Urban Flow e E-Line Pulse:** ainda não iniciados na produção de Masters.
 
 ### Próxima ação imediata
 
-Documentar a Frame / Suspension Detail Master e gerar uma imagem de detalhe com os quatro Masters aprovados como referências. Conferir a geometria do quadro, pivôs, amortecedor, acabamento e estúdio da Rift antes da aprovação.
+Gerar e avaliar a candidata conforme o [prompt documentado](prompts/trail-rift-frame-suspension-detail-master.md), usando os quatro Masters aprovados como referências. Conferir a geometria do quadro, pivôs, amortecedor, acabamento e estúdio da Rift antes da aprovação.
 
 ---
 
