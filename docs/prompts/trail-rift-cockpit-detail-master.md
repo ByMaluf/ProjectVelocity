@@ -1,8 +1,15 @@
 # Velocity Trail Rift — Cockpit Detail Master
 
-Sexta imagem da série, preparada em 28/12/2026. **Aguardando avaliação visual.** O conjunto tem 5/8 Masters aprovados.
+Sexta imagem da série, preparada em 28/12/2026. **APROVADO / OFICIAL.** O conjunto tem 6/8 Masters aprovados.
 
-Após aprovação, salvar o PNG em `assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png`.
+[PNG oficial](../../assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png), 1672 × 941.
+
+## Resultado aprovado
+
+A segunda versão foi aprovada pelo usuário. O primeiro PNG foi gerado com os cinco Masters oficiais como referências diretas. A segunda geração editou o cabeamento da primeira candidata, removendo a linha extra e o conector inferior do lado direito do ciclista. A composição, a mesa, as manoplas, o quadro e os grafismos mantêm a mesma leitura visual. As três linhas remanescentes são compatíveis com a configuração prevista de dois freios e canote retrátil. As conexões internas não são verificáveis nesta fotografia. O PNG final foi publicado sem nova edição.
+
+- Identificador Git do PNG: `23027809da551e439045710dd2942426cb3e4e96`.
+- Próxima imagem: Wheel / Brake Detail Master.
 
 ## Referências de geração
 

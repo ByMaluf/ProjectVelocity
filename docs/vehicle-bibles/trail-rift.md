@@ -558,8 +558,10 @@ A [Front View Master](../../assets/bikes/trail/rift/master/trail-rift-front-view
 
 O [Frame / Suspension Detail Master](../../assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png) foi aprovado em 2026-12-28 após comparação visual com as vistas lateral e em três quartos. O detalhe preserva o amortecedor inclinado, os dois olhais, o balancim, a escora, o acabamento grafite e o anel de tom bronze. O percurso visível do cabo acompanha as referências sob o top tube, com um pequeno guia mais definido. A função e as terminações do cabo não são verificáveis nas imagens; a aprovação é de consistência fotográfica, sem validação de engenharia. O recorte deixa os grafismos fora de quadro.
 
-**5/8 imagens registradas.** A próxima vista é a **Cockpit Detail Master**.
+O [Cockpit Detail Master](../../assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png) foi aprovado pelo usuário na segunda versão, em 2026-12-28. O close em três quartos preserva visualmente o guidão baixo e largo, as manoplas texturizadas, a mesa curta com quatro parafusos frontais e os grafismos laterais da Rift. A revisão local removeu a linha extra associada ao comando sem fio. Restam três linhas visíveis, coerentes com os dois freios e o canote retrátil previstos na seção 6. A imagem serve como referência fotográfica, sem validar o funcionamento ou as conexões internas dos comandos.
 
-[Prompt da Front 3/4](../prompts/trail-rift-front-3-4-master.md) · [Prompt da Rear 3/4](../prompts/trail-rift-rear-3-4-master.md) · [Prompt da Front View](../prompts/trail-rift-front-view-master.md) · [Prompt do Frame / Suspension Detail](../prompts/trail-rift-frame-suspension-detail-master.md)
+**6/8 imagens registradas.** A próxima vista é a **Wheel / Brake Detail Master**.
+
+[Prompt da Front 3/4](../prompts/trail-rift-front-3-4-master.md) · [Prompt da Rear 3/4](../prompts/trail-rift-rear-3-4-master.md) · [Prompt da Front View](../prompts/trail-rift-front-view-master.md) · [Prompt do Frame / Suspension Detail](../prompts/trail-rift-frame-suspension-detail-master.md) · [Prompt do Cockpit Detail](../prompts/trail-rift-cockpit-detail-master.md)
 
 **Direção operacional:** seguir o fluxo de imagens para a Rift conforme exceção registrada em `docs/11-decisions-log.md`. Não reiniciar a geração do Side Profile sem nova decisão explícita.

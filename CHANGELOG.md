@@ -2,9 +2,12 @@
 
 ## 2026-12-28
 
+- [Cockpit Detail Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png) aprovada pelo usuário na segunda versão e publicada em PNG original de 1672 × 941. A revisão removeu a linha extra do comando sem fio, preservando a leitura dos demais componentes e grafismos. O conjunto chegou a **6/8 Masters**.
+- Identificador Git do PNG: `23027809da551e439045710dd2942426cb3e4e96`.
+- Próxima entrega: Wheel / Brake Detail Master.
+
 - [Frame / Suspension Detail Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png) aprovada e publicada em PNG de 1536 × 1024. Comparação com as vistas lateral e em três quartos confirma a continuidade visual do percurso do cabo sob o top tube e da arquitetura da suspensão. O conjunto chegou a **5/8 Masters**.
 - Identificador Git do PNG: `0382126e7550b43726b62186deb3815c0abdd98a`.
-- Próxima entrega: Cockpit Detail Master.
 
 - [Front View Master da Trail Rift](assets/bikes/trail/rift/master/trail-rift-front-view-master.png) aprovada e publicada em PNG de 1448 × 1086. Pedais de plataforma corrigidos localmente, preservando o restante da imagem. O conjunto chegou a **4/8 Masters**.
 - Identificador Git do PNG: `7f69c403482d260e1de922ea959b6c66c91b0fcd`.
