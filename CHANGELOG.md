@@ -2,6 +2,10 @@
 
 ## 2026-12-28
 
+- **Velocity Urban Flow — Wheel / Brake Detail Master aprovado (7/8).**
+- [PNG oficial](assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png) de 1448 × 1086 px publicado sem alterações após aprovação. Blob Git: `9ec925cc16b659b022dd9757c38f59cc80a6a3bc`. Símbolo SVG aplicado junto à válvula; ressalva da proporção aparente do rotor registrada no [prompt e revisão](docs/prompts/urban-flow-wheel-brake-detail-master.md).
+- Último Master: Drivetrain Detail, documentado antes da geração com sete referências oficiais.
+
 - **Velocity Urban Flow — Cockpit Detail Master aprovado (6/8).**
 - [PNG oficial](assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png) de 1672 × 941 px publicado sem alterações após aprovação. Blob Git: `a5a150c918c4c7ae7167b1c8a930791e899f26c5`. Inscrição FLOW aplicada separadamente e ressalvas de cabeamento/comando de marchas registradas no [prompt e revisão](docs/prompts/urban-flow-cockpit-detail-master.md).
 - Próxima imagem: Wheel / Brake Detail Master, documentada antes da geração com seis referências oficiais.

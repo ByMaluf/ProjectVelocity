@@ -1,6 +1,6 @@
 # Vehicle Bible 03 — Velocity Urban Flow
 
-**v1.0 · Referência visual oficial · 28/12/2026 · 6/8 Masters aprovados**
+**v1.0 · Referência visual oficial · 28/12/2026 · 7/8 Masters aprovados**
 
 A direção escolhida combina Urban Minimalist e Urban Performance. A combinação foi aprovada pelo usuário com a cor, a ambientação, o desenho e o perfil lateral corrigido. As especificações nominais abaixo definem o produto para fins de catálogo, sujeitas às ressalvas de validação fotográfica registradas na seção 14.
 
@@ -69,7 +69,7 @@ O [Side Profile Master](../../assets/bikes/urban/flow/master/urban-flow-side-pro
 | [Front View — aprovado](../../assets/bikes/urban/flow/master/urban-flow-front-view-master.png) | Recuo das manoplas, simetria do garfo e largura do pneu |
 | [Frame Detail — aprovado](../../assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png) | Encontro rebaixado das escoras, acabamento e filete |
 | [Cockpit Detail — aprovado](../../assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png) | Manetes, comando direito, manoplas e entrada dos cabos |
-| Wheel / Brake Detail | Disco dianteiro, pinça, sulcos e símbolo no aro |
+| [Wheel / Brake Detail — aprovado](../../assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png) | Disco dianteiro, pinça, sulcos e símbolo no aro |
 | Drivetrain Detail | Polias, correia, cubo, pedal e ajuste das gancheiras |
 
 ## 12. Fotografia
@@ -139,7 +139,11 @@ O usuário aprovou a candidata final em 28/12/2026. A geração partiu dos cinco
 - [Prompt e revisão](../prompts/urban-flow-cockpit-detail-master.md).
 - Próxima imagem: [Wheel / Brake Detail Master](../prompts/urban-flow-wheel-brake-detail-master.md), usando os seis Masters oficiais.
 
+## 20. Current Status — Wheel / Brake Detail Master
 
+O usuário aprovou a candidata final em 28/12/2026. A geração partiu das seis referências oficiais; o símbolo branco/lime do aro foi aplicado diretamente do SVG original, alterando somente 326 pixels. A imagem revela o garfo rígido, pneu urbano, aro, rotor, pinça e mangueira. A projeção aparente do rotor é ligeiramente maior que a nominal (aproximadamente 26% contra 23%); o enquadramento e o ângulo não comprovam dimensões ou funcionamento. A Vehicle Bible v1.0 permanece inalterada.
 
-
-
+- **PNG oficial:** [urban-flow-wheel-brake-detail-master.png](../../assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png).
+- Identificador Git: `9ec925cc16b659b022dd9757c38f59cc80a6a3bc`.
+- [Prompt e revisão](../prompts/urban-flow-wheel-brake-detail-master.md).
+- Próxima e última imagem: [Drivetrain Detail](../prompts/urban-flow-drivetrain-detail-master.md), com os sete Masters oficiais.
