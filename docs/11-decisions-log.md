@@ -218,3 +218,8 @@ O usuário aprovou a segunda [Front View Master](../assets/bikes/urban/flow/mast
 ## Urban Flow — aprovação da Frame Detail (2026-12-28)
 
 O usuário aprovou a [Frame Detail Master](../assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png), com a geometria original da marca grafite aplicada após limpeza generativa das inscrições. O PNG final foi preservado sem alterações. A Flow tem 5/8 Masters, a Vehicle Bible v1.0 segue como autoridade física e os grafismos seguem seus SVGs. Próximo asset: [Cockpit Detail](prompts/urban-flow-cockpit-detail-master.md), com os cinco PNGs oficiais.
+
+
+## Urban Flow — aprovação da Cockpit Detail (2026-12-28)
+
+O usuário aprovou a [Cockpit Detail Master](../assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png), incluindo a inscrição FLOW. O PNG final foi preservado sem alterações, com ressalva da oclusão do comando de marchas e da impossibilidade de verificar conexões internas do cabeamento. A Flow tem 6/8 Masters, sem alterar a Vehicle Bible v1.0. Próxima imagem: [Wheel / Brake Detail Master](prompts/urban-flow-wheel-brake-detail-master.md).

@@ -1,6 +1,6 @@
 # Vehicle Bible 03 — Velocity Urban Flow
 
-**v1.0 · Referência visual oficial · 28/12/2026 · 5/8 Masters aprovados**
+**v1.0 · Referência visual oficial · 28/12/2026 · 6/8 Masters aprovados**
 
 A direção escolhida combina Urban Minimalist e Urban Performance. A combinação foi aprovada pelo usuário com a cor, a ambientação, o desenho e o perfil lateral corrigido. As especificações nominais abaixo definem o produto para fins de catálogo, sujeitas às ressalvas de validação fotográfica registradas na seção 14.
 
@@ -68,7 +68,7 @@ O [Side Profile Master](../../assets/bikes/urban/flow/master/urban-flow-side-pro
 | [Rear 3/4 — aprovado](../../assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png) | Cubo, passagem da correia, junção da escora e largura do selim |
 | [Front View — aprovado](../../assets/bikes/urban/flow/master/urban-flow-front-view-master.png) | Recuo das manoplas, simetria do garfo e largura do pneu |
 | [Frame Detail — aprovado](../../assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png) | Encontro rebaixado das escoras, acabamento e filete |
-| Cockpit Detail | Manetes, comando direito, manoplas e entrada dos cabos |
+| [Cockpit Detail — aprovado](../../assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png) | Manetes, comando direito, manoplas e entrada dos cabos |
 | Wheel / Brake Detail | Disco dianteiro, pinça, sulcos e símbolo no aro |
 | Drivetrain Detail | Polias, correia, cubo, pedal e ajuste das gancheiras |
 
@@ -128,7 +128,17 @@ O usuário aprovou a candidata final em 28/12/2026. A geração usou as quatro v
 - **PNG oficial:** [urban-flow-frame-detail-master.png](../../assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png).
 - Identificador Git: `6f5c53e3c9629e81d6b0981b635fc045cfb714fc`.
 - [Prompt e revisão](../prompts/urban-flow-frame-detail-master.md).
-- Próxima imagem: [Cockpit Detail Master](../prompts/urban-flow-cockpit-detail-master.md), com cinco Masters oficiais de referência.
+- O Cockpit Detail complementa a leitura de guidão, mesa e cabeamento.
+
+## 19. Current Status — Cockpit Detail Master
+
+O usuário aprovou a candidata final em 28/12/2026. A geração partiu dos cinco PNGs anteriores e recebeu a inscrição FLOW na região do tubo superior, sem alterações nos demais pixels durante essa aplicação. Manoplas, manetes, mesa e os dois arcos de cabos apresentam continuidade visual. O comando de marchas e as terminações dos cabos não podem ser comprovados no ângulo. A Vehicle Bible v1.0 permanece inalterada.
+
+- **PNG oficial:** [urban-flow-cockpit-detail-master.png](../../assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png).
+- Identificador Git: `a5a150c918c4c7ae7167b1c8a930791e899f26c5`.
+- [Prompt e revisão](../prompts/urban-flow-cockpit-detail-master.md).
+- Próxima imagem: [Wheel / Brake Detail Master](../prompts/urban-flow-wheel-brake-detail-master.md), usando os seis Masters oficiais.
+
 
 
 

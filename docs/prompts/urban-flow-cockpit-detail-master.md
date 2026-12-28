@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Cockpit Detail Master
 
-**28/12/2026 · Candidata aguardando aprovação · 5/8 Masters aprovados**
+**28/12/2026 · Aprovada e publicada · 6/8 Masters aprovados**
 
 ## Referências diretas
 
@@ -43,4 +43,4 @@ A candidata foi produzida com cinco PNGs oficiais, conforme referência acima, e
 
 Como a região de FLOW no lado do tubo superior é visível, foi aplicada a inscrição em grafite, na escala e orientação aproximadas da Frame Detail, sem alterar a base em outros locais. A comparação RGB confirmou 1.202 pixels modificados (0,076%) somente na região de FLOW. Nenhum wordmark foi deslocado e não houve aplicação de SVG de marca porque a zona correta do tubo inferior está fora do recorte.
 
-**Candidata final:** `urban-flow-cockpit-detail-candidate.png`, 1672 × 941 px, blob Git local `a5a150c918c4c7ae7167b1c8a930791e899f26c5`. Aguardar aprovação do proprietário para publicar como Master oficial.
+**Candidata final:** `urban-flow-cockpit-detail-candidate.png`, 1672 × 941 px, blob Git local `a5a150c918c4c7ae7167b1c8a930791e899f26c5`. Aprovada pelo proprietário e publicada sem alterações: [PNG oficial](../../assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png).

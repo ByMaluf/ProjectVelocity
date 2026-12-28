@@ -2,6 +2,10 @@
 
 ## 2026-12-28
 
+- **Velocity Urban Flow — Cockpit Detail Master aprovado (6/8).**
+- [PNG oficial](assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png) de 1672 × 941 px publicado sem alterações após aprovação. Blob Git: `a5a150c918c4c7ae7167b1c8a930791e899f26c5`. Inscrição FLOW aplicada separadamente e ressalvas de cabeamento/comando de marchas registradas no [prompt e revisão](docs/prompts/urban-flow-cockpit-detail-master.md).
+- Próxima imagem: Wheel / Brake Detail Master, documentada antes da geração com seis referências oficiais.
+
 - **Velocity Urban Flow — Frame Detail Master aprovado (5/8).**
 - [PNG oficial](assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png) de 1536 × 1024 px publicado sem alterações. Blob Git: `6f5c53e3c9629e81d6b0981b635fc045cfb714fc`. Wordmark aplicado com paths do SVG oficial e inscrição FLOW, conforme [prompt e revisão](docs/prompts/urban-flow-frame-detail-master.md). A aplicação vetorial alterou apenas as duas regiões de inscrição na base limpa.
 - Próxima imagem: Cockpit Detail Master, documentada antes da geração com cinco referências oficiais.
