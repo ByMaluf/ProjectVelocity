@@ -12,3 +12,7 @@ Generate ONE high-end photorealistic catalog photograph of a completely ORIGINAL
 
 ## Aplicação posterior
 Usar somente SVGs oficiais do wordmark grafite e mark branco/lime, nome PULSE e Pulse Signal geométrico, alinhados às superfícies. A versão final do perfil e a Vehicle Bible serão congeladas somente após aprovação.
+
+## Resultado inicial — candidata 01
+
+PNG original `e-line-pulse-side-profile-concept-v01.png`, 1536 × 1024 px, blob Git `a247a0659be2652552f9eebd8dc786dcb90e13dd`. A primeira base apresenta quadro azul-petróleo acetinado com bateria embutida e motor central, garfo preto de curso curto, pneus urbanos/all-road, pequeno farol e display, corrente e câmbio traseiro. A iluminação e o piso mantêm a família escura com tom mais frio. A roda dianteira e traseira ficam completas, porém com margens laterais estreitas. O pedal distante e seu braço ficam parcialmente oclusos: verificar antes da aprovação final, assim como a passagem da corrente. Não há confirmação visual das especificações internas de bateria, motor ou contagem de pinhões. Nenhuma marca ou assinatura foi aplicada, intencionalmente, para avaliar a base física. Aguardar aprovação da direção visual e prosseguir com revisão/localização de marcas originais; ainda 0/8 Masters oficiais.
