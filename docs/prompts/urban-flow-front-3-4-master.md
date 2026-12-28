@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Front 3/4 Master
 
-**28/12/2026 · Candidata aguardando aprovação · 1/8 Masters aprovados**
+**28/12/2026 · Aprovada e publicada · 2/8 Masters aprovados**
 
 ## Referências verificadas
 
@@ -43,5 +43,5 @@ Keep the one short thin acid lime filete on the SIDE of the top tube near the se
 - A geração utilizou diretamente o PNG aprovado, verificado pelo hash Git indicado acima. Candidata em 1536 × 1024 px.
 - Aplicação posterior dos caminhos oficiais de `velocity-logo-bike-graphite.svg` e `velocity-mark.svg`, com posicionamento e transformação geométrica ajustados à vista em perspectiva. O nome FLOW e o filete lime foram aplicados nas posições correspondentes à referência lateral; o gerador omitiu o filete.
 - A conferência dos pixels confirmou 2.633 pixels RGB modificados (0,167% da imagem) exclusivamente nas cinco regiões de marca e filete; o restante da geração permaneceu intacto.
-- Conferência visual: quadro prateado, garfo rígido, guidão e componentes pretos, estúdio e piso coerentes com a referência, ambas as rodas completas, dois pedais visíveis. O braço esquerdo está parcialmente oculto pelo quadro e pela transmissão; a posição é plausível em perspectiva, mas não equivale a uma validação de engenharia 3D. A candidata permanece sujeita à avaliação visual do proprietário.
-- Não publicar o PNG no diretório oficial de masters até aprovação. O contador permanece 1/8 para a Urban Flow.
+- Conferência visual: quadro prateado, garfo rígido, guidão e componentes pretos, estúdio e piso coerentes com a referência, ambas as rodas completas, dois pedais visíveis. O braço esquerdo está parcialmente oculto pelo quadro e pela transmissão; a posição é plausível em perspectiva, mas não equivale a uma validação de engenharia 3D. O proprietário aprovou a candidata.
+- PNG aprovado publicado sem alterações: [urban-flow-front-3-4-master.png](../../assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png). Blob Git: `973f459c250153b1a5c79a72231229083161ff24`. A Urban Flow chegou a 2/8 Masters aprovados.

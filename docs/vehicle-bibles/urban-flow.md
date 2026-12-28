@@ -1,6 +1,6 @@
 # Vehicle Bible 03 — Velocity Urban Flow
 
-**v1.0 · Referência visual oficial · 28/12/2026 · 1/8 Masters aprovados**
+**v1.0 · Referência visual oficial · 28/12/2026 · 2/8 Masters aprovados**
 
 A direção escolhida combina Urban Minimalist e Urban Performance. A combinação foi aprovada pelo usuário com a cor, a ambientação, o desenho e o perfil lateral corrigido. As especificações nominais abaixo definem o produto para fins de catálogo, sujeitas às ressalvas de validação fotográfica registradas na seção 14.
 
@@ -64,7 +64,7 @@ O [Side Profile Master](../../assets/bikes/urban/flow/master/urban-flow-side-pro
 | Vista | Principal verificação |
 | --- | --- |
 | [Side Profile — aprovado](../../assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) | Silhueta, posição de uso, correia completa e marca |
-| Front 3/4 | Lâminas do garfo, seção dos tubos e profundidade do cockpit |
+| [Front 3/4 — aprovado](../../assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png) | Lâminas do garfo, seção dos tubos e profundidade do cockpit |
 | Rear 3/4 | Cubo, passagem da correia, junção da escora e largura do selim |
 | Front View | Recuo das manoplas, simetria do garfo e largura do pneu |
 | Frame Detail | Encontro rebaixado das escoras, acabamento e filete |
@@ -92,4 +92,14 @@ A aprovação estabelece a identidade física e visual da Flow como referência 
 - **PNG oficial:** [urban-flow-side-profile-master.png](../../assets/bikes/urban/flow/master/urban-flow-side-profile-master.png)
 - Identificador Git do PNG: `6258793fa2405a3c5a34027e4c46db8d0adb8ab3`.
 - [Registro de Masters](../../assets/bikes/urban/flow/master/README.md).
-- Próxima imagem: Front 3/4 Master, pelo lado da transmissão, com o PNG oficial e os SVGs como referência.
+- A Front 3/4 complementa esta referência visual.
+
+## 15. Current Status — Front 3/4 Master
+
+O usuário aprovou a candidata de 1536 × 1024 em 28/12/2026. A geração partiu diretamente do Side Profile. Foram aplicados os SVGs oficiais do wordmark grafite e dos símbolos dos aros, o nome FLOW e o filete lime. O braço esquerdo do pedivela está parcialmente oculto sob a perspectiva frontal; a aparência é plausível, sem validação mecânica dimensional. Identidade e especificações nominais permanecem v1.0.
+
+- **PNG oficial:** [urban-flow-front-3-4-master.png](../../assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png).
+- Identificador Git: `973f459c250153b1a5c79a72231229083161ff24`.
+- [Prompt e revisão](../prompts/urban-flow-front-3-4-master.md).
+- Próxima vista: [Rear 3/4 Master](../prompts/urban-flow-rear-3-4-master.md), referenciada nos dois Masters aprovados.
+

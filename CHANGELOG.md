@@ -2,6 +2,10 @@
 
 ## 2026-12-28
 
+- **Velocity Urban Flow — Front 3/4 Master aprovado (2/8).**
+- [PNG oficial](assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png) publicado sem alterações após a aprovação, 1536 × 1024 px, blob Git `973f459c250153b1a5c79a72231229083161ff24`. Aplicação dos SVGs oficiais e filete lime registrada no [prompt](docs/prompts/urban-flow-front-3-4-master.md). O braço esquerdo parcialmente oculto impede a confirmação dimensional da posição exata dos pedais.
+- Próxima vista: Rear 3/4 Master, documentada antes da geração.
+
 - **Velocity Urban Flow — Vehicle Bible 03 v1.0 e primeiro Master (1/8) aprovados.**
 - [Side Profile Master](assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) publicado no PNG aprovado de 1536 × 1024, com ajuste localizado do pedal esquerdo e aplicação dos SVGs de marca. A comparação confirmou a preservação dos demais pixels.
 - Identificador Git do PNG: `6258793fa2405a3c5a34027e4c46db8d0adb8ab3`.
