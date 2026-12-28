@@ -1,0 +1,54 @@
+# Vehicle Bible 04 — Velocity E-Line Pulse
+
+**v0.1 · Proposta de identidade para validação · 28/12/2026 · 0/8 Masters aprovados**
+
+## 1. Identidade
+Velocity E-Line Pulse, bicicleta elétrica premium de pedal assistido para deslocamentos urbanos longos e trajetos de pavimento irregular. Combina mobilidade, autonomia e tecnologia integrada; não é uma Flow motorizada nem uma Rift com bateria. A ficha abaixo é uma proposta visual de catálogo fictício, sujeita à aprovação do primeiro perfil; números são especificações nominais, não resultados de ensaio.
+
+## 2. Personalidade
+Precision, energy, integrated technology. Presença sólida sem volume de moto; desenho limpo, progressivo e funcional. Sem acelerador, motor no cubo ou suspensão traseira.
+
+## 3. Quadro e geometria
+Alumínio hidroformado 6061, diamond frame esportivo de passagem moderadamente baixa: tubo superior retilíneo com queda perceptível em direção ao selim, tubo inferior mais largo de seção poligonal arredondada que acomoda bateria dentro do quadro; emenda fina da tampa removível na face inferior, sem caixa externa. Motor central compacto escuro integrado ao movimento central, com junções estruturais coerentes. Escoras superiores sob o encontro do tubo superior, traseira rígida, sem pivôs ou amortecedor. Frente moderadamente alta e postura de conforto esportivo.
+
+## 4. Componentes
+| Conjunto | Configuração visual nominal |
+| --- | --- |
+| Motor e bateria | Motor central de assistência ao pedal, 250 W contínuos nominais; bateria integrada nominal de 500 Wh, tampa discreta no tubo inferior, porta de carga pequena com tampa. Sem cabos de energia externos, sem alegações de autonomia ou homologação. |
+| Transmissão | 1×10 mecânica: uma coroa dianteira preta compacta com proteção lateral discreta, corrente de aço escuro, cassete traseiro escalonado e câmbio externo compacto. Não reutilizar transmissão por correia da Flow nem o conjunto MTB 1×12 da Rift. |
+| Suspensão | Garfo dianteiro preto de curso curto (60 mm nominal), duas hastes metálicas robustas e arco único; sem suspensão traseira. |
+| Cockpit | Guidão preto de elevação moderada e leve backsweep, mesa curta, manoplas ergonômicas; pequeno display retangular discreto no centro, comando de assistência esquerdo, alavanca de marcha direita, dois manetes de freio; fiação organizada. |
+| Rodas | 27,5" (584 mm), pneus 55-584 de uso urbano/all-road, fileiras de sulcos rasos e ombros mais largos que a Flow, sem cravos trail. Aros pretos baixo/médio perfil com raios finos, cubos pequenos convencionais. |
+| Freios | Discos hidráulicos nominais 180 mm dianteiro e traseiro, pinças compactas no lado esquerdo; sem grande rotor de downhill. |
+| Selim e pedais | Selim endurance médio-largo e canote fixo preto; pedais plataforma pretos de superfície aderente, braços opostos. |
+| Equipamento de catálogo | Pequeno farol integrado sob a região da direção, discreto e desligado; nenhuma tela grande, para-lama, bagageiro, descanso, acessório ou luz ambiente. |
+
+## 5. Cor e acabamento
+**Ion Blue — azul petróleo acinzentado metálico acetinado**, tom médio desaturado, próximo de #537785 como referência de intenção, não token de UI. Leitura azul/cinza sob luz neutra, sem ciano saturado. Motor, tampa inferior, componentes, garfo e aros em preto/grafite acetinado; borracha fosca, aço escovado.
+
+## 6. Marca
+Wordmark VELOCITY em grafite a partir do [SVG oficial de bicicleta](../../assets/brand/velocity-logo-bike-graphite.svg), alinhado ao tubo inferior, centrado na face lateral, com respiro em torno da tampa. Pequeno nome PULSE em grafite no tubo superior próximo à direção. Um [Velocity Mark oficial](../../assets/brand/velocity-mark.svg) branco/lime em cada aro junto à válvula às seis horas. Marcas e grafismos aplicados posteriormente, sem reconstrução generativa. A legibilidade será validada na camada vetorial; se necessário discutir uma variante tonal oficial, sem redesenhar paths.
+
+## 7. Assinatura
+**Pulse Signal:** dois segmentos estreitos lime paralelos e deslocados, um longo e outro curto, levemente angulados na pequena área lateral do tubo superior perto do selim. Aproximadamente 60 e 25 mm, espessura nominal 2 mm. Sem grande bloco verde, LED decorativo ou grafismos adicionais. Aplicar geometricamente após base.
+
+## 8. Product Identity Fingerprint
+Silhueta do tubo inferior largo com bateria embutida, compacto motor central, topo mais rebaixado, garfo de curso curto, pneus all-road mais largos, cockpit com display contido e transmissão 1×10 de corrente. A tecnologia é reconhecível mesmo com logos apagados.
+
+## 9. Invariantes
+Preservar arquitetura do motor e bateria, seção e junções do quadro, escoras, geometria, garfo, tamanho dos pneus, transmissão, freios, cockpit, selim, marca e Pulse Signal. A primeira imagem aprovada congelará os contornos e proporções visualmente verificáveis.
+
+## 10. Variações permitidas
+Câmera, crop e luz de preenchimento. Ambientes externos, ciclistas, acessórios, interfaces ativas de display e outros cenários ficam para assets editoriais.
+
+## 11. Vistas previstas
+Side Profile, Front 3/4, Rear 3/4, Front View, Frame / Motor & Battery Detail, Cockpit Detail, Wheel / Brake Detail, Drivetrain Detail. O perfil lateral é o primeiro Master de definição.
+
+## 12. Fotografia
+Estúdio técnico escuro de tecnologia elétrica: parede grafite antracito de textura refinada, piso seco de microcimento, dois reflexos verticais suaves e difusos com leve temperatura fria. Luz principal neutra para não distorcer Ion Blue, contorno sutil; sombras reais. Mesma família industrial de estúdios Velocity, mas leitura mais tecnológica; sem neon, hologramas, cabos cenográficos, fumaça ou cidade. Perfil 3:2 limpo, bicicleta completa, roda dianteira à direita, câmera estritamente de lado, centro óptico à altura dos cubos, ambas as rodas circulares e em contato com o chão.
+
+## 13. Prompt-base
+> Velocity E-Line Pulse premium pedal-assist city/all-road ebike, distinctive desaturated satin metallic Ion Blue hydroformed aluminum frame, integrated down-tube battery and compact mid-drive, mildly descending top tube, short-travel black fork, 27.5 × 2.15 urban all-road tires, 1×10 external chain drivetrain, restrained central display, subtle integrated headlight, graphite technical-electric studio. Leave all official graphics blank for precise vector application.
+
+## 14. Estado
+Proposta textual documentada antes da geração. O método inicialmente adotado nesta etapa é a geração fotográfica da base e aplicação vetorial, continuidade operacional do fluxo Flow/Rift; a alternativa 3D permanece registrada. Nenhuma imagem nem configuração desta Vehicle Bible é oficial ainda. Validar categoria, identidade, mecânica, cor, estúdio e grafismos com o usuário antes de congelar v1.0.

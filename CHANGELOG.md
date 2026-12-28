@@ -2,6 +2,9 @@
 
 ## 2026-12-28
 
+- **Velocity Urban Flow — Drivetrain Detail Master v02 aprovado; 8/8 Masters concluídos.** PNG original [oficial](assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png), 1774 × 887, blob `92c00574e8dfae2ea534f78e357207ec520b6895`, sem novas alterações. O conjunto completo preserva a Vehicle Bible v1.0. Ressalvas mecânicas registradas no [prompt e revisão](docs/prompts/urban-flow-drivetrain-detail-master.md).
+- **E-Line Pulse — proposta de Vehicle Bible 04 v0.1** e [prompt de exploração](docs/prompts/e-line-pulse-side-profile-concept.md) documentados antes da geração; ainda sem aprovação.
+
 - **Velocity Urban Flow — Wheel / Brake Detail Master aprovado (7/8).**
 - [PNG oficial](assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png) de 1448 × 1086 px publicado sem alterações após aprovação. Blob Git: `9ec925cc16b659b022dd9757c38f59cc80a6a3bc`. Símbolo SVG aplicado junto à válvula; ressalva da proporção aparente do rotor registrada no [prompt e revisão](docs/prompts/urban-flow-wheel-brake-detail-master.md).
 - Último Master: Drivetrain Detail, documentado antes da geração com sete referências oficiais.

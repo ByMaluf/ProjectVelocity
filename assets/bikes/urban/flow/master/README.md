@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Master Assets
 
-**7/8 Masters aprovados e registrados em 28/12/2026.**
+**8/8 Masters aprovados e registrados em 28/12/2026.**
 
 | Ordem | Vista | Estado | Arquivo |
 | --- | --- | --- | --- |
@@ -11,7 +11,7 @@
 | 5 | Frame Detail | Aprovado | [urban-flow-frame-detail-master.png](urban-flow-frame-detail-master.png) |
 | 6 | Cockpit Detail | Aprovado | [urban-flow-cockpit-detail-master.png](urban-flow-cockpit-detail-master.png) |
 | 7 | Wheel / Brake Detail | Aprovado | [urban-flow-wheel-brake-detail-master.png](urban-flow-wheel-brake-detail-master.png) |
-| 8 | Drivetrain Detail | Pendente | — |
+| 8 | Drivetrain Detail | Aprovado | [urban-flow-drivetrain-detail-master.png](urban-flow-drivetrain-detail-master.png) |
 
 ## Side Profile Master
 
@@ -63,3 +63,10 @@ Preservar o PNG aprovado. As vistas seguintes devem utilizar a mesma bicicleta, 
 - Identificador Git: `9ec925cc16b659b022dd9757c38f59cc80a6a3bc`.
 - [Prompt e revisão](../../../../../docs/prompts/urban-flow-wheel-brake-detail-master.md).
 - Próximo asset: [Drivetrain Detail](../../../../../docs/prompts/urban-flow-drivetrain-detail-master.md), usando os sete PNGs oficiais.
+
+## Drivetrain Detail Master
+
+- Segunda versão aprovada, resolução original: 1774 × 887 px.
+- Identificador Git: `92c00574e8dfae2ea534f78e357207ec520b6895`.
+- [Prompt e revisão](../../../../../docs/prompts/urban-flow-drivetrain-detail-master.md).
+- Conjunto de oito Masters concluído. Próxima bicicleta: [E-Line Pulse](../../../../../docs/vehicle-bibles/e-line-pulse.md).

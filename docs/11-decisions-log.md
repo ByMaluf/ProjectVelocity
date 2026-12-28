@@ -227,3 +227,7 @@ O usuário aprovou a [Cockpit Detail Master](../assets/bikes/urban/flow/master/u
 ## Urban Flow — aprovação da Wheel / Brake Detail (2026-12-28)
 
 O usuário aprovou a [Wheel / Brake Detail Master](../assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png), com símbolo do aro aplicado diretamente do SVG original e preservação dos demais pixels. A projeção do rotor é ligeiramente maior que a proporção nominal; a aprovação é fotográfica. A Flow chega a 7/8 Masters, sem alterar a Vehicle Bible v1.0. Próxima e última imagem: [Drivetrain Detail](prompts/urban-flow-drivetrain-detail-master.md), usando os sete Masters oficiais.
+
+## Urban Flow — aprovação da Drivetrain Detail v02 (2026-12-28)
+
+O usuário aprovou a segunda [Drivetrain Detail Master](../assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png). Polia traseira mais distinguível, cubo compacto e correia com dentes menos exagerados. A foto não certifica montagem ou funcionamento. O PNG original foi preservado, completando os 8/8 Masters de Urban Flow. Próxima etapa: [Vehicle Bible 04 — E-Line Pulse](vehicle-bibles/e-line-pulse.md), proposta ainda não aprovada.

@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Drivetrain Detail Master
 
-**28/12/2026 · Candidata aguardando aprovação · 7/8 Masters aprovados**
+**28/12/2026 · APROVADO / OFICIAL · 8/8 Masters aprovados**
 
 ## Referências diretas
 
@@ -67,4 +67,4 @@ Belt: retain TWO taut straight, non-crossing, dark rubber runs following actual 
 
 - PNG original da edição generativa, `urban-flow-drivetrain-detail-candidate-v02.png` (1774 × 887 px), blob Git `92c00574e8dfae2ea534f78e357207ec520b6895`. Mantida a composição horizontal, posição geral do pedivela e pedal, acabamento prata e estúdio, com pequenas variações próprias da edição generativa; não se declara preservação pixel a pixel.
 - A polia traseira pequena apresenta agora face circular identificável e distinta do cubo, com a correia contornando a polia e dentes menos salientes. O cubo ficou mais compacto e os ramos preservam uma trajetória contínua visualmente plausível. A placa da gancheira conserva o desenho da referência, embora o ajuste mecânico não possa ser verificado pelo enquadramento. Permanecem discretos reflexos nos dentes; a avaliação é fotográfica e não certifica a geometria interna ou o engrenamento.
-- Não houve publicação de imagem no repositório. Candidata 02 aguardando aprovação do usuário; 7/8 Masters oficialmente aprovados.
+- Candidata 02 aprovada pelo usuário. PNG original publicado: [urban-flow-drivetrain-detail-master.png](../../assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png). 8/8 Masters concluídos.

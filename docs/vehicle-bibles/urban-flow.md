@@ -1,6 +1,6 @@
 # Vehicle Bible 03 — Velocity Urban Flow
 
-**v1.0 · Referência visual oficial · 28/12/2026 · 7/8 Masters aprovados**
+**v1.0 · Referência visual oficial · 28/12/2026 · 8/8 Masters aprovados**
 
 A direção escolhida combina Urban Minimalist e Urban Performance. A combinação foi aprovada pelo usuário com a cor, a ambientação, o desenho e o perfil lateral corrigido. As especificações nominais abaixo definem o produto para fins de catálogo, sujeitas às ressalvas de validação fotográfica registradas na seção 14.
 
@@ -70,7 +70,7 @@ O [Side Profile Master](../../assets/bikes/urban/flow/master/urban-flow-side-pro
 | [Frame Detail — aprovado](../../assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png) | Encontro rebaixado das escoras, acabamento e filete |
 | [Cockpit Detail — aprovado](../../assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png) | Manetes, comando direito, manoplas e entrada dos cabos |
 | [Wheel / Brake Detail — aprovado](../../assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png) | Disco dianteiro, pinça, sulcos e símbolo no aro |
-| Drivetrain Detail | Polias, correia, cubo, pedal e ajuste das gancheiras |
+| [Drivetrain Detail — aprovado](../../assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png) | Polias, correia, cubo, pedal e ajuste das gancheiras |
 
 ## 12. Fotografia
 
@@ -147,3 +147,12 @@ O usuário aprovou a candidata final em 28/12/2026. A geração partiu das seis 
 - Identificador Git: `9ec925cc16b659b022dd9757c38f59cc80a6a3bc`.
 - [Prompt e revisão](../prompts/urban-flow-wheel-brake-detail-master.md).
 - Próxima e última imagem: [Drivetrain Detail](../prompts/urban-flow-drivetrain-detail-master.md), com os sete Masters oficiais.
+
+## 21. Current Status — Drivetrain Detail Master
+
+O usuário aprovou a candidata v02 em 28/12/2026. Preservada sem edição adicional, com polia traseira distinguível, cubo compacto e correia dentada refinada. A aparência da gancheira e o detalhe oculto da transmissão não comprovam montagem real, contagem de marchas ou funcionamento. O recorte mantém a marca fora de quadro. 8/8 Masters oficiais concluídos.
+
+- **PNG oficial:** [urban-flow-drivetrain-detail-master.png](../../assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png).
+- Identificador Git: `92c00574e8dfae2ea534f78e357207ec520b6895`.
+- [Prompt e revisão](../prompts/urban-flow-drivetrain-detail-master.md).
+- Próxima etapa: [E-Line Pulse](e-line-pulse.md).
