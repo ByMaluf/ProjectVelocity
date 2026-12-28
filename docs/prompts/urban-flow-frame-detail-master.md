@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Frame Detail Master
 
-**28/12/2026 · Preparação do quinto Master · 4/8 Masters aprovados**
+**28/12/2026 · Candidata aguardando aprovação · 4/8 Masters aprovados**
 
 ## Referências diretas
 
@@ -36,3 +36,13 @@ Preserve the single short thin acid-lime stripe already on the side of the top t
 ## Publicação
 
 Somente após aprovação, publicar `assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png` e atualizar registro, Vehicle Bible, README, roadmap, changelog e decisões.
+
+## Revisão visual da candidata (28/12/2026)
+
+A geração com as quatro referências oficiais produziu um close que preserva o encontro rebaixado das escoras, a braçadeira, o tubo superior, o head tube e a seção oval do tubo inferior, com o acabamento prata acetinado coerente. A primeira imagem trouxe tipografia gerada, apesar da orientação de deixar superfícies limpas. Foi usada edição generativa dedicada a limpar o wordmark e FLOW mantendo o filete existente, com este prompt:
+
+Edit this existing photograph precisely. REMOVE ONLY the black VELOCITY wordmark lettering on the diagonal silver downtube and the small black FLOW lettering on the top tube. Completely erase all printed letters, leaving photorealistic clean blank satin warm silver metal on those two areas with the same original surface highlights, grain, silhouette and shading continuous through those regions. Preserve the short acid lime line near the seat tube exactly. Do not change anything else: identical framing, geometry, head tube, seat tube, seat stays, fork, rims, tires, belt, pulley, cables, lighting, material, texture, crop and background. Preserve the exact same photograph outside the two letter areas. There must be absolutely NO lettering, glyphs or logo left anywhere in the image; retain the green filete. The original exact official vector artwork will be placed on the blank surfaces afterward. Output the same image dimensions and composition.
+
+Na base sem inscrições, aplicaram-se os paths oficiais de `velocity-logo-bike-graphite.svg` em grafite, com alinhamento e escala ajustados ao tubo, e o nome FLOW em grafite conforme os Masters anteriores. A escala do wordmark permanece próxima da proporção física congelada; as válvulas e símbolos dos aros estão fora do enquadramento. A comparação RGB entre a base limpa e o PNG final constatou 9.325 pixels diferentes (0,593%), todos nas duas regiões de inscrição, sem alterações em outros pixels durante a aplicação vetorial. A etapa generativa anterior preservou a aparência, não garante identidade pixel a pixel.
+
+A vista não comprova a fabricação ou dimensões dos tubos; o recorte exclui parte da transmissão deliberadamente. **Candidata:** `urban-flow-frame-detail-candidate.png`, 1536 × 1024 px, blob Git local `6f5c53e3c9629e81d6b0981b635fc045cfb714fc`. Aguardar aprovação antes de publicar a imagem no diretório oficial.
