@@ -2,6 +2,10 @@
 
 ## 2026-12-28
 
+- **Velocity Urban Flow — Front View Master aprovada (4/8).**
+- [PNG oficial](assets/bikes/urban/flow/master/urban-flow-front-view-master.png) da segunda versão, 1448 × 1086 px, publicado sem alterações após a aprovação. Blob Git: `a0a0368e5bbb405cd20fb09413b9a87b2f14c051`. Pedais revisados por edição generativa; oclusão do pedivela e pequenas diferenças de pixels fora da região revisada registradas no [prompt](docs/prompts/urban-flow-front-view-master.md).
+- Próxima imagem: Frame Detail Master, documentada antes da geração com quatro referências oficiais.
+
 - **Velocity Urban Flow — Rear 3/4 Master aprovado (3/8).**
 - [PNG oficial](assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png) publicado sem alterações, 1536 × 1024 px. Blob Git: `f14b8d67bc81b27acfcf9264e1befe46b99a2e0d`. Aplicação de marca e ressalva de perspectiva registradas no [prompt da Rear 3/4](docs/prompts/urban-flow-rear-3-4-master.md).
 - Próxima vista: Front View Master, documentada antes da geração com três referências oficiais.

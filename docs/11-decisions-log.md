@@ -208,3 +208,8 @@ O usuário aprovou a [Front 3/4 Master](../assets/bikes/urban/flow/master/urban-
 ## Urban Flow — aprovação da Rear 3/4 (2026-12-28)
 
 O usuário aprovou a [Rear 3/4 Master](../assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png), com o PNG original preservado e grafismos dos SVGs oficiais. A perspectiva mais acentuada e a oclusão parcial do pedivela foram aceitas como características fotográficas da vista, sem modificar a especificação física. Agora são 3/8 Masters aprovados. A próxima vista será a [Front View](prompts/urban-flow-front-view-master.md), usando os três Masters aprovados e mantendo a marca nas superfícies laterais, mesmo quando ocultas.
+
+
+## Urban Flow — aprovação da Front View (2026-12-28)
+
+O usuário aprovou a segunda [Front View Master](../assets/bikes/urban/flow/master/urban-flow-front-view-master.png), com edição generativa dos pedais e sem grafismos deslocados para a frontal. A oclusão do pedivela e a pequena variação de pixels da edição estão registradas no prompt. Agora são 4/8 Masters. Próxima imagem: [Frame Detail](prompts/urban-flow-frame-detail-master.md), com as quatro vistas oficiais e aplicação de marca vetorial conforme a Vehicle Bible v1.0.

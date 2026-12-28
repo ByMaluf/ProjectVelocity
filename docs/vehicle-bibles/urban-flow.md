@@ -1,6 +1,6 @@
 # Vehicle Bible 03 — Velocity Urban Flow
 
-**v1.0 · Referência visual oficial · 28/12/2026 · 3/8 Masters aprovados**
+**v1.0 · Referência visual oficial · 28/12/2026 · 4/8 Masters aprovados**
 
 A direção escolhida combina Urban Minimalist e Urban Performance. A combinação foi aprovada pelo usuário com a cor, a ambientação, o desenho e o perfil lateral corrigido. As especificações nominais abaixo definem o produto para fins de catálogo, sujeitas às ressalvas de validação fotográfica registradas na seção 14.
 
@@ -66,7 +66,7 @@ O [Side Profile Master](../../assets/bikes/urban/flow/master/urban-flow-side-pro
 | [Side Profile — aprovado](../../assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) | Silhueta, posição de uso, correia completa e marca |
 | [Front 3/4 — aprovado](../../assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png) | Lâminas do garfo, seção dos tubos e profundidade do cockpit |
 | [Rear 3/4 — aprovado](../../assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png) | Cubo, passagem da correia, junção da escora e largura do selim |
-| Front View | Recuo das manoplas, simetria do garfo e largura do pneu |
+| [Front View — aprovado](../../assets/bikes/urban/flow/master/urban-flow-front-view-master.png) | Recuo das manoplas, simetria do garfo e largura do pneu |
 | Frame Detail | Encontro rebaixado das escoras, acabamento e filete |
 | Cockpit Detail | Manetes, comando direito, manoplas e entrada dos cabos |
 | Wheel / Brake Detail | Disco dianteiro, pinça, sulcos e símbolo no aro |
@@ -110,6 +110,16 @@ O usuário aprovou a vista traseira em 28/12/2026. A geração utilizou os dois 
 - **PNG oficial:** [urban-flow-rear-3-4-master.png](../../assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png).
 - Identificador Git: `f14b8d67bc81b27acfcf9264e1befe46b99a2e0d`.
 - [Prompt e revisão](../prompts/urban-flow-rear-3-4-master.md).
-- Próxima vista: [Front View Master](../prompts/urban-flow-front-view-master.md), baseada nos três PNGs aprovados.
+- A Front View complementa a leitura frontal.
+
+## 17. Current Status — Front View Master
+
+O usuário aprovou a segunda versão em 28/12/2026. A geração frontal utilizou os três PNGs anteriores, seguida de edição generativa para reduzir a exposição de braços de pedivela que pareciam conectados ao eixo dianteiro. A segunda imagem mantém a aparência global da primeira, com pequenas diferenças de pixels fora da região dos pedais. O pedivela está oculto em parte e sua conexão não pode ser validada dimensionalmente. Os grafismos laterais não são visíveis no enquadramento frontal. A Vehicle Bible v1.0 permanece inalterada.
+
+- **PNG oficial:** [urban-flow-front-view-master.png](../../assets/bikes/urban/flow/master/urban-flow-front-view-master.png).
+- Identificador Git: `a0a0368e5bbb405cd20fb09413b9a87b2f14c051`.
+- [Prompt e revisão](../prompts/urban-flow-front-view-master.md).
+- Próxima imagem: [Frame Detail Master](../prompts/urban-flow-frame-detail-master.md), com os quatro Masters oficiais de referência.
+
 
 

@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Front View Master
 
-**28/12/2026 · Candidata aguardando aprovação · 3/8 Masters aprovados**
+**28/12/2026 · Aprovada e publicada · 4/8 Masters aprovados**
 
 ## Referências diretas
 
@@ -47,4 +47,4 @@ Edit IMAGE 1 only, the straight-on Urban Flow front photograph. Images 2 and 3 a
 
 A segunda candidata reduz a exposição dos braços do pedivela na imagem, com os pedais em alturas diferentes atrás do plano do garfo e eixo dianteiro visualmente separado. A aparência do restante da foto se mantém, embora a edição generativa não seja pixel a pixel idêntica: a comparação RGB encontrou diferenças pequenas também fora da região dos pedais. A oclusão frontal impede comprovar a conexão mecânica exata do eixo do pedivela. A marca e filete laterais permanecem naturalmente ocultos, conforme a Vehicle Bible; não há aplicação frontal de logotipo.
 
-**Candidata:** `urban-flow-front-view-candidate.png`, 1448 × 1086 px, blob Git local `a0a0368e5bbb405cd20fb09413b9a87b2f14c051`. Segunda geração. Ainda não publicar como Master oficial até aprovação do proprietário.
+**Candidata:** `urban-flow-front-view-candidate.png`, 1448 × 1086 px, blob Git local `a0a0368e5bbb405cd20fb09413b9a87b2f14c051`. Segunda geração. Segunda versão aprovada pelo proprietário e publicada sem alterações: [PNG oficial](../../assets/bikes/urban/flow/master/urban-flow-front-view-master.png).

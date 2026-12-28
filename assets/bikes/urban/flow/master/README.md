@@ -1,13 +1,13 @@
 # Velocity Urban Flow — Master Assets
 
-**3/8 Masters aprovados e registrados em 28/12/2026.**
+**4/8 Masters aprovados e registrados em 28/12/2026.**
 
 | Ordem | Vista | Estado | Arquivo |
 | --- | --- | --- | --- |
 | 1 | Side Profile | Aprovado | [urban-flow-side-profile-master.png](urban-flow-side-profile-master.png) |
 | 2 | Front 3/4 | Aprovado | [urban-flow-front-3-4-master.png](urban-flow-front-3-4-master.png) |
 | 3 | Rear 3/4 | Aprovado | [urban-flow-rear-3-4-master.png](urban-flow-rear-3-4-master.png) |
-| 4 | Front View | Pendente | — |
+| 4 | Front View | Aprovado | [urban-flow-front-view-master.png](urban-flow-front-view-master.png) |
 | 5 | Frame Detail | Pendente | — |
 | 6 | Cockpit Detail | Pendente | — |
 | 7 | Wheel / Brake Detail | Pendente | — |
@@ -35,3 +35,10 @@ Preservar o PNG aprovado. As vistas seguintes devem utilizar a mesma bicicleta, 
 - Identificador Git: `f14b8d67bc81b27acfcf9264e1befe46b99a2e0d`.
 - [Prompt e revisão](../../../../../docs/prompts/urban-flow-rear-3-4-master.md).
 - Próxima vista: [Front View](../../../../../docs/prompts/urban-flow-front-view-master.md), baseada nos três PNGs oficiais.
+
+## Front View Master
+
+- Resolução original: 1448 × 1086 px, segunda versão aprovada.
+- Identificador Git: `a0a0368e5bbb405cd20fb09413b9a87b2f14c051`.
+- [Prompt e revisão](../../../../../docs/prompts/urban-flow-front-view-master.md).
+- Próximo asset: [Frame Detail](../../../../../docs/prompts/urban-flow-frame-detail-master.md), com os quatro PNGs oficiais.
