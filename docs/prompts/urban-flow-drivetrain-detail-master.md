@@ -1,6 +1,6 @@
 # Velocity Urban Flow — Drivetrain Detail Master
 
-**28/12/2026 · Preparação do oitavo Master · 7/8 Masters aprovados**
+**28/12/2026 · Candidata aguardando aprovação · 7/8 Masters aprovados**
 
 ## Referências diretas
 
@@ -43,3 +43,10 @@ Match dark graphite architectural studio: soft broad upper-left key, restrained 
 ## Publicação
 
 Somente após aprovação publicar `assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png`, conferir o blob original e atualizar o registro, Vehicle Bible, README, roadmap, changelog e decisões. Após completar os oito Masters, preparar a Vehicle Bible 04 — E-Line Pulse.
+
+## Revisão da candidata (28/12/2026)
+
+- As sete referências foram confirmadas byte a byte pelos identificadores Git e utilizadas nas três vistas individuais e duas pranchas previstas. O resultado é um único close horizontal de 1774 × 887 px, sem nova edição. Candidata `urban-flow-drivetrain-detail-candidate.png`, blob Git `5d935e00e42fc72751288ee60107545571c7f524`.
+- Preserva a identidade de transmissão contínua por correia, polia preta de cinco braços, cubo traseiro cilíndrico, gancheira deslizante prata, escoras, pedal de plataforma e acabamento. A câmera é quase de perfil; o nome do quadro e o símbolo do aro ficam fora do recorte, portanto não foi aplicada nenhuma marca.
+- Dentes da correia aparecem ligeiramente mais pronunciados do que no perfil lateral, e a polia traseira fica parcialmente oculta atrás do cubo e da gancheira. A imagem é coerente como fotografia de catálogo, mas não permite comprovar precisamente o engrenamento, a abertura da escora, o número de marchas internas ou a montagem funcional. A Vehicle Bible v1.0 permanece inalterada.
+- Candidata preservada para avaliação, ainda não publicada como Master.
