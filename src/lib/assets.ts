@@ -41,6 +41,7 @@ import homeAeroCutout from "@assets/campaigns/home/web/home-aero-cutout.webp";
 import homeAeroStage from "@assets/campaigns/home/web/home-aero-stage.webp";
 import trailAction from "@assets/campaigns/home/web/trail-action.webp";
 import trailLandscape from "@assets/campaigns/home/web/trail-landscape.webp";
+import trailRiftFpvPoster from "@assets/campaigns/home/web/trail-rift-fpv-poster.webp";
 
 /**
  * Typed map over docs/asset-manifest.json. Imports are literal so Next reads the
@@ -128,4 +129,21 @@ export function getCampaign(id: CampaignId): AssetImage {
   const entry = manifest.complementaryAssets.find((asset) => asset.id === id);
   if (!entry) throw new Error(`Unknown campaign asset "${id}"`);
   return { id, src: COMPLEMENTARY[id], alt: entry.alt };
+}
+
+export interface AssetFilm {
+  id: string;
+  /** Public address of the file. */
+  src: string;
+  /** First frame of the film, so one can take the place of the other. */
+  poster: StaticImageData;
+  alt: string;
+}
+
+const POSTERS = { "trail-rift-fpv": trailRiftFpvPoster } as const;
+
+export function getFilm(id: keyof typeof POSTERS): AssetFilm {
+  const entry = manifest.films.find((film) => film.id === id);
+  if (!entry) throw new Error(`Unknown film "${id}"`);
+  return { id, src: entry.url, poster: POSTERS[id], alt: entry.alt };
 }

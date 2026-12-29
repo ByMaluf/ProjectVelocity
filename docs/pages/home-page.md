@@ -30,6 +30,8 @@ Seção escura com texto e fotos técnicas grandes. Usar somente quatro Masters:
 ### 5. Beyond the Road — Trail Rift
 Campanha editorial full bleed em duas composições: landscape amplo (primeiro frame) e foto de ação como complemento editorial se útil, não obrigatória em mobile; usar master fallback se indisponível. Headline, descrição curta e CTA Explore the Rift em área negativa/overlay, gradiente de leitura; visual de contraste mineral com luz natural. Efeito de parallax/expansão moderada apenas a partir de viewport desktop, sem crop inseguro. Não adicionar nova paleta de marca. Links /bikes/trail-rift e, opcionalmente, story /stories/beyond-the-road.
 
+**Atualização de 29/12/2026:** o primeiro frame passou a ser o filme oficial da Trail Rift, com o primeiro quadro como foto de espera e de falha. O filme não é pré-requisito: sem ele a seção continua completa. O parallax ficou só no título. Comportamento nas [Motion Guidelines](../motion-guidelines.md#filme-da-campanha), motivos no [Decisions Log](../11-decisions-log.md).
+
 ### 6. Manifesto / Stories
 Seção gráfica escura de contenção, grande frase Barlow Condensed e texto Inter; uma faixa editorial com dois artigos reais (Vector: engineering; Rift: terrain) usando os assets já presentes. Evitar grade genérica ou segunda listagem dos quatro produtos. Link /stories e /about. A tipografia pode revelar palavras/linhas em scroll sem esconder sem JS. 
 ### 7. Newsletter (demo) e Footer

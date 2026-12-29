@@ -2,6 +2,7 @@
 
 ## 2026-12-29
 
+- **Filme da Trail Rift em "Beyond the road.".** A paisagem estática da campanha deu lugar ao vídeo oficial de 15 s. O quadro ainda abre pela diagonal, da noite para o dia, e o filme já está em movimento quando a luz chega. Ele só é baixado quando a seção se aproxima, toca enquanto está na tela e recomeça por uma passagem suave, na inclinação do logo. Há um botão de Play/Pause. Com movimento reduzido, economia de dados ou falha no vídeo, a seção mostra o primeiro quadro como foto. A foto complementar ganhou corte vertical, porque repetia a cena que abre o filme.
 - **Header opaco durante a rolagem.** O conteúdo da página aparecia por trás da logo e dos controles. O fundo sólido deixou de ter transparência e, na troca de página, o header só clareia depois que a página nova cobre a anterior. A transparência sobre o hero e a transição de cor foram mantidas.
 - **Modelos inativos mais legíveis no seletor da Home.** O contraste dos nomes passou de 3,16:1 para 4,63:1 com o novo token `--color-idle`. Hover, foco e modelo escolhido continuam distintos.
 - **Correção: movimento reduzido ainda deixava animações.** O menu de bicicletas, o texto do seletor, as etapas do Bike Finder e o fundo dos diálogos continuavam animando. Agora trocam de estado na hora.

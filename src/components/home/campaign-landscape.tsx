@@ -1,57 +1,97 @@
 "use client";
 
+import { Pause, Play } from "lucide-react";
 import { m, useScroll, useTransform } from "motion/react";
 import Image from "next/image";
 import { useRef } from "react";
-import type { AssetImage } from "@/lib/assets";
+import { Reveal } from "@/components/motion/reveal";
+import { IconButton } from "@/components/ui/icon-button";
+import type { AssetFilm } from "@/lib/assets";
+import { cn } from "@/lib/cn";
 import { RICH_MOTION, useMediaQuery } from "@/lib/use-media-query";
+import styles from "./campaign-landscape.module.css";
+import { useFilm } from "./use-film";
 
 const LINES = ["Beyond", "the road."];
 
+/** Scroll range in which the frame opens, from the first sight of the section to just before it fills the screen. */
+const OPENING = [0.06, 0.46];
+
+/** The same crop for the poster, the film and its last frame: the bike stays whole in 4:3, the helmet in ultrawide. */
+const MEDIA = "absolute inset-0 size-full object-cover object-[56%_20%]";
+
 /**
- * Full-bleed landscape. It enters in the slanted frame the engineering story ended with, and the
- * frame opens to the edges while the light goes from studio to daylight. Then it drifts slower
- * than the page.
+ * Full-bleed film. It enters in the slanted frame the engineering story ended with, and the
+ * frame opens to the edges while the light goes from studio to daylight. The scroll only drives
+ * that opening and the title: the film runs at its own pace, and its camera is the only one moving.
  */
-export function CampaignLandscape({ image, titleId }: { image: AssetImage; titleId: string }) {
+export function CampaignLandscape({ film, titleId }: { film: AssetFilm; titleId: string }) {
   const ref = useRef<HTMLDivElement>(null);
+  const stage = useRef<HTMLDivElement>(null);
+  const { video, cover, playing, ready, failed, toggle } = useFilm(film.src, stage);
   const rich = useMediaQuery(RICH_MOTION);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
 
-  const y = useTransform(scrollYProgress, [0, 1], ["-5%", "5%"]);
-  const clipPath = useTransform(
-    scrollYProgress,
-    [0.06, 0.46],
-    ["polygon(47% 0%, 100% 0%, 100% 100%, 33% 100%)", "polygon(0% 0%, 100% 0%, 100% 100%, -14% 100%)"],
-  );
-  const edgeX = useTransform(scrollYProgress, [0.06, 0.46], ["33%", "-14%"]);
+  const top = useTransform(scrollYProgress, OPENING, [47, 0]);
+  const bottom = useTransform(scrollYProgress, OPENING, [33, -14]);
+  // Once open there is no clip at all: cutting a film on every frame has a cost.
+  const clipPath = useTransform(() => (top.get() > 0 ? `polygon(${top.get()}% 0%, 100% 0%, 100% 100%, ${bottom.get()}% 100%)` : "none"));
+  const edgeX = useTransform(bottom, (value) => `${value}%`);
   const night = useTransform(scrollYProgress, [0.06, 0.42], [0.82, 0]);
-  const titleY = useTransform(scrollYProgress, [0.2, 0.8], ["22%", "-22%"]);
+  const titleY = useTransform(scrollYProgress, [0.2, 0.8], ["18%", "-18%"]);
   const firstX = useTransform(scrollYProgress, [0.12, 0.5], ["9%", "0%"]);
   const secondX = useTransform(scrollYProgress, [0.12, 0.5], ["24%", "0%"]);
 
   return (
-    <div ref={ref} className="relative flex flex-col lg:block lg:h-[max(46rem,56vw)] lg:max-h-[115svh]">
-      <div className="relative order-2 lg:absolute lg:inset-0 lg:overflow-hidden lg:bg-graphite">
-        <m.div className="relative aspect-[4/3] overflow-hidden sm:aspect-[16/9] lg:absolute lg:inset-0 lg:aspect-auto" style={rich ? { clipPath } : undefined}>
-          <m.div className="absolute inset-0 lg:-inset-y-[6%]" style={rich ? { y } : undefined}>
-            <Image src={image.src} alt={image.alt} fill quality={82} placeholder="blur" sizes="(min-width: 64rem) 110vw, 150vw" className="object-cover object-[96%_50%] lg:object-[100%_40%]" />
+    <div ref={ref} className="relative flex flex-col lg:block">
+      <div ref={stage} className="relative order-2 aspect-[4/3] overflow-clip sm:aspect-video lg:aspect-auto lg:h-[56.25vw] lg:max-h-[125svh] lg:bg-graphite">
+        <Reveal variant="wipe" when="(max-width: 63.99rem)" className="absolute inset-0">
+          <m.div className="absolute inset-0" style={rich ? { clipPath } : undefined}>
+            <Image src={film.poster} alt={film.alt} fill quality={90} placeholder="blur" sizes="(min-width: 40rem) 100vw, 134vw" className={MEDIA} />
+            {!failed && (
+              <>
+                <video
+                  ref={video}
+                  aria-hidden
+                  muted
+                  playsInline
+                  disablePictureInPicture
+                  disableRemotePlayback
+                  preload="none"
+                  className={cn(MEDIA, "transition-opacity duration-300", !ready && "opacity-0")}
+                />
+                <canvas ref={cover} aria-hidden width={0} height={0} className={cn(MEDIA, styles.cover)} />
+              </>
+            )}
+            {rich && <m.div aria-hidden className="absolute inset-0 bg-graphite" style={{ opacity: night }} />}
+            <div className={styles.shade} />
           </m.div>
-          {rich && <m.div aria-hidden className="absolute inset-0 bg-graphite" style={{ opacity: night }} />}
-          <div className="absolute inset-0 hidden bg-linear-to-r from-black/70 to-transparent to-55% lg:block" />
-        </m.div>
+        </Reveal>
         {rich && (
-          <m.div aria-hidden className="absolute inset-0" style={{ x: edgeX }}>
+          <m.div aria-hidden className="pointer-events-none absolute inset-0" style={{ x: edgeX }}>
             {/* From (14%, top) to (0%, bottom): the same slope as the clip above. */}
             <svg className="h-full w-[14%] overflow-visible" viewBox="0 0 100 100" preserveAspectRatio="none">
               <path d="M100 0 L0 100" fill="none" stroke="var(--color-lime)" strokeWidth="3" vectorEffect="non-scaling-stroke" />
             </svg>
           </m.div>
         )}
-        <div className="absolute -inset-px bg-linear-to-t from-black from-2% to-transparent to-32%" />
+        <div className={styles.ground} />
+        {/* Beside the bike in every shot. Where the film is taller than the window, it stays in sight. */}
+        {!failed && (
+          <div data-js-only className="pointer-events-none absolute inset-y-0 right-(--gutter) z-10 flex flex-col pt-4 lg:justify-end lg:pt-0 lg:pb-[5vw]">
+            <IconButton
+              aria-label={playing ? "Pause film" : "Play film"}
+              onClick={toggle}
+              className="pointer-events-auto bg-black/55 hoverable:hover:bg-black/80 lg:sticky lg:bottom-6"
+            >
+              {playing ? <Pause aria-hidden className="size-5 fill-current" /> : <Play aria-hidden className="size-5 fill-current" />}
+            </IconButton>
+          </div>
+        )}
       </div>
-      <m.div className="order-1 px-(--gutter) pt-(--section) pb-8 lg:absolute lg:top-[14%] lg:left-0 lg:p-0 lg:pl-(--gutter)" style={rich ? { y: titleY } : undefined}>
-        <h2 id={titleId} className="display text-[clamp(4.5rem,2rem+11vw,14rem)] leading-[0.8]">
+      <m.div className={cn(styles.title, "order-1 px-(--gutter) pt-(--section) pb-8 lg:pointer-events-none lg:absolute lg:top-[14%] lg:left-0 lg:p-0 lg:pl-(--gutter)")} style={rich ? { y: titleY } : undefined}>
+        {/* On wide screens the size keeps the title clear of the rider in every shot. */}
+        <h2 id={titleId} className="display text-[clamp(4.5rem,2rem+11vw,9rem)] leading-[0.8] lg:text-[calc(0.5rem+8.7vw)]">
           {LINES.map((line, index) => (
             <m.span key={line} className="block" style={rich ? { x: index === 0 ? firstX : secondX } : undefined}>
               {line}{" "}

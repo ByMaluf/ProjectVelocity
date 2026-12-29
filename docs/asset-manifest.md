@@ -17,6 +17,15 @@
 | trail-landscape | [WebP](../assets/campaigns/home/web/trail-landscape.webp) · [PNG original](../assets/campaigns/home/source/trail-landscape.png) | 1672×941 | 201,492 | assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png |
 | trail-action | [WebP](../assets/campaigns/home/web/trail-action.webp) · [PNG original](../assets/campaigns/home/source/trail-action.png) | 1672×941 | 268,948 | assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png |
 
+### Filme
+
+| ID | Arquivo | Formato | Bytes | Uso e fallback |
+| --- | --- | --- | ---: | --- |
+| trail-rift-fpv | [MP4](../public/videos/campaigns/home/trail-rift-fpv.mp4) | 1920×1080 · 24 fps · 15 s · H.264 · sem áudio | 9,176,308 | Home, "Beyond the road."; fallback no pôster |
+| trail-rift-fpv (pôster) | [WebP](../assets/campaigns/home/web/trail-rift-fpv-poster.webp) | 1920×1080 | 160,812 | primeiro quadro do MP4, sem edição |
+
+Se o MP4 mudar, extraia o pôster de novo: a troca entre os dois só é invisível porque são o mesmo quadro. Um teste compara os dois arquivos com o manifesto.
+
 O palco não contém bicicleta nem lettering, a Aero é composta em camada transparente com sombra CSS. O recorte é uma edição generativa visualmente próxima, com canais alpha reais e proporção preservada, mas não pixel-idêntica ao Master (não utilizar como referência técnica ou substituir a marca). Ampliar e validar recorte e logo no browser; se necessário, usar Front 3/4 Master intacto na Home. As duas fotos da Rift são editoriais: não usar como galeria de specs, não inferir geometria/funcionamento, marcas podem estar não legíveis. Não há aprovação individual dessas candidatas pelo usuário; foram preparadas para avaliação na implementação, conforme autorização de seguir com tudo. Revisão e prompts em [home-asset-production](photography/home-asset-production.md).
 
 ## Masters por modelo

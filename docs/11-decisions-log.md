@@ -302,3 +302,15 @@ A [Home](pages/home-page.md) refina a antiga arquitetura conceitual; [Motion](mo
 - **Header espera a troca de página para clarear.** A página nova começa no topo, então ele ficava transparente com a anterior ainda embaixo. O atraso é de CSS, vale só com uma transição de página ativa e usa o tempo do corte.
 - **Movimento reduzido sem exceção.** Um fade curto costuma ser aceito nesse modo, mas a regra do projeto é página parada. O `MotionProvider` desliga todas as animações do Motion, e não apenas os deslocamentos.
 - **O teste registra o percurso, não o instante.** A cada navegação o React cria dois registros de duração zero (`::view-transition` e o grupo `root`) para esconder a imagem da raiz. Eles duram até a transição terminar e às vezes eram contados como animação. O teste agora ignora o que não tem duração e anota, a cada quadro, tudo o que tem.
+
+## Filme da campanha na Home (2026-12-29)
+
+O vídeo da Trail Rift foi fornecido e pedido para a Home. Isso substitui, só nesta seção, a orientação de não usar vídeo por padrão.
+
+- **Quadro inteiro, sem parar na tela.** Segurar o filme com `position: sticky`, como no hero, cortaria até um quarto da altura em notebooks comuns, e a bicicleta ocupa quase toda ela. O quadro segue em 16:9 e a página rola por ele. No celular, o corte é 4:3: o ciclista fica entre 24% e 87% da largura durante o filme, então a bicicleta aparece inteira em todas as cenas.
+- **Título menor no desktop.** De 190 para 133 px em uma tela de 1440. No tamanho anterior ele cobria as costas do ciclista nas cenas de perfil.
+- **Sombra só onde há texto.** O escurecimento lateral caiu de 70% para 44%, e uma sombra acompanha o título. O contraste, medido na tela a cada meio segundo do filme, nunca fica abaixo de 3,29:1. O mínimo para texto grande é 3:1.
+- **Foto complementar em corte vertical.** A `trail-action` mostra a mesma cena do primeiro quadro do filme, e as duas ficavam repetidas em sequência. O arquivo é o mesmo; mudou o enquadramento.
+- **Recomeço com um só vídeo.** Dois vídeos alternados poderiam baixar o arquivo duas vezes. Um `canvas` guarda o último quadro durante a passagem.
+- **Esperar em vez de engasgar.** O filme pede cerca de 5 Mbit/s. Abaixo disso ele começava e engasgava; agora a foto fica até haver vídeo suficiente.
+- **`trail-landscape` continua em uso** na capa da história "Beyond the road".
