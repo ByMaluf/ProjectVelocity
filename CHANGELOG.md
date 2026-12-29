@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- **E-Line Pulse — Cockpit Detail Master aprovado (6/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-cockpit-detail-master.png) 1672 × 941, blob `a8260a0dad038cf88a27544ae9cb2dbc0dbbc648`, preservado sem alterações. Uma geração e aplicação de PULSE, conforme [prompt e revisão](docs/prompts/e-line-pulse-cockpit-detail-master.md). Próximo: [Wheel / Brake Detail](docs/prompts/e-line-pulse-wheel-brake-detail-master.md), documentado antes da geração com seis Masters oficiais.
+
 - **E-Line Pulse — Frame / Motor & Battery Detail Master aprovado (5/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-frame-motor-battery-detail-master.png) 1536 × 1024, blob `82ab0c3cb169ccc621d7c033989a1c289ace648b`, preservado sem alterações. Uma geração e aplicação vetorial, conforme [prompt e revisão](docs/prompts/e-line-pulse-frame-motor-battery-detail-master.md). Próximo: [Cockpit Detail](docs/prompts/e-line-pulse-cockpit-detail-master.md), documentado antes da geração com cinco Masters oficiais.
 
 - **E-Line Pulse — Front View Master v03 aprovado (4/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-front-view-master.png) 1448 × 1086, blob `d8409c01147f96a36afdca0f6750de37538d3448`, preservado sem alterações. O [prompt e revisão](docs/prompts/e-line-pulse-front-view-master.md) registram rotação das pedivelas e ressalva de projeção lateral. Próximo asset: [Frame / Motor & Battery Detail](docs/prompts/e-line-pulse-frame-motor-battery-detail-master.md) documentado antes da geração com os quatro Masters oficiais.

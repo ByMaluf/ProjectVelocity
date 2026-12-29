@@ -1,6 +1,6 @@
 # Vehicle Bible 04 — Velocity E-Line Pulse
 
-**v1.0 · Referência visual oficial · 28/12/2026 · 5/8 Masters aprovados**
+**v1.0 · Referência visual oficial · 28/12/2026 · 6/8 Masters aprovados**
 
 ## 1. Identidade
 Velocity E-Line Pulse, bicicleta elétrica premium de pedal assistido para deslocamentos urbanos longos e trajetos de pavimento irregular. Combina mobilidade, autonomia e tecnologia integrada; não é uma Flow motorizada nem uma Rift com bateria. A ficha abaixo é a referência visual aprovada de um catálogo fictício; números são especificações nominais, não resultados de ensaio.
@@ -84,4 +84,10 @@ A proposta física foi refinada segundo o comentário do usuário sobre as solda
 
 - [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-frame-motor-battery-detail-master.png), 1536 × 1024, blob `82ab0c3cb169ccc621d7c033989a1c289ace648b`.
 - Aprovado sem alterações; motor central, bateria integrada, junções suaves e wordmark oficial. [Prompt e revisão](../prompts/e-line-pulse-frame-motor-battery-detail-master.md).
-- Próximo: [Cockpit Detail](../prompts/e-line-pulse-cockpit-detail-master.md), com cinco Masters oficiais.
+- [Cockpit Detail](../prompts/e-line-pulse-cockpit-detail-master.md) aprovado.
+
+## 21. Cockpit Detail oficial
+
+- [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-cockpit-detail-master.png), 1672 × 941, blob `a8260a0dad038cf88a27544ae9cb2dbc0dbbc648`.
+- Aprovado sem alterações; display desligado, manoplas, manetes e comandos, inscrição PULSE. [Prompt e revisão](../prompts/e-line-pulse-cockpit-detail-master.md).
+- Próximo: [Wheel / Brake Detail](../prompts/e-line-pulse-wheel-brake-detail-master.md), com seis Masters oficiais.
