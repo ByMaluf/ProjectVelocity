@@ -1,5 +1,7 @@
 # 08 — Asset Strategy
 
+> **Atualização 29/12/2026:** os 32 Masters oficiais foram concluídos e congelados. [Photography Bible global](photography/photography-bible.md), [registro de assets](asset-manifest.md) e quatro complementares Aero/Rift estão prontos para avaliação no site. Produzir outros assets somente quando a implementação demonstrar uma necessidade; não bloquear por vídeo/3D. O PNG Master permanece fonte oficial.
+
 ## Objetivo
 
 Garantir alta consistência visual entre todos os assets de uma mesma bicicleta sem transformar modelos diferentes em variações cosméticas do mesmo produto.

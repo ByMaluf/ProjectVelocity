@@ -26,3 +26,21 @@ Create ONE wide 16:9 cinematic advertising landscape photograph for the fictitio
 ### trail-action
 
 Make ONE premium cinematic outdoor action editorial photograph, wide 16:9, using the same approved Velocity Trail Rift from reference. A single adult trail cyclist in subdued graphite clothing, gloves and proper helmet, riding a technically plausible rocky singletrack in a dark pine/mountain landscape in muted late-afternoon neutral light. Dynamic low side three-quarter camera, bike and rider in the RIGHT or center-right with breathing room, natural poised trail riding posture standing over two flat pedals, both hands on handlebar, safe wheels tracking the terrain, not airborne. Reference bike is matte Obsidian Carbon low full-suspension 29er, horizontal air shock/linkage, robust single crown fork, knobby black tires, compact wide-range 1x drivetrain, wide straight/riser handlebar, small two lime fracture slashes near head tube as in reference. Must not become road, downhill dual-crown or e-bike. Maintain believable frame/wheels/rider, no duplicated limbs or mechanical components. Keep whole rider+bike within frame and readable, subtle natural background motion blur only, rider and bike sharp, real tire contact. Brand marks on distant moving bicycle are subtle/nonlegible, no generated lettering, no external logos, no bib numbers. Natural severe rock/graphite/green palette, slight warm highlights, no absurd effects, no smoke or neon, no text. This is an editorial feeling shot, not a technical close-up.
+
+
+## Revisão e publicação (29/12/2026)
+
+Uma geração ou edição por saída; os cinco Masters de referência foram materializados/conferidos por seus blobs (o recorte usou Aero Front 3/4; Rift usou as vistas documentadas). Nenhuma geração adicional, conforme objetivo de evitar atrasos. 
+- Stage: foto sem lettering/objeto, plano de piso, luz à direita e área negativa à esquerda. Adequado à composição de hero; foto e camada do produto devem ser posicionadas e receber sombra coerente via CSS.
+- Cutout: transparência RGBA real, dimensões iguais à Front 3/4, máscara preserva silhueta, quadros e espaços entre raios, marcas visíveis semelhantes ao Master. Comparação de pixels opacos mostra diferenças de RGB do processamento generativo (não é recorte matematicamente idêntico). Não substituir o Master; usar como candidata editorial para testar no Hero. Se o resultado ampliado ou a marca falhar, fallback Front 3/4 original; sem outra rodada de geração.
+- Landscape: leitura de Rift full-suspension em distância, terreno/iluminação natural, área de texto à esquerda. Action: atleta de capacete e postura coerente, bike full-suspension e ambiente de trail; não é fonte de validação mecânica, marcas/peças parcialmente ocultas. Usar como campanha/story, não imagem técnica.
+- WebP derivados com redução de peso, dimensões preservadas, transparência conferida no cutout; PNGs originais da geração preservados. Candidatas de implementação, avaliação individual pelo usuário adiada explicitamente para a UI; nenhuma promoção a Master.
+
+| Asset | Origem e dimensões | WebP | Blob origem | Blob WebP |
+| --- | --- | --- | --- | --- |
+| home-aero-stage | [PNG](../../assets/campaigns/home/source/home-aero-stage.png) · 1672×941 | [WebP](../../assets/campaigns/home/web/home-aero-stage.webp) · 74862 B | `67f34bbc249b74ac873a3eee7626b89d7aa38f70` | `aef3de80104f16db2999a5d796671ab390521f3d` |
+| home-aero-cutout | [PNG](../../assets/campaigns/home/source/home-aero-cutout.png) · 1448×1086 | [WebP](../../assets/campaigns/home/web/home-aero-cutout.webp) · 349726 B | `abb36417503e5818ee0924e4ce2f61802a4efa63` | `02802500f976b5bb247a318a3679af212890f2a3` |
+| trail-landscape | [PNG](../../assets/campaigns/home/source/trail-landscape.png) · 1672×941 | [WebP](../../assets/campaigns/home/web/trail-landscape.webp) · 201492 B | `3329c5f039eabc448c56d3ef0c76db955a7de0bb` | `0fa0f3342e23fe0b72c2af382ea9b4eb312984da` |
+| trail-action | [PNG](../../assets/campaigns/home/source/trail-action.png) · 1672×941 | [WebP](../../assets/campaigns/home/web/trail-action.webp) · 268948 B | `a2e098db68f437032c935da9325b3207ff86cbc2` | `3a4bc232f94b814ee6eb633112d58e7e5885fd8f` |
+
+[Registro de assets](../asset-manifest.md). A etapa está fechada para implementação, não significa aprovação final da Home.

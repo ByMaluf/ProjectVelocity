@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-29
+
+- **Handoff de implementação concluído.** [CLAUDE.md](CLAUDE.md) orienta o agente a começar o frontend imediatamente pela Home. [Photography Bible](docs/photography/photography-bible.md), [Home](docs/pages/home-page.md), [Motion Guidelines](docs/motion-guidelines.md), [Page Specs](docs/pages/site-page-specs.md), [Content v1](docs/content-v1.md), [Implementation Plan](docs/implementation-plan.md), [Asset Manifest](docs/asset-manifest.md) e [JSON](docs/asset-manifest.json) publicados.
+- Quatro referências complementares da Home: stage cinematográfico vazio e recorte Aero em alpha, landscape e ação Trail Rift; PNGs fonte e WebP web verificados em `assets/campaigns/home/`. Candidatas editoriais para avaliar na implementação, não novos Masters. [Produção/revisão](docs/photography/home-asset-production.md). Os 32 Masters oficiais foram preservados; sem novas imagens para Flow/Pulse, vídeo opcional após v1.
+- Roadmap simplificado a pedido do usuário para acelerar portfólio. UI inglesa, escopo fictício/demonstração sem e-commerce real, prioridade Home com Motion/GSAP, catálogo e páginas de produto. Código ainda não iniciado; implementação com Claude.
+
 ## 2026-12-28
 
 - **E-Line Pulse — Drivetrain Detail Master V01 aprovado (8/8); 32/32 Master Assets oficiais concluídos.** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-drivetrain-detail-master.png) 1774 × 887, blob `c8534f3ac48f0df8a16de4dd8978eb735c5426bd`, preservado sem alterações. Gerado com as sete referências oficiais; ressalvas de oclusão registradas no [prompt e revisão](docs/prompts/e-line-pulse-drivetrain-detail-master.md). As quatro Vehicle Bibles e seus oito Masters por modelo estão aprovados. Próxima etapa prevista: Photography Bible global.

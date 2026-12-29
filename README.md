@@ -21,7 +21,8 @@ O objetivo é construir uma experiência digital de fabricante premium — não 
 - **Trail Rift — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório**. A [Vehicle Bible v1.1](docs/vehicle-bibles/trail-rift.md) registra o [Side Profile](assets/bikes/trail/rift/master/trail-rift-side-profile-master.png), a [Front 3/4](assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png), a [Rear 3/4](assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png), a [Front View](assets/bikes/trail/rift/master/trail-rift-front-view-master.png), o [Frame / Suspension Detail](assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png), o [Cockpit Detail](assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png), o [Wheel / Brake Detail](assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png) e o [Drivetrain Detail](assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png). Consulte o [registro dos oito Masters](assets/bikes/trail/rift/master/README.md).
 - **Urban Flow — 8/8 Masters aprovados**. [Vehicle Bible 03 v1.0](docs/vehicle-bibles/urban-flow.md) oficial; [Side Profile Master](assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) e [Front 3/4 Master](assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png), [Rear 3/4 Master](assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png), [Front View Master](assets/bikes/urban/flow/master/urban-flow-front-view-master.png), [Frame Detail Master](assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png), [Cockpit Detail Master](assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png) e [Wheel / Brake Detail Master](assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png) e [Drivetrain Detail Master](assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png) aprovados. [Registro de Masters](assets/bikes/urban/flow/master/README.md). Conjunto completo.
 - **E-Line Pulse — 8/8 Masters aprovados**. [Vehicle Bible v1.0](docs/vehicle-bibles/e-line-pulse.md) oficial; [Side Profile Master](assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png), [Front 3/4 Master](assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png), [Rear 3/4 Master](assets/bikes/e-line/pulse/master/e-line-pulse-rear-3-4-master.png), [Front View Master](assets/bikes/e-line/pulse/master/e-line-pulse-front-view-master.png), [Frame / Motor & Battery Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-frame-motor-battery-detail-master.png), [Cockpit Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-cockpit-detail-master.png), [Wheel / Brake Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-wheel-brake-detail-master.png) e [Drivetrain Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-drivetrain-detail-master.png) aprovados. [Registro de Masters](assets/bikes/e-line/pulse/master/README.md). Conjunto completo.
-- **Fase de Master Assets concluída: 4/4 bicicletas, 32/32 Masters oficiais.** Próxima etapa prevista no [Roadmap](docs/10-roadmap.md): Photography Bible global, seguida pelos assets ambientais e de campanha.
+- **Fase de Master Assets concluída: 4/4 bicicletas, 32/32 Masters oficiais.** Photography Bible, direção da Home, motion, escopo de páginas, conteúdo inicial e quatro assets complementares preparados para implementação.
+- **Handoff pronto.** A implementação deve começar pela Home moderna e cinematográfica conforme [CLAUDE.md](CLAUDE.md); não aguardar vídeo/3D ou novas imagens.
 
 ## Produtos da primeira versão
 
@@ -49,6 +50,18 @@ A primeira versão oficial terá **4 linhas + 4 modelos + 4 bicicletas**. Varian
 - Lucide React
 - Embla Carousel
 - Vercel
+
+## Começar a implementação
+
+Leia [CLAUDE.md](CLAUDE.md) como instrução central do agente de implementação. O repositório preserva toda a fundação visual e o plano; o código Next.js ainda deve ser criado. A prioridade é uma versão funcional e visualmente forte para avaliação no navegador.
+
+- [Home Page v1](docs/pages/home-page.md)
+- [Motion Guidelines](docs/motion-guidelines.md)
+- [Photography Bible](docs/photography/photography-bible.md)
+- [Especificação de páginas e fluxos](docs/pages/site-page-specs.md)
+- [Conteúdo v1](docs/content-v1.md)
+- [Registro de assets](docs/asset-manifest.md) / [JSON](docs/asset-manifest.json)
+- [Plano de implementação](docs/implementation-plan.md)
 
 ## Documentação
 

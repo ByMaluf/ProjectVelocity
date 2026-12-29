@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "officialMasterCount": 32,
+  "models": {
+    "aero-vector": [
+      {
+        "id": "side-profile",
+        "source": "assets/bikes/aero/vector/master/aero-vector-side-profile-master.png",
+        "sha": "cf6b4d91265e994ba9a1c6a88fdb4291da7e40a9",
+        "bytes": 1781229,
+        "alt": "Velocity Aero Vector — Side profile"
+      },
+      {
+        "id": "front-3-4",
+        "source": "assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png",
+        "sha": "3057ae0e985cc67f3ce0ec2f2a041bba2010f633",
+        "bytes": 2044411,
+        "alt": "Velocity Aero Vector — Front three-quarter view"
+      },
+      {
+        "id": "rear-3-4",
+        "source": "assets/bikes/aero/vector/master/aero-vector-rear-3-4-master.png",
+        "sha": "3db70007ef9fa058886ba22394dc4e499d7afced",
+        "bytes": 1934782,
+        "alt": "Velocity Aero Vector — Rear three-quarter view"
+      },
+      {
+        "id": "front-view",
+        "source": "assets/bikes/aero/vector/master/aero-vector-front-view-master.png",
+        "sha": "743a078d01d31e55da846cd0cc00f565b49f094c",
+        "bytes": 1675709,
+        "alt": "Velocity Aero Vector — Front view"
+      },
+      {
+        "id": "frame-detail",
+        "source": "assets/bikes/aero/vector/master/aero-vector-frame-detail-master.png",
+        "sha": "f381ec284b11e56656b5185c2c4dc8728ea103d4",
+        "bytes": 1957105,
+        "alt": "Velocity Aero Vector — Frame detail"
+      },
+      {
+        "id": "cockpit-detail",
+        "source": "assets/bikes/aero/vector/master/aero-vector-cockpit-detail-master.png",
+        "sha": "a406aee070212cb0afbe5ab08fb216f95a2bebf1",
+        "bytes": 1943206,
+        "alt": "Velocity Aero Vector — Cockpit detail"
+      },
+      {
+        "id": "wheel-brake-detail",
+        "source": "assets/bikes/aero/vector/master/aero-vector-wheel-brake-detail-master.png",
+        "sha": "cbf1e3aee4d756cfdc4721e611556d86be91aa17",
+        "bytes": 2124227,
+        "alt": "Velocity Aero Vector — Wheel and brake detail"
+      },
+      {
+        "id": "drivetrain-detail",
+        "source": "assets/bikes/aero/vector/master/aero-vector-drivetrain-detail-master.png",
+        "sha": "8388d6ec651199b07d98ea7b1460225a8a7a66bb",
+        "bytes": 2378989,
+        "alt": "Velocity Aero Vector — Drivetrain detail"
+      }
+    ],
+    "trail-rift": [
+      {
+        "id": "side-profile",
+        "source": "assets/bikes/trail/rift/master/trail-rift-side-profile-master.png",
+        "sha": "4a395ab11004e1b6ac3403c2f2d85dcc1eace6b2",
+        "bytes": 2121426,
+        "alt": "Velocity Trail Rift — Side profile"
+      },
+      {
+        "id": "front-3-4",
+        "source": "assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png",
+        "sha": "1464690efd71dbffd9364b1034c1abc6f84cce7b",
+        "bytes": 2253735,
+        "alt": "Velocity Trail Rift — Front three-quarter view"
+      },
+      {
+        "id": "rear-3-4",
+        "source": "assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png",
+        "sha": "88bd3e94a7379f9aa8aebc6722d68c59b67e02ac",
+        "bytes": 2246005,
+        "alt": "Velocity Trail Rift — Rear three-quarter view"
+      },
+      {
+        "id": "front-view",
+        "source": "assets/bikes/trail/rift/master/trail-rift-front-view-master.png",
+        "sha": "7f69c403482d260e1de922ea959b6c66c91b0fcd",
+        "bytes": 1484254,
+        "alt": "Velocity Trail Rift — Front view"
+      },
+      {
+        "id": "frame-suspension-detail",
+        "source": "assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png",
+        "sha": "0382126e7550b43726b62186deb3815c0abdd98a",
+        "bytes": 1955785,
+        "alt": "Velocity Trail Rift — Frame and suspension detail"
+      },
+      {
+        "id": "cockpit-detail",
+        "source": "assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png",
+        "sha": "23027809da551e439045710dd2942426cb3e4e96",
+        "bytes": 1790038,
+        "alt": "Velocity Trail Rift — Cockpit detail"
+      },
+      {
+        "id": "wheel-brake-detail",
+        "source": "assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png",
+        "sha": "9656a70d7c9e211551315e68433bdfc2b5244580",
+        "bytes": 2072171,
+        "alt": "Velocity Trail Rift — Wheel and brake detail"
+      },
+      {
+        "id": "drivetrain-detail",
+        "source": "assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png",
+        "sha": "bb4ae4289268245911a8cf21f57550040c904bbf",
+        "bytes": 2204959,
+        "alt": "Velocity Trail Rift — Drivetrain detail"
+      }
+    ],
+    "urban-flow": [
+      {
+        "id": "side-profile",
+        "source": "assets/bikes/urban/flow/master/urban-flow-side-profile-master.png",
+        "sha": "6258793fa2405a3c5a34027e4c46db8d0adb8ab3",
+        "bytes": 1926724,
+        "alt": "Velocity Urban Flow — Side profile"
+      },
+      {
+        "id": "front-3-4",
+        "source": "assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png",
+        "sha": "973f459c250153b1a5c79a72231229083161ff24",
+        "bytes": 2073674,
+        "alt": "Velocity Urban Flow — Front three-quarter view"
+      },
+      {
+        "id": "rear-3-4",
+        "source": "assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png",
+        "sha": "f14b8d67bc81b27acfcf9264e1befe46b99a2e0d",
+        "bytes": 2003784,
+        "alt": "Velocity Urban Flow — Rear three-quarter view"
+      },
+      {
+        "id": "front-view",
+        "source": "assets/bikes/urban/flow/master/urban-flow-front-view-master.png",
+        "sha": "a0a0368e5bbb405cd20fb09413b9a87b2f14c051",
+        "bytes": 1650742,
+        "alt": "Velocity Urban Flow — Front view"
+      },
+      {
+        "id": "frame-detail",
+        "source": "assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png",
+        "sha": "6f5c53e3c9629e81d6b0981b635fc045cfb714fc",
+        "bytes": 1889803,
+        "alt": "Velocity Urban Flow — Frame detail"
+      },
+      {
+        "id": "cockpit-detail",
+        "source": "assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png",
+        "sha": "a5a150c918c4c7ae7167b1c8a930791e899f26c5",
+        "bytes": 1835511,
+        "alt": "Velocity Urban Flow — Cockpit detail"
+      },
+      {
+        "id": "wheel-brake-detail",
+        "source": "assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png",
+        "sha": "9ec925cc16b659b022dd9757c38f59cc80a6a3bc",
+        "bytes": 2259308,
+        "alt": "Velocity Urban Flow — Wheel and brake detail"
+      },
+      {
+        "id": "drivetrain-detail",
+        "source": "assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png",
+        "sha": "92c00574e8dfae2ea534f78e357207ec520b6895",
+        "bytes": 2035097,
+        "alt": "Velocity Urban Flow — Drivetrain detail"
+      }
+    ],
+    "e-line-pulse": [
+      {
+        "id": "side-profile",
+        "source": "assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png",
+        "sha": "07cf57d7b23b7ed0cfeb96565236748a4d354be2",
+        "bytes": 2154862,
+        "alt": "Velocity E-Line Pulse — Side profile"
+      },
+      {
+        "id": "front-3-4",
+        "source": "assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png",
+        "sha": "af42689263444ffb63c1110b5b95cb8124ef7278",
+        "bytes": 2244942,
+        "alt": "Velocity E-Line Pulse — Front three-quarter view"
+      },
+      {
+        "id": "rear-3-4",
+        "source": "assets/bikes/e-line/pulse/master/e-line-pulse-rear-3-4-master.png",
+        "sha": "87b7b3d96fda86a748c25ed1c79afafc1f7631dc",
+        "bytes": 2062601,
+        "alt": "Velocity E-Line Pulse — Rear three-quarter view"
+      },
+      {
+        "id": "front-view",
+        "source": "assets/bikes/e-line/pulse/master/e-line-pulse-front-view-master.png",
+        "sha": "d8409c01147f96a36afdca0f6750de37538d3448",
+        "bytes": 1814014,
+        "alt": "Velocity E-Line Pulse — Front view"
+      },
+      {
+        "id": "frame-motor-battery-detail",
+        "source": "assets/bikes/e-line/pulse/master/e-line-pulse-frame-motor-battery-detail-master.png",
+        "sha": "82ab0c3cb169ccc621d7c033989a1c289ace648b",
+        "bytes": 2067940,
+        "alt": "Velocity E-Line Pulse — Frame, motor and battery detail"
+      },
+      {
+        "id": "cockpit-detail",
+        "source": "assets/bikes/e-line/pulse/master/e-line-pulse-cockpit-detail-master.png",
+        "sha": "a8260a0dad038cf88a27544ae9cb2dbc0dbbc648",
+        "bytes": 1846459,
+        "alt": "Velocity E-Line Pulse — Cockpit detail"
+      },
+      {
+        "id": "wheel-brake-detail",
+        "source": "assets/bikes/e-line/pulse/master/e-line-pulse-wheel-brake-detail-master.png",
+        "sha": "bfbc5c3835cc30a6437fe29864c556bb0a612d7d",
+        "bytes": 2223593,
+        "alt": "Velocity E-Line Pulse — Wheel and brake detail"
+      },
+      {
+        "id": "drivetrain-detail",
+        "source": "assets/bikes/e-line/pulse/master/e-line-pulse-drivetrain-detail-master.png",
+        "sha": "c8534f3ac48f0df8a16de4dd8978eb735c5426bd",
+        "bytes": 2154046,
+        "alt": "Velocity E-Line Pulse — Drivetrain detail"
+      }
+    ]
+  },
+  "complementaryAssets": [
+    {
+      "id": "home-aero-stage",
+      "source": "assets/campaigns/home/source/home-aero-stage.png",
+      "web": "assets/campaigns/home/web/home-aero-stage.webp",
+      "sourceSha": "67f34bbc249b74ac873a3eee7626b89d7aa38f70",
+      "webSha": "aef3de80104f16db2999a5d796671ab390521f3d",
+      "sourceBytes": 1961795,
+      "webBytes": 74862,
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "alt": "",
+      "status": "implementation-candidate",
+      "fallback": "CSS graphite background"
+    },
+    {
+      "id": "home-aero-cutout",
+      "source": "assets/campaigns/home/source/home-aero-cutout.png",
+      "web": "assets/campaigns/home/web/home-aero-cutout.webp",
+      "sourceSha": "abb36417503e5818ee0924e4ce2f61802a4efa63",
+      "webSha": "02802500f976b5bb247a318a3679af212890f2a3",
+      "sourceBytes": 1471693,
+      "webBytes": 349726,
+      "width": 1448,
+      "height": 1086,
+      "alpha": true,
+      "alt": "Velocity Aero Vector, front three-quarter view, isolated on transparent background",
+      "status": "implementation-candidate",
+      "fallback": "assets/bikes/aero/vector/master/aero-vector-front-3-4-master.png"
+    },
+    {
+      "id": "trail-landscape",
+      "source": "assets/campaigns/home/source/trail-landscape.png",
+      "web": "assets/campaigns/home/web/trail-landscape.webp",
+      "sourceSha": "3329c5f039eabc448c56d3ef0c76db955a7de0bb",
+      "webSha": "0fa0f3342e23fe0b72c2af382ea9b4eb312984da",
+      "sourceBytes": 2312930,
+      "webBytes": 201492,
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "alt": "Velocity Trail Rift on a rocky mountain trail at dusk",
+      "status": "implementation-candidate",
+      "fallback": "assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png"
+    },
+    {
+      "id": "trail-action",
+      "source": "assets/campaigns/home/source/trail-action.png",
+      "web": "assets/campaigns/home/web/trail-action.webp",
+      "sourceSha": "a2e098db68f437032c935da9325b3207ff86cbc2",
+      "webSha": "3a4bc232f94b814ee6eb633112d58e7e5885fd8f",
+      "sourceBytes": 2621763,
+      "webBytes": 268948,
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "alt": "A helmeted cyclist riding a Velocity Trail Rift on a rocky forested mountain trail",
+      "status": "implementation-candidate",
+      "fallback": "assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png"
+    }
+  ],
+  "brand": [
+    {
+      "source": "assets/brand/velocity-icon-black.svg",
+      "sha": "bcc21c842593ec04997a7abb54a20d84ad9004c8"
+    },
+    {
+      "source": "assets/brand/velocity-icon-dark.svg",
+      "sha": "cc1b52a92a364178550b982212c695a60a5dd9f0"
+    },
+    {
+      "source": "assets/brand/velocity-icon-lime.svg",
+      "sha": "b13b3834cfd5e25eabf7cf7374ca24d2f741bbfc"
+    },
+    {
+      "source": "assets/brand/velocity-logo-bike-graphite.svg",
+      "sha": "8f35cc471de9a644eeb68418e2ca866001d95720"
+    },
+    {
+      "source": "assets/brand/velocity-logo.svg",
+      "sha": "b88235676a2561ab753f31cb87a05031ea2fbd11"
+    },
+    {
+      "source": "assets/brand/velocity-mark.svg",
+      "sha": "0e5478cf635b03b7422801b22a769acd5be75402"
+    }
+  ],
+  "note": "Paths are relative to repository root. Four editorial candidates are not Masters; use WebP versions for UI; source PNGs retained. Master PNGs are immutable."
+}

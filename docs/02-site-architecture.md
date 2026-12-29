@@ -1,5 +1,7 @@
 # 02 — Site Architecture
 
+> **Nota de precedência (29/12/2026):** esta é a arquitetura conceitual histórica. Para implementar v1, usar [Page Specs](pages/site-page-specs.md) e [Home Page](pages/home-page.md), que refinam ordem, rotas, experiências e escopo. Account, dados/checkout real, preço e tamanhos não especificados não são pré-requisitos; checkout demo local e links funcionais. Consultar [CLAUDE.md](../CLAUDE.md).
+
 ## 1. Estrutura global
 
 ```text
