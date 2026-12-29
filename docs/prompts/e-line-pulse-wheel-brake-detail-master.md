@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Wheel / Brake Detail Master
 
-**28/12/2026 · V01 reprovada; V02 em preparação · 6/8 Masters aprovados**
+**28/12/2026 · V01 reprovada; V02 aguardando aprovação · 6/8 Masters aprovados**
 
 ## Referências obrigatórias
 
@@ -48,3 +48,11 @@ Generate ONE brand-new photorealistic premium product detail photograph of the s
 CRITICAL: make the brake assembly resemble a real conventional bicycle hydraulic disc brake, NOT a fanciful patterned metal wheel. Only ONE 180 mm diameter brushed steel six-bolt rotor, approximately 26% of the outer 694 mm tire diameter. Hub axis, wheel center, six evenly spaced mounting bolt circle, inner carrier, outer circular braking track and perimeter ALL share EXACTLY THE SAME CENTER. Use a simple symmetrical one-piece silver steel disc with six equally spaced solid radial carrier arms and evenly repeated small ventilation perforations in the outer annular braking track. A clean regular circular outer edge, uniform flat plane and realistic thin steel thickness, no distortions, no doubled plates, bent or irregular spokes/arms, extra rings, mismatched eccentric axle, oversized motorcycle disc, strange intersecting slots or decorative patterns. Its outer annular friction surface must remain continuous and readable, with solid metal between evenly spaced simple openings. Maintain exact mechanical layering: spokes attach to the hub BEHIND the rotor; rotor bolts fasten to left hub flange, not fork or axle bolt, rotor rotates with hub. Front axle secures the hub to the two black fork legs, the left leg can naturally hide part of the rotor, but does not pass through any ventilation cutout. A compact genuine black hydraulic brake caliper mounted with a realistic single adapter to the back of the left fork leg, straddling and gripping the rotor outer braking track at the correct radius; rotor runs THROUGH the caliper slot, never floats beside it, never covers a large portion of the disc. One continuous neat brake hose exits the top caliper and follows the fork with a small clip, no extra wires. Pay close attention to real product geometry, concentricity and proportional scale before rendering.
 
 Preserve the exact approved black short-travel suspension fork, smooth tapered black lowers, brushed silver stanchion only at top if present, 27.5-inch 55-584 moderately wide all-road black tire with shallow diagonal directional tread and rounded shoulders, low-profile matte black rim, fine black spokes, standard compact black hub, no hub motor, no knobby MTB tire. Same finish, lighting and style as approved Pulse. Full lower wheel boundary visible, valve at six o'clock. Leave entirely blank the black rim beside the valve: absolutely NO text, letters, markings or colored symbols, because the original Velocity white-lime symbol will be applied from its precise vector file after the physical photograph. No third-party labels on fork, tire, rotor, caliper or hub. Crisp authentic catalog photography, restrained materials, no collage, no text, physically believable wheel and brake assembly.
+
+
+## Revisão V02 (28/12/2026)
+
+- Uma geração nova sem referência à V01; as seis referências aprovadas foram usadas. Candidata PNG 1448 × 1086, `e-line-pulse-wheel-brake-detail-candidate-v02.png`, blob local `bfbc5c3835cc30a6437fe29864c556bb0a612d7d`.
+- Rotor único com pista circular e furos mais regulares, alinhamento visual com o eixo e pinça mais compacta. Proporção visual do rotor ~29% do diâmetro da roda, ainda um pouco acima do alvo nominal de ~26%; não é validação dimensional ou mecânica. A topologia exata dos parafusos não é totalmente visível devido ao garfo.
+- Roda inteira enquadrada, garfo e mangueira, pneu all-road e ambientação grafite. Marca original aplicada diretamente dos paths SVG oficiais junto à válvula. Alteração restrita a 188 de 1.572.528 pixels (0,012%).
+- Aguardando aprovação do usuário; PNG não publicado como Master.
