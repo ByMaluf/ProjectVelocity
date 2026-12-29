@@ -1,0 +1,242 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ tokens */
+
+@theme {
+  /* Brand palette only: Tailwind's default colors are removed on purpose. */
+  --color-*: initial;
+  --color-black: #0a0a0a;
+  --color-white: #f5f5f3;
+  --color-lime: #d7fb04;
+  --color-graphite: #181818;
+  --color-carbon: #242629;
+  --color-steel: #8a8f93;
+  --color-muted: #5c6166;
+  --color-line: rgb(245 245 243 / 0.12);
+  --color-line-strong: rgb(245 245 243 / 0.26);
+
+  --font-display: var(--font-barlow), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+
+  --ease-velocity: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --text-body: 1rem;
+  --text-body--line-height: 1.6;
+  --text-lead: clamp(1.0625rem, 0.98rem + 0.4vw, 1.25rem);
+  --text-lead--line-height: 1.5;
+  --text-title: clamp(1.75rem, 1.5rem + 1vw, 2.5rem);
+  --text-title--line-height: 0.98;
+  --text-heading: clamp(2.5rem, 1.9rem + 2.6vw, 4.5rem);
+  --text-heading--line-height: 0.92;
+  --text-display: clamp(3.5rem, 2.2rem + 6vw, 8rem);
+  --text-display--line-height: 0.86;
+
+  --animate-menu: menu 260ms var(--ease-velocity);
+  --animate-pop: pop 320ms var(--ease-velocity);
+
+  @keyframes menu {
+    from {
+      opacity: 0;
+      transform: translateY(-0.5rem);
+    }
+  }
+
+  @keyframes pop {
+    from {
+      scale: 0.4;
+    }
+  }
+}
+
+@custom-variant hoverable (@media (hover: hover) and (pointer: fine));
+@custom-variant no-js (@media (scripting: none));
+
+:root {
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --header: 4.5rem;
+  --section: clamp(5rem, 11vw, 10rem);
+  color-scheme: dark;
+}
+
+/* -------------------------------------------------------------------- base */
+
+@layer base {
+  html {
+    /* Scales the whole composition up on large displays, never below user settings. */
+    font-size: clamp(100%, 0.55vw + 0.5rem, 125%);
+    background: var(--color-black);
+    scrollbar-gutter: stable;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  body {
+    background: var(--color-black);
+    color: var(--color-white);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 0.125rem solid var(--color-lime);
+    outline-offset: 0.25rem;
+    border-radius: var(--radius-sm);
+  }
+
+  ::selection {
+    background: var(--color-lime);
+    color: var(--color-black);
+  }
+
+  dialog {
+    color: inherit;
+  }
+}
+
+/* --------------------------------------------------------------- utilities */
+
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+
+/* 90rem editorial container. */
+@utility shell {
+  width: min(100% - var(--gutter) * 2, 90rem);
+  margin-inline: auto;
+}
+
+/* 4 / 8 / 12 column grid from the design system. */
+@utility page-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: clamp(1rem, 1.6vw, 1.5rem);
+
+  @media (width >= 48rem) {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+
+  @media (width >= 64rem) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+
+@utility section-y {
+  padding-block: var(--section);
+}
+
+/* Text link with an underline that redraws on hover. */
+@utility link-line {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 0.0625rem;
+  padding-bottom: 0.125rem;
+  transition: background-size 240ms var(--ease-velocity), color 200ms ease-out;
+
+  @media (hover: hover) {
+    &:hover {
+      background-size: 0% 0.0625rem;
+      background-position: 100% 100%;
+    }
+  }
+}
+
+/* ----------------------------------------------------------------- dialogs */
+
+@layer components {
+  .sheet {
+    position: fixed;
+    margin: 0;
+    max-width: none;
+    max-height: none;
+    border: 0;
+    padding: 0;
+    background: var(--color-graphite);
+    color: var(--color-white);
+    opacity: 0;
+    transition:
+      opacity 260ms var(--ease-velocity),
+      transform 320ms var(--ease-velocity),
+      overlay 320ms allow-discrete,
+      display 320ms allow-discrete;
+
+    &::backdrop {
+      background: rgb(10 10 10 / 0);
+      transition:
+        background-color 260ms ease-out,
+        overlay 320ms allow-discrete,
+        display 320ms allow-discrete;
+    }
+
+    &[open] {
+      opacity: 1;
+      transform: none;
+
+      &::backdrop {
+        background: rgb(10 10 10 / 0.72);
+      }
+    }
+
+    @starting-style {
+      &[open] {
+        opacity: 0;
+        transform: var(--sheet-from, translateY(-1rem));
+      }
+
+      &[open]::backdrop {
+        background: rgb(10 10 10 / 0);
+      }
+    }
+
+    &:not([open]) {
+      transform: var(--sheet-from, translateY(-1rem));
+    }
+  }
+}
+
+/* Controls that do nothing without scripting are removed, not left dead. */
+@media (scripting: none) {
+  [data-js-only] {
+    display: none !important;
+  }
+}
+
+/* ---------------------------------------------------------- reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
