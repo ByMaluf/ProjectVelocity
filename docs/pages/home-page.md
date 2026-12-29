@@ -2,6 +2,8 @@
 
 **29/12/2026 · Baseline de implementação.** Direção acordada em conversa, detalhamento delegado ao Claude sob estas restrições. Esta é a especificação executável da Home, refinando a sequência conceitual histórica de [02 — Site Architecture](../02-site-architecture.md). Não é uma composição pixel-perfect. As três experiências centrais são hero cinematográfico, exploração dos quatro modelos e narrativa de engenharia com scroll. Trail é contraponto editorial. Usar [Brand Guidelines](../04-brand-guidelines.md), [Design System](../05-design-system.md), [Motion](../motion-guidelines.md), [Photography](../photography/photography-bible.md), [copy](../content-v1.md) e [manifesto de assets](../asset-manifest.md).
 
+> **Movimento:** as [Motion Guidelines v2](../motion-guidelines.md) descrevem o que foi implementado. Onde este texto fala em crossfade ou pin do GSAP, valem o corte inclinado e o `position: sticky`.
+
 ## Sistema de composição
 
 - Header e hero formam uma entrada única; estética editorial, não cards em todo lugar. 12/8/4 colunas, conteúdo 80rem/90rem, full bleed apenas em hero e campanha. Interface Velocity Black #0A0A0A, White #F5F5F3, lime #D7FB04 (raridade). Barlow Condensed display, Inter UI. Espaçamento fluido; headlines de alto contraste, no máx. 2–3 linhas no primeiro fold. Tipografia/padding relativos, nada de largura desktop rígida.

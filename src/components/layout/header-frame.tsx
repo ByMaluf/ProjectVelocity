@@ -16,6 +16,7 @@ export function HeaderFrame({ children }: { children: ReactNode }) {
 
   return (
     <header
+      style={{ viewTransitionName: "site-header" }}
       className={cn(
         "fixed inset-x-0 top-0 z-40 border-b transition-colors duration-250 ease-out",
         "has-[[data-mega-menu]]:border-line has-[[data-mega-menu]]:bg-graphite",

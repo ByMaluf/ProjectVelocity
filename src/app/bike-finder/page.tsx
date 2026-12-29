@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageTransition } from "@/components/motion/page-transition";
 import { BIKES } from "@/data/bikes";
 import { FinderWizard } from "@/features/finder/finder-wizard";
 import { canonical } from "@/lib/site";
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function BikeFinderPage() {
   return (
-    <>
+    <PageTransition>
       <h1 className="sr-only">Find your ride</h1>
       <noscript>
         <p className="shell pt-32 text-lead">
@@ -23,6 +24,6 @@ export default function BikeFinderPage() {
       <div data-js-only>
         <FinderWizard bikes={BIKES.map(toSummary)} />
       </div>
-    </>
+    </PageTransition>
   );
 }

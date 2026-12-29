@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Route } from "next";
+import { Reveal } from "@/components/motion/reveal";
 import { Logo } from "@/components/ui/logo";
 import { Signature } from "@/components/ui/signature";
 import { BIKES, CATEGORIES } from "@/data/bikes";
@@ -37,7 +38,7 @@ export function SiteFooter() {
               <ul className="mt-3">
                 {links.map(({ href, label }) => (
                   <li key={href}>
-                    <Link href={href} className="inline-flex min-h-10 items-center text-[0.9375rem] font-medium transition-colors duration-200 hoverable:hover:text-lime">
+                    <Link href={href} className="inline-flex min-h-10 items-center text-[0.9375rem] font-medium transition-[color,translate] duration-250 ease-velocity hoverable:hover:translate-x-1 hoverable:hover:text-lime">
                       {label}
                     </Link>
                   </li>
@@ -47,7 +48,9 @@ export function SiteFooter() {
           ))}
         </nav>
 
-        <Logo alt="Velocity" className="mt-20 w-full lg:mt-28" />
+        <Reveal variant="wipe" className="mt-20 lg:mt-28">
+          <Logo alt="Velocity" className="w-full" />
+        </Reveal>
 
         <div className="mt-10 flex flex-col gap-6 text-sm text-steel md:flex-row md:items-end md:justify-between">
           <div className="grid gap-1.5">

@@ -47,7 +47,7 @@ export function LineupCarousel({ bikes }: { bikes: BikeSummary[] }) {
                 className="aspect-[3/2] w-full object-cover"
               />
               <div className="px-(--gutter) pt-6">
-                <div className="flex items-baseline justify-between gap-4">
+                <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
                   <h3 className="display text-[4.5rem] leading-[0.82]">{bike.model}</h3>
                   <p className="text-sm text-steel">{bike.categoryLabel}</p>
                 </div>

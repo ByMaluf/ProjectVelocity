@@ -3,10 +3,12 @@
 import { Minus, Plus } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { useRef } from "react";
 import { ButtonLink } from "@/components/ui/button";
 import { IconButton } from "@/components/ui/icon-button";
 import { Finish } from "@/components/ui/swatch";
 import type { BikeSummary } from "@/lib/summary";
+import { useFlip } from "@/lib/use-flip";
 import { MAX_QUANTITY } from "./store";
 import { cart, useCart } from "./use-cart";
 
@@ -27,18 +29,20 @@ export function EmptyCart() {
 
 export function CartView({ bikes }: { bikes: BikeSummary[] }) {
   const { lines, count } = useCart();
+  const list = useRef<HTMLUListElement>(null);
+  useFlip(list, lines.map(({ slug }) => slug).join());
   if (lines.length === 0) return <EmptyCart />;
 
   return (
     <div className="page-grid items-start gap-y-12">
-      <ul className="col-span-full border-b border-line lg:col-span-8">
+      <ul ref={list} className="relative col-span-full border-b border-line lg:col-span-8">
         {lines.map(({ slug, quantity }) => {
           const bike = bikes.find((item) => item.slug === slug);
           if (!bike) return null;
           return (
-            <li key={slug} className="grid grid-cols-[7.5rem_1fr] gap-x-5 border-t border-line py-6 sm:grid-cols-[14rem_1fr] sm:gap-x-7">
-              <Link href={`/bikes/${slug}`} tabIndex={-1} aria-hidden>
-                <Image src={bike.images.side.src} alt="" sizes="16rem" className="aspect-[3/2] w-full rounded-md object-cover" />
+            <li key={slug} data-flip={slug} className="grid grid-cols-[7.5rem_1fr] gap-x-5 border-t border-line py-6 sm:grid-cols-[14rem_1fr] sm:gap-x-7">
+              <Link href={`/bikes/${slug}`} tabIndex={-1} aria-hidden className="overflow-hidden rounded-md">
+                <Image src={bike.images.side.src} alt="" sizes="16rem" className="aspect-[3/2] w-full object-cover transition-transform duration-700 ease-velocity hoverable:hover:scale-[1.04]" />
               </Link>
               <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-center">
                 <div>
@@ -54,8 +58,10 @@ export function CartView({ bikes }: { bikes: BikeSummary[] }) {
                     <IconButton aria-label={`Remove one ${bike.model}`} aria-disabled={quantity <= 1} onClick={() => cart.setQuantity(slug, quantity - 1)} className="aria-disabled:opacity-30">
                       <Minus aria-hidden className="size-4" />
                     </IconButton>
-                    <span aria-live="polite" className="min-w-6 text-center tabular-nums">
-                      {quantity}
+                    <span aria-live="polite" className="min-w-6 overflow-clip text-center tabular-nums">
+                      <span key={quantity} className="inline-block animate-pop">
+                        {quantity}
+                      </span>
                     </span>
                     <IconButton aria-label={`Add one ${bike.model}`} aria-disabled={quantity >= MAX_QUANTITY} onClick={() => cart.setQuantity(slug, quantity + 1)} className="aria-disabled:opacity-30">
                       <Plus aria-hidden className="size-4" />

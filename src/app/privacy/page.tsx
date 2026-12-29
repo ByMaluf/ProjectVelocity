@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageTransition } from "@/components/motion/page-transition";
 import { PageIntro } from "@/components/ui/page-intro";
 import { ClearCartButton } from "@/features/cart/clear-cart-button";
 import { canonical } from "@/lib/site";
@@ -26,7 +27,7 @@ const NOTES = [
 
 export default function PrivacyPage() {
   return (
-    <>
+    <PageTransition>
       <PageIntro title="Privacy" lead="Velocity is a fictional portfolio project, so there is very little to say here." />
       <div className="shell pb-(--section)">
         <dl>
@@ -41,6 +42,6 @@ export default function PrivacyPage() {
           <ClearCartButton />
         </div>
       </div>
-    </>
+    </PageTransition>
   );
 }

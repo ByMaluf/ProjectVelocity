@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageTransition } from "@/components/motion/page-transition";
 import { PageIntro } from "@/components/ui/page-intro";
 import { BIKES } from "@/data/bikes";
 import { CheckoutView } from "@/features/cart/checkout-view";
@@ -12,11 +13,11 @@ export const metadata: Metadata = {
 
 export default function CheckoutPage() {
   return (
-    <>
+    <PageTransition>
       <PageIntro title="Demo checkout" />
       <div className="shell pb-(--section)">
         <CheckoutView bikes={BIKES.map(toSummary)} />
       </div>
-    </>
+    </PageTransition>
   );
 }

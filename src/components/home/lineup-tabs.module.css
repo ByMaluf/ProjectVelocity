@@ -1,0 +1,38 @@
+/* The new photo is uncovered from the side where the model's line meets the frame. */
+.layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.layer[data-from] {
+  animation: uncover 760ms var(--ease-velocity) backwards;
+}
+
+/* The picture drifts against the edge, as if the camera moved to the next bike. */
+.layer[data-from] img {
+  animation: travel 900ms var(--ease-velocity) backwards;
+}
+
+.layer[data-from="1"] {
+  --travel-y: 4%;
+}
+
+.layer[data-from="-1"] {
+  --travel-y: -4%;
+}
+
+@keyframes uncover {
+  from {
+    clip-path: polygon(0% 0%, 0% 0%, -20% 100%, 0% 100%);
+  }
+  to {
+    clip-path: polygon(0% 0%, 120% 0%, 100% 100%, 0% 100%);
+  }
+}
+
+@keyframes travel {
+  from {
+    transform: translate(-5%, var(--travel-y)) scale(1.1);
+  }
+}

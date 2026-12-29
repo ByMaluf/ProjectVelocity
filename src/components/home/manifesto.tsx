@@ -1,6 +1,6 @@
-import Link from "next/link";
 import { LitText } from "@/components/motion/lit-text";
 import { Reveal } from "@/components/motion/reveal";
+import { ArrowLink } from "@/components/ui/arrow-link";
 
 export function Manifesto() {
   return (
@@ -11,9 +11,9 @@ export function Manifesto() {
       <Reveal className="mt-10 lg:page-grid">
         <div className="lg:col-span-4 lg:col-start-9">
           <p className="text-lead">Different roads, different riders, one commitment to purposeful design.</p>
-          <Link href="/about" className="link-line mt-6 inline-block font-medium">
+          <ArrowLink href="/about" className="mt-6">
             About Velocity
-          </Link>
+          </ArrowLink>
         </div>
       </Reveal>
     </section>

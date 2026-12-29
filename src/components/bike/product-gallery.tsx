@@ -59,7 +59,7 @@ export function ProductGallery({ images, name }: { images: AssetImage[]; name: s
   );
 
   return (
-    <section aria-label={`${name} gallery`} aria-roledescription="carousel" onKeyDown={onKeyDown} className="pt-(--section)">
+    <section aria-label={`${name} gallery`} aria-roledescription="carousel" onKeyDown={onKeyDown} className="pt-(--section) lg:pt-[clamp(4rem,6vw,6rem)]">
       <div ref={viewport} className="overflow-hidden no-js:overflow-x-auto">
         <div className="flex touch-pan-y items-center">
           {images.map((item, position) => (
@@ -87,37 +87,43 @@ export function ProductGallery({ images, name }: { images: AssetImage[]; name: s
         </div>
       </div>
 
-      <div data-js-only className="shell mt-5 flex items-center justify-between gap-6">
-        <ul className="hidden flex-wrap gap-2 md:flex">
-          {images.map((item, position) => (
-            <li key={item.id}>
-              <button
-                type="button"
-                aria-label={`Show ${item.alt.split(" — ")[1]?.toLowerCase() ?? item.alt}`}
-                aria-current={position === index}
-                onClick={() => goTo(position)}
-                className={cn(
-                  "block overflow-hidden rounded-sm border-b-2 transition-[opacity,border-color] duration-200",
-                  position === index ? "border-lime" : "border-transparent opacity-55 hoverable:hover:opacity-100",
-                )}
-              >
-                <Image src={item.src} alt="" sizes="6rem" className="h-12 w-16 object-cover" />
-              </button>
-            </li>
-          ))}
-        </ul>
-        <div className="flex flex-1 items-center justify-between md:flex-none md:gap-2">
-          {controls}
-          <IconButton
-            aria-label="View larger"
-            aria-haspopup="dialog"
-            onClick={() => {
-              setZoomed(true);
-              open();
-            }}
-          >
-            <Expand aria-hidden className="size-5" strokeWidth={1.75} />
-          </IconButton>
+      <div data-js-only className="shell mt-5">
+        {/* Position in the film strip. */}
+        <div aria-hidden className="h-0.5 overflow-hidden bg-line">
+          <div className="h-full origin-left bg-lime transition-transform duration-500 ease-velocity" style={{ transform: `scaleX(${(index + 1) / count})` }} />
+        </div>
+        <div className="mt-5 flex items-center justify-between gap-6">
+          <ul className="hidden min-w-0 gap-2 md:flex">
+            {images.map((item, position) => (
+              <li key={item.id} className="min-w-0 basis-16">
+                <button
+                  type="button"
+                  aria-label={`Show ${item.alt.split(" — ")[1]?.toLowerCase() ?? item.alt}`}
+                  aria-current={position === index}
+                  onClick={() => goTo(position)}
+                  className={cn(
+                    "block w-full overflow-hidden rounded-sm border-b-2 transition-[opacity,border-color] duration-200",
+                    position === index ? "border-lime" : "border-transparent opacity-55 hoverable:hover:opacity-100",
+                  )}
+                >
+                  <Image src={item.src} alt="" sizes="6rem" className="h-12 w-full object-cover" />
+                </button>
+              </li>
+            ))}
+          </ul>
+          <div className="flex flex-1 shrink-0 items-center justify-between md:flex-none md:gap-2">
+            {controls}
+            <IconButton
+              aria-label="View larger"
+              aria-haspopup="dialog"
+              onClick={() => {
+                setZoomed(true);
+                open();
+              }}
+            >
+              <Expand aria-hidden className="size-5" strokeWidth={1.75} />
+            </IconButton>
+          </div>
         </div>
       </div>
       <p aria-live="polite" className="sr-only">{`${image.alt}, ${index + 1} of ${count}`}</p>
@@ -138,7 +144,18 @@ export function ProductGallery({ images, name }: { images: AssetImage[]; name: s
               </IconButton>
             </div>
             <div className="relative min-h-0 flex-1">
-              <Image key={image.id} src={image.src} alt={image.alt} fill quality={90} sizes="100vw" className="object-contain" />
+              {/* `objectFit` is inline because the blur placeholder copies its size from there. */}
+              <Image
+                key={image.id}
+                src={image.src}
+                alt={image.alt}
+                fill
+                quality={90}
+                sizes="100vw"
+                placeholder="blur"
+                style={{ objectFit: "contain" }}
+                className="animate-cut"
+              />
             </div>
             <div className="flex shrink-0 justify-center py-4">{controls}</div>
           </div>

@@ -1,0 +1,43 @@
+/* A mouse or keyboard visitor sees the second view of the bike, uncovered by the slash. */
+.second {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .second {
+    position: absolute;
+    inset: 0;
+    display: block;
+    background: var(--color-graphite) center / cover;
+    clip-path: polygon(0% 0%, 0% 0%, -20% 100%, 0% 100%);
+    transition: clip-path 620ms var(--ease-velocity);
+  }
+
+  .second img {
+    transform: translateX(-4%) scale(1.08);
+    transition: transform 900ms var(--ease-velocity);
+  }
+
+  /*
+   * Side photos wider than the frame are shown whole, both wheels included, and the blurred
+   * preview of the same photo carries the studio backdrop above and below.
+   */
+  .wide {
+    background-color: rgb(190 190 190);
+    background-blend-mode: multiply;
+  }
+
+  .wide img {
+    mask-image: linear-gradient(transparent 5%, black 18%, black 89%, transparent 95.5%);
+  }
+
+  .card:hover .second,
+  .card:has(:focus-visible) .second {
+    clip-path: polygon(0% 0%, 120% 0%, 100% 100%, 0% 100%);
+  }
+
+  .card:hover .second img,
+  .card:has(:focus-visible) .second img {
+    transform: none;
+  }
+}

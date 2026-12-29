@@ -1,10 +1,11 @@
 "use client";
 
 import { ArrowLeft } from "lucide-react";
-import { AnimatePresence, m } from "motion/react";
+import { AnimatePresence, m, type Variants } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { MORPH, SharedPhoto } from "@/components/motion/page-transition";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { cn } from "@/lib/cn";
 import type { BikeSummary } from "@/lib/summary";
@@ -36,13 +37,22 @@ const STEPS: { key: Key; question: string }[] = [
   { key: "priority", question: "What matters first?" },
 ];
 
+/** Steps move along the direction of travel: forward to the left, back to the right. */
+const STEP_MOTION: Variants = {
+  enter: (direction: number) => ({ opacity: 0, x: direction * 48 }),
+  center: { opacity: 1, x: 0, transition: { duration: 0.45 } },
+  leave: (direction: number) => ({ opacity: 0, x: direction * -32, transition: { duration: 0.16 } }),
+};
+
 export function FinderWizard({ bikes }: { bikes: BikeSummary[] }) {
   const [answers, setAnswers] = useState<Partial<Answers>>({});
   const [step, setStep] = useState(0);
+  const [direction, setDirection] = useState<1 | -1>(1);
   const [started, setStarted] = useState(false);
 
   const goTo = (next: number) => {
     setStarted(true);
+    setDirection(next > step ? 1 : -1);
     setStep(next);
     window.scrollTo({ top: 0 });
   };
@@ -57,8 +67,15 @@ export function FinderWizard({ bikes }: { bikes: BikeSummary[] }) {
 
   return (
     <div className="shell flex min-h-[88svh] flex-col pt-[calc(var(--header)+clamp(2rem,5vw,4rem))] pb-(--section)">
-      <AnimatePresence mode="wait" initial={false}>
-        <m.div key={step} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -16, transition: { duration: 0.16 } }} transition={{ duration: 0.35 }} className="flex-1">
+      <div aria-hidden className="mb-8 grid grid-cols-3 gap-2 lg:mb-12">
+        {STEPS.map(({ key }, index) => (
+          <span key={key} className="h-0.5 overflow-hidden bg-line-strong">
+            <span className={cn("block h-full bg-lime transition-transform duration-600 ease-velocity origin-left", index < step ? "scale-x-100" : index === step ? "scale-x-[0.12]" : "scale-x-0")} />
+          </span>
+        ))}
+      </div>
+      <AnimatePresence mode="wait" initial={false} custom={direction}>
+        <m.div key={step} custom={direction} variants={STEP_MOTION} initial="enter" animate="center" exit="leave" className="flex-1">
           {current ? (
             <Question
               takeFocus={started}
@@ -129,8 +146,9 @@ function Question({ takeFocus, step, question, options, selected, onAnswer, onBa
               type="button"
               aria-pressed={selected === option.value}
               onClick={() => onAnswer(option.value)}
-              className="group flex w-full flex-wrap items-baseline justify-between gap-x-8 gap-y-1 py-5 text-left aria-pressed:text-lime"
+              className="group relative flex w-full flex-wrap items-baseline justify-between gap-x-8 gap-y-1 py-5 text-left aria-pressed:text-lime"
             >
+              <span aria-hidden className="absolute inset-x-0 -top-px h-0.5 origin-left scale-x-0 bg-lime transition-transform duration-500 ease-velocity group-focus-visible:scale-x-100 group-aria-pressed:scale-x-100 hoverable:group-hover:scale-x-100" />
               <span className="display text-display transition-transform duration-350 ease-velocity hoverable:group-hover:translate-x-4">{option.label}</span>
               <span className="w-full text-lead text-steel transition-colors duration-200 sm:w-auto hoverable:group-hover:text-white">{option.hint}</span>
             </button>
@@ -161,7 +179,17 @@ function Result({ takeFocus, bikes, answers, onBack, onRestart }: ResultProps) {
       </div>
       <div className="page-grid mt-3 items-end gap-y-8">
         <div className="col-span-full lg:order-2 lg:col-span-8">
-          <Image src={bike.images.front.src} alt={bike.images.front.alt} sizes="(min-width: 64rem) 64vw, 100vw" quality={82} placeholder="blur" loading="eager" className="aspect-[4/3] w-full rounded-lg object-cover" />
+          <SharedPhoto name={`bike-${bike.slug}`}>
+            <Image
+              src={bike.images.front.src}
+              alt={bike.images.front.alt}
+              sizes="(min-width: 64rem) 64vw, 100vw"
+              quality={82}
+              placeholder="blur"
+              loading="eager"
+              className="aspect-[4/3] w-full animate-cut rounded-lg object-cover [animation-duration:900ms]"
+            />
+          </SharedPhoto>
         </div>
         <div className="col-span-full lg:col-span-4">
           <StepHeading takeFocus={takeFocus}>
@@ -176,7 +204,9 @@ function Result({ takeFocus, bikes, answers, onBack, onRestart }: ResultProps) {
             ))}
           </ul>
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <ButtonLink href={`/bikes/${bike.slug}`}>Explore {bike.model}</ButtonLink>
+            <ButtonLink href={`/bikes/${bike.slug}`} transitionTypes={MORPH}>
+              Explore {bike.model}
+            </ButtonLink>
             <Button variant="secondary" onClick={onRestart}>
               Start again
             </Button>

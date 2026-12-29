@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./transitions.css";
 
 /* ------------------------------------------------------------------ tokens */
 
@@ -37,11 +38,38 @@
 
   --animate-menu: menu 260ms var(--ease-velocity);
   --animate-pop: pop 320ms var(--ease-velocity);
+  --animate-title: title 900ms var(--ease-velocity) backwards;
+  --animate-settle: settle 650ms var(--ease-velocity) backwards;
+  --animate-cut: cut 520ms var(--ease-velocity) backwards;
 
   @keyframes menu {
     from {
       opacity: 0;
       transform: translateY(-0.5rem);
+    }
+  }
+
+  /* Headline rising out of its baseline. The parent clips it. */
+  @keyframes title {
+    from {
+      transform: translateY(112%);
+    }
+  }
+
+  @keyframes settle {
+    from {
+      opacity: 0;
+      transform: translateY(1rem);
+    }
+  }
+
+  /* Photo uncovered by the slash of the logo. */
+  @keyframes cut {
+    from {
+      clip-path: polygon(0% 0%, 0% 0%, -20% 100%, 0% 100%);
+    }
+    to {
+      clip-path: polygon(0% 0%, 120% 0%, 100% 100%, 0% 100%);
     }
   }
 

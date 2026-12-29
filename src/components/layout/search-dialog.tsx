@@ -1,6 +1,6 @@
 "use client";
 
-import { Search, X } from "lucide-react";
+import { ArrowRight, Search, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Route } from "next";
@@ -71,12 +71,17 @@ export function SearchDialog({ entries }: { entries: SearchEntry[] }) {
             <ul className="mt-3 grid gap-x-6 md:grid-cols-2">
               {results.map((entry) => (
                 <li key={entry.href}>
-                  <Link href={entry.href} onClick={close} className="flex items-center gap-4 rounded-md p-2 transition-colors duration-200 hoverable:hover:bg-carbon">
+                  <Link href={entry.href} onClick={close} className="group flex items-center gap-4 rounded-md p-2 transition-colors duration-200 hoverable:hover:bg-carbon">
                     <Image src={entry.image.src} alt="" sizes="6rem" className="aspect-[3/2] w-24 shrink-0 rounded-sm object-cover" />
                     <span className="min-w-0">
                       <span className="block font-medium">{entry.title}</span>
                       <span className="block text-sm text-steel">{entry.meta}</span>
                     </span>
+                    <ArrowRight
+                      aria-hidden
+                      strokeWidth={1.75}
+                      className="mr-2 ml-auto size-4.5 -translate-x-2 text-lime opacity-0 transition-[translate,opacity] duration-250 ease-velocity group-focus-visible:translate-x-0 group-focus-visible:opacity-100 hoverable:group-hover:translate-x-0 hoverable:group-hover:opacity-100"
+                    />
                   </Link>
                 </li>
               ))}

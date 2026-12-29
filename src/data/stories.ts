@@ -15,7 +15,7 @@ export interface Story {
   excerpt: string;
   lead: string;
   cover: AssetImage;
-  /** Keeps the subject in frame when the cover is cropped to a wide banner. */
+  /** Keeps the subject in frame when the cover is cropped, both to a wide banner and to a phone. */
   coverPosition: string;
   /** Image used in listings, where the crop differs from the article cover. */
   teaser: AssetImage;
@@ -58,7 +58,7 @@ export const STORIES: readonly Story[] = [
     excerpt: "A different expression of movement, shaped by rock and root.",
     lead: "The Rift is a different expression of movement. Wide trail tires, a full-suspension architecture and a wide-range drivetrain define a bicycle intended for changing terrain.",
     cover: getCampaign("trail-landscape"),
-    coverPosition: "80% 60%",
+    coverPosition: "96% 60%",
     teaser: getMaster("trail-rift", "front-view"),
     sections: [
       {

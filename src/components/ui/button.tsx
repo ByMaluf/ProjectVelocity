@@ -8,19 +8,15 @@ type Variant = "primary" | "secondary";
 
 const className = (variant: Variant, extra?: string) => cn(styles.button, styles[variant], extra);
 
-interface ButtonLinkProps<T extends string> {
+interface ButtonLinkProps<T extends string> extends Pick<ComponentProps<typeof Link>, "onClick" | "transitionTypes"> {
   href: Route<T>;
   variant?: Variant;
   className?: string;
   children: ReactNode;
 }
 
-export function ButtonLink<T extends string>({ href, variant = "primary", className: extra, children }: ButtonLinkProps<T>) {
-  return (
-    <Link href={href} className={className(variant, extra)}>
-      {children}
-    </Link>
-  );
+export function ButtonLink<T extends string>({ variant = "primary", className: extra, ...props }: ButtonLinkProps<T>) {
+  return <Link className={className(variant, extra)} {...props} />;
 }
 
 export function Button({ variant = "primary", className: extra, type = "button", ...props }: ComponentProps<"button"> & { variant?: Variant }) {

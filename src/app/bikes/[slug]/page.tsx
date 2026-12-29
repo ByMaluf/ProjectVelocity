@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProductPage } from "@/components/bike/product-page";
+import { PageTransition } from "@/components/motion/page-transition";
 import { PageIntro } from "@/components/ui/page-intro";
 import { BIKES, CATEGORIES, findBike, findCategory } from "@/data/bikes";
 import { Catalog } from "@/features/catalog/catalog";
@@ -36,15 +37,20 @@ export default async function BikeOrCategoryPage({ params }: PageProps<"/bikes/[
   const { slug } = await params;
 
   const bike = findBike(slug);
-  if (bike) return <ProductPage bike={bike} />;
+  if (bike)
+    return (
+      <PageTransition>
+        <ProductPage bike={bike} />
+      </PageTransition>
+    );
 
   const category = findCategory(slug);
   if (!category) notFound();
 
   return (
-    <>
+    <PageTransition>
       <PageIntro title={category.title} lead={category.description} />
       <Catalog bikes={BIKES.map(toSummary)} categories={CATEGORIES.map(({ slug, label }) => ({ slug, label }))} category={category.slug} />
-    </>
+    </PageTransition>
   );
 }

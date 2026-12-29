@@ -276,9 +276,22 @@ A [Home](pages/home-page.md) refina a antiga arquitetura conceitual; [Motion](mo
 
 - **Linha da Vector como motivo da interface.** A linha lime do quadro, horizontal e depois diagonal, orienta a narrativa de engenharia, o seletor de modelos e o hover dos botões.
 - **Pin com `position: sticky`.** O pin do GSAP deslocava o painel em rolagem rápida (CLS medido de 1,3 a 3,5). O ScrollTrigger segue controlando linha, imagem e capítulo ativo; o CSS apenas segura o painel.
-- **Crossfade por tempo.** O scroll decide o capítulo e a transição sempre termina, para ninguém parar entre duas fotos sobrepostas.
+- **Crossfade por tempo.** O scroll decide o capítulo e a transição sempre termina, para ninguém parar entre duas fotos sobrepostas. *Substituído no mesmo dia pelo corte guiado pela rolagem; veja a seção seguinte.*
 - **Categoria e produto dividem `/bikes/[slug]`.** Um teste garante que os slugs não colidem.
 - **Newsletter omitida**, como a especificação da Home permite. Não há formulário que colete dados.
 - **Assistência só aparece como prioridade no Bike Finder** depois que a pessoa pede motor. O resultado avisa que a Pulse não é indicada para trilhas técnicas.
 - **TypeScript 6 e ESLint 9**, porque os plugins usados ainda não suportam as versões seguintes.
 - **Imagens servidas em WebP** pelo otimizador do Next a partir dos PNGs oficiais, que permanecem intactos. Um teste compara os 32 Masters com o manifesto, byte a byte.
+
+## Refinamento visual e motion (2026-12-29)
+
+- **O corte do logo como aresta única.** Toda foto, seção, capítulo e página entra pela mesma inclinação. Isso dá unidade a movimentos diferentes sem repetir o fade da primeira versão. O comportamento completo está nas [Motion Guidelines v2](motion-guidelines.md).
+- **Busca do catálogo em memória, URL como espelho.** O campo era controlado por `useSearchParams`. O Next aplica `history.replaceState` em uma transição de baixa prioridade, então o React devolvia o texto antigo ao campo e a tecla seguinte partia dele. Atrasar só a escrita na URL não bastaria, porque a leitura continuaria defasada. O estado passou a ser síncrono (`search-state.ts`), com as escritas na URL agrupadas em 180 ms, e só navegações reais voltam da URL para o campo.
+- **Corte guiado pela rolagem na Engineering.** O crossfade por tempo separava a imagem do gesto. Com o corte, parar no meio mostra duas fotos lado a lado, nunca sobrepostas, e a volta é idêntica à ida. O texto continua com tempo próprio, porque meia frase não se lê.
+- **`clip-path` aceito, apesar da preferência por `transform` e `opacity`.** O corte não existe sem ele. Em GPU integrada, a rolagem da Home manteve média de 8,3 a 8,5 ms por quadro, sem deslocar o layout.
+- **Transições de página com a View Transitions API**, pelo `<ViewTransition>` do React. A alternativa com Motion exigiria manter a página antiga montada e atrasar a rota. Onde a API não existe, a página apenas troca. Voltar e Avançar não animam: é o comportamento do React, e preserva a posição de rolagem.
+- **Hero parado por CSS, não por script.** A próxima seção sobe sobre ele com `position: sticky`, sem trilho extra de rolagem.
+- **Uma ferramenta por elemento.** CSS nas entradas, Motion em rolagem e ponteiro, GSAP só na Engineering. Quando dividem uma cena, cada uma escreve no próprio elemento.
+- **Entrada do hero encurtada depois de medir.** A primeira versão da sequência deixava a tela pronta mais tarde que a página anterior. Os tempos foram reduzidos até ficar mais rápida que ela, no desktop e no celular.
+- **Luz da página de produto feita com a própria foto.** O fundo ao redor da imagem usa a prévia desfocada que o Next já gera, sem arquivo novo e sem tocar nos Masters.
+- **Nenhuma dependência adicionada.** A reordenação de listas usa a Web Animations API em um hook próprio (`use-flip.ts`).

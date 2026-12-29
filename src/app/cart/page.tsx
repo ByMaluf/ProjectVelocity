@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageTransition } from "@/components/motion/page-transition";
 import { PageIntro } from "@/components/ui/page-intro";
 import { BIKES } from "@/data/bikes";
 import { CartView } from "@/features/cart/cart-view";
@@ -12,11 +13,11 @@ export const metadata: Metadata = {
 
 export default function CartPage() {
   return (
-    <>
+    <PageTransition>
       <PageIntro title="Your selection" />
       <div className="shell pb-(--section)">
         <CartView bikes={BIKES.map(toSummary)} />
       </div>
-    </>
+    </PageTransition>
   );
 }

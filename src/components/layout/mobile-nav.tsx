@@ -40,8 +40,8 @@ export function MobileNav({ bikes }: { bikes: BikeSummary[] }) {
 
           <nav aria-label="Mobile" className="flex flex-1 flex-col justify-between gap-10 pt-4">
             <ul>
-              {bikes.map((bike) => (
-                <li key={bike.slug} className="border-b border-line">
+              {bikes.map((bike, index) => (
+                <li key={bike.slug} className="animate-settle border-b border-line" style={{ animationDelay: `${80 + index * 55}ms` }}>
                   <Link href={`/bikes/${bike.slug}`} onClick={close} className="flex items-baseline justify-between gap-4 py-3">
                     <span className="display text-[3.25rem] leading-none">{bike.model}</span>
                     <span className="text-sm text-steel">{bike.categoryLabel}</span>

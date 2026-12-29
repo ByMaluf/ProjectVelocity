@@ -1,28 +1,24 @@
 "use client";
 
-import { m, useScroll, useTransform, type MotionValue } from "motion/react";
+import { m, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
+import { cn } from "@/lib/cn";
 import { useMediaQuery } from "@/lib/use-media-query";
+import styles from "./lit-text.module.css";
 
-/** Words light up with scroll position. Fully lit on the server and with reduced motion. */
+/**
+ * A slanted light crosses the words with the scroll, as it does the bike in the hero.
+ * Plain solid text on the server and with reduced motion.
+ */
 export function LitText({ children }: { children: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const enabled = useMediaQuery("(prefers-reduced-motion: no-preference)");
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.85", "end 0.5"] });
-  const words = children.split(" ");
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.92", "end 0.55"] });
+  const backgroundPosition = useTransform(scrollYProgress, [0, 1], ["100% 0%", "0% 0%"]);
 
   return (
-    <span ref={ref} className="block">
-      {words.map((word, index) => (
-        <Word key={index} progress={scrollYProgress} range={[index / words.length, (index + 1) / words.length]} enabled={enabled}>
-          {index < words.length - 1 ? `${word} ` : word}
-        </Word>
-      ))}
-    </span>
+    <m.span ref={ref} className={cn(styles.text, enabled && styles.lit)} style={enabled ? { backgroundPosition } : undefined}>
+      {children}
+    </m.span>
   );
-}
-
-function Word({ children, progress, range, enabled }: { children: string; progress: MotionValue<number>; range: [number, number]; enabled: boolean }) {
-  const opacity = useTransform(progress, range, [0.22, 1]);
-  return <m.span style={enabled ? { opacity } : undefined}>{children}</m.span>;
 }
