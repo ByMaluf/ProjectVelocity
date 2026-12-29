@@ -1,156 +1,131 @@
-# ProjectVelocity
+<p align="center">
+  <img src="src/app/opengraph-image.jpg" alt="Aero Vector, a bicicleta de estrada da Velocity, em um estúdio escuro ao lado do logo da marca" width="100%">
+</p>
 
-Projeto fictício de portfólio para uma fabricante premium de bicicletas chamada **Velocity**.
+# Velocity — Built for Motion.
 
-Design e desenvolvimento: [Brenno Maluf](https://portfolio-by-maluf.vercel.app/).
+Site de uma fabricante premium de bicicletas que não existe. A marca, os quatro modelos, o design system e o frontend foram criados do zero para este projeto de portfólio.
 
-> **Velocity — Built for Motion.**
+Design e desenvolvimento: [Brenno Maluf](https://portfolio-by-maluf.vercel.app/)
 
-O objetivo é construir uma experiência digital de fabricante premium — não apenas uma loja — com forte foco em **frontend moderno, UI/UX, motion design, storytelling de produto, arquitetura realista de catálogo e consistência visual de marca**.
+**Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Motion · GSAP**
 
-## Status atual
+## O projeto
 
-- Identidade visual principal definida.
-- Logo oficial e ícones em SVG definidos.
-- Paleta e tipografia aprovadas.
-- Layout System v1 aprovado.
-- Component System v1 aprovado provisoriamente.
-- Stack técnica definida.
-- Quatro linhas e quatro modelos iniciais definidos.
-- Processo de Vehicle Bible definido.
-- **Vehicle Bible 01 — Velocity Aero Vector v1.2 oficial / frozen baseline.**
-- **Aero Vector — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório.**
-- **Trail Rift — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório**. A [Vehicle Bible v1.1](docs/vehicle-bibles/trail-rift.md) registra o [Side Profile](assets/bikes/trail/rift/master/trail-rift-side-profile-master.png), a [Front 3/4](assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png), a [Rear 3/4](assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png), a [Front View](assets/bikes/trail/rift/master/trail-rift-front-view-master.png), o [Frame / Suspension Detail](assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png), o [Cockpit Detail](assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png), o [Wheel / Brake Detail](assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png) e o [Drivetrain Detail](assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png). Consulte o [registro dos oito Masters](assets/bikes/trail/rift/master/README.md).
-- **Urban Flow — 8/8 Masters aprovados**. [Vehicle Bible 03 v1.0](docs/vehicle-bibles/urban-flow.md) oficial; [Side Profile Master](assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) e [Front 3/4 Master](assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png), [Rear 3/4 Master](assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png), [Front View Master](assets/bikes/urban/flow/master/urban-flow-front-view-master.png), [Frame Detail Master](assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png), [Cockpit Detail Master](assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png) e [Wheel / Brake Detail Master](assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png) e [Drivetrain Detail Master](assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png) aprovados. [Registro de Masters](assets/bikes/urban/flow/master/README.md). Conjunto completo.
-- **E-Line Pulse — 8/8 Masters aprovados**. [Vehicle Bible v1.0](docs/vehicle-bibles/e-line-pulse.md) oficial; [Side Profile Master](assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png), [Front 3/4 Master](assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png), [Rear 3/4 Master](assets/bikes/e-line/pulse/master/e-line-pulse-rear-3-4-master.png), [Front View Master](assets/bikes/e-line/pulse/master/e-line-pulse-front-view-master.png), [Frame / Motor & Battery Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-frame-motor-battery-detail-master.png), [Cockpit Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-cockpit-detail-master.png), [Wheel / Brake Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-wheel-brake-detail-master.png) e [Drivetrain Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-drivetrain-detail-master.png) aprovados. [Registro de Masters](assets/bikes/e-line/pulse/master/README.md). Conjunto completo.
-- **Fase de Master Assets concluída: 4/4 bicicletas, 32/32 Masters oficiais.** Photography Bible, direção da Home, motion, escopo de páginas, conteúdo inicial e quatro assets complementares preparados para implementação.
-- **Primeira versão do site implementada** na branch `feature/initial-implementation`, em avaliação. Home, catálogo, quatro páginas de produto e páginas complementares funcionam localmente; ainda sem merge na `main` e sem deploy. Veja [Rodar o projeto](#rodar-o-projeto).
+A ideia foi fugir da loja virtual comum e construir a experiência de marca que uma fabricante de verdade teria: a bicicleta como protagonista, narrativa guiada pela rolagem e movimento com função. Tudo isso sem abrir mão de um site rápido, acessível e completo no celular.
 
-## Produtos da primeira versão
+A interface está em inglês, como seria a de uma marca global. A documentação está em português.
 
-| Linha | Categoria | Modelo inicial |
-| --- | --- | --- |
-| **Velocity Aero** | Road / Performance | **Vector** |
-| **Velocity Trail** | MTB / Trail | **Rift** |
-| **Velocity Urban** | Urbana | **Flow** |
-| **Velocity E-Line** | Elétrica | **Pulse** |
+## As bicicletas
 
-### Regra de escopo
+| | |
+| :---: | :---: |
+| <img src="public/og/aero-vector.jpg" alt="Detalhe do quadro de carbono da Aero Vector"><br>**Aero Vector**<br>Estrada · carbono · 2×12 eletrônico | <img src="public/og/trail-rift.jpg" alt="Detalhe da suspensão traseira da Trail Rift"><br>**Trail Rift**<br>Trilha · suspensão 150/140 mm · 1×12 sem fio |
+| <img src="public/og/urban-flow.jpg" alt="Detalhe do quadro prata da Urban Flow"><br>**Urban Flow**<br>Cidade · alumínio 6061 · correia | <img src="public/og/e-line-pulse.jpg" alt="Detalhe do quadro azul e do motor da E-Line Pulse"><br>**E-Line Pulse**<br>Elétrica · motor de 250 W · bateria de 500 Wh |
 
-A primeira versão oficial terá **4 linhas + 4 modelos + 4 bicicletas**. Variantes como `Vector RS`, `Vector Pro`, `Rift X` etc. ficam reservadas para uma fase posterior, depois de a primeira versão do projeto estar pronta.
+Cada modelo tem uma Vehicle Bible, documento que fixa geometria, materiais, cores e especificações ([veja a da Aero Vector](docs/vehicle-bibles/aero-vector.md)). O site só mostra o que está nela.
 
-## Stack oficial
+## O que tem no site
 
-> **Velocity será construída com Next.js + React + TypeScript + Tailwind CSS, priorizando UI/UX, motion design e frontend moderno. Motion será a biblioteca principal de animação, com GSAP reservado para experiências avançadas de scroll.**
+- **Home cinematográfica:** hero com profundidade no ponteiro, seletor dos quatro modelos, história de engenharia em quatro capítulos e a campanha da Trail Rift em vídeo.
+- **Catálogo:** busca, filtros e ordenação guardados na URL, então o link pode ser compartilhado e sobrevive a recarregar a página.
+- **Páginas de produto:** galeria com oito vistas, destaques técnicos e especificações.
+- **Bike Finder:** três perguntas, uma recomendação e o motivo dela.
+- **Conteúdo:** Technology, dois artigos em Stories e About.
+- **Carrinho e checkout de demonstração:** funcionam no navegador, sem pagamento, conta ou coleta de dados.
 
-- Next.js / App Router
-- React
-- TypeScript
-- Tailwind CSS
-- Motion
-- GSAP, apenas para scroll avançado
-- Lucide React
-- Embla Carousel
-- Vercel
+<p align="center">
+  <a href="public/videos/campaigns/home/trail-rift-fpv.mp4"><img src="assets/campaigns/home/web/trail-rift-fpv-poster.webp" alt="Ciclista descendo uma trilha de pedras na Trail Rift, com montanhas ao fundo" width="100%"></a>
+  <br>
+  <sub>Primeiro quadro do filme da campanha "Beyond the road." Clique para ver o vídeo.</sub>
+</p>
 
-## Rodar o projeto
+## Decisões que valem a leitura
+
+- **Uma forma para todo o movimento.** O corte inclinado do logo é a aresta por onde fotos, seções e páginas entram em cena. Animações diferentes parecem parte da mesma marca.
+- **A rolagem conduz, nunca prende.** Na seção de engenharia, a posição da rolagem define o corte entre as fotos. Dá para parar no meio, voltar ou pular, e a imagem acompanha.
+- **`position: sticky` no lugar do pin do GSAP.** O pin deslocava o layout em rolagem rápida. O GSAP continua calculando a animação, mas quem segura o painel é o CSS.
+- **Busca que não perde letras.** O campo lia o texto da URL, que o Next atualiza com baixa prioridade, e uma digitação rápida se atropelava. O estado passou para a memória e a URL virou um espelho dele.
+- **Vídeo sob controle.** O filme só é baixado quando a seção se aproxima e respeita economia de dados, rede lenta e movimento reduzido. Uma pausa feita pela pessoa vale até ela apertar Play.
+- **Movimento reduzido de verdade.** Com essa preferência ligada, nenhuma animação roda sozinha, e todo o conteúdo continua na página.
+
+Os motivos e as medições estão no [Decisions Log](docs/11-decisions-log.md). O comportamento de cada animação está nas [Motion Guidelines](docs/motion-guidelines.md).
+
+## Tecnologias
+
+| Área | Ferramentas |
+| --- | --- |
+| Base | Next.js (App Router), React, TypeScript em modo estrito |
+| Estilo | Tailwind CSS com tokens próprios da marca, CSS Modules nas cenas mais complexas |
+| Movimento | Motion para a interface, GSAP ScrollTrigger só na seção de engenharia, View Transitions entre páginas |
+| Componentes | Embla Carousel, Lucide React |
+| Qualidade | Vitest, Playwright, axe, ESLint |
+
+## Rodar localmente
 
 Requer Node.js 22.12 ou superior.
 
 ```bash
+git clone https://github.com/ByMaluf/ProjectVelocity.git
+cd ProjectVelocity
 npm install
-npm run dev        # desenvolvimento em http://localhost:3000
+npm run dev
 ```
+
+O site abre em `http://localhost:3000`.
 
 | Comando | O que faz |
 | --- | --- |
 | `npm run build` e `npm start` | build de produção e execução local |
 | `npm run check` | lint, TypeScript, testes unitários e build |
 | `npm run test:e2e` | testes no navegador contra o build de produção (rode `npm run build` antes) |
-| `node scripts/build-social-images.mjs` | refaz as imagens de compartilhamento e o ícone Apple a partir dos assets oficiais |
+| `node scripts/build-social-images.mjs` | refaz as imagens de compartilhamento e o ícone Apple |
 
-Os testes e2e usam o Google Chrome instalado. Para usar o Chromium do Playwright: `npx playwright install chromium` e `PW_CHANNEL=chromium`.
+Os testes de navegador usam o Google Chrome instalado. Para usar o Chromium do Playwright, rode `npx playwright install chromium` e defina `PW_CHANNEL=chromium`.
 
-No deploy, defina `NEXT_PUBLIC_SITE_URL` com o domínio. Sem essa variável o site se comporta como prévia: não gera URLs canônicas nem sitemap e pede para não ser indexado.
+No deploy, defina `NEXT_PUBLIC_SITE_URL` com o domínio. Sem essa variável, o site se comporta como prévia: não gera URLs canônicas nem sitemap e pede para não ser indexado.
 
-### Estrutura do código
+## Qualidade
+
+Os testes de navegador rodam contra o build de produção, em desktop e celular, e cobrem:
+
+- todas as páginas, com verificação automática de acessibilidade (axe, regras WCAG 2.2 AA), erros no console e links internos;
+- os fluxos principais, com teclado, foco e botão Voltar;
+- as animações, incluindo rolagem rápida, interrupções e movimento reduzido;
+- telas de 320 px até ultrawide, sem rolagem horizontal;
+- conteúdo e navegação sem JavaScript.
+
+## Estrutura
 
 | Pasta | Conteúdo |
 | --- | --- |
 | `src/app` | rotas, metadata, 404 e erro |
 | `src/components` | `home`, `bike`, `layout`, `motion` e `ui` |
-| `src/features` | carrinho demo, catálogo, busca e Bike Finder |
-| `src/data` | bicicletas, histórias e tecnologia, a partir das Vehicle Bibles e do conteúdo v1 |
-| `src/lib` | mapa de assets ligado ao manifesto, fontes e utilitários |
+| `src/features` | carrinho, catálogo, busca e Bike Finder |
+| `src/data` | bicicletas, histórias e tecnologia |
+| `src/lib` | mapa de assets, fontes e utilitários |
 | `tests` | `unit` (Vitest) e `e2e` (Playwright e axe) |
-
-## Referências da implementação
-
-[CLAUDE.md](CLAUDE.md) é a instrução central do agente de implementação.
-
-- [Home Page v1](docs/pages/home-page.md)
-- [Motion Guidelines](docs/motion-guidelines.md)
-- [Photography Bible](docs/photography/photography-bible.md)
-- [Especificação de páginas e fluxos](docs/pages/site-page-specs.md)
-- [Conteúdo v1](docs/content-v1.md)
-- [Registro de assets](docs/asset-manifest.md) / [JSON](docs/asset-manifest.json)
-- [Plano de implementação](docs/implementation-plan.md)
+| `assets` | imagens oficiais, marca e campanha |
+| `docs` | marca, design system, produto e decisões |
 
 ## Documentação
 
-- [01 — Project Brief](docs/01-project-brief.md)
-- [02 — Site Architecture](docs/02-site-architecture.md)
-- [03 — Technical Stack](docs/03-technical-stack.md)
-- [04 — Brand Guidelines](docs/04-brand-guidelines.md)
-- [05 — Design System](docs/05-design-system.md)
-- [06 — Component System](docs/06-component-system.md)
-- [07 — Product Catalog](docs/07-product-catalog.md)
-- [08 — Asset Strategy](docs/08-asset-strategy.md)
-- [09 — Vehicle Bible Process](docs/09-vehicle-bible-process.md)
-- [10 — Roadmap](docs/10-roadmap.md)
-- [11 — Decisions Log](docs/11-decisions-log.md)
-- [Vehicle Bible 01 — Aero Vector](docs/vehicle-bibles/aero-vector.md)
-- [Vehicle Bible 02 — Trail Rift](docs/vehicle-bibles/trail-rift.md)
-- [Vehicle Bible 03 — Urban Flow](docs/vehicle-bibles/urban-flow.md)
-- [Vehicle Bible 04 — E-Line Pulse](docs/vehicle-bibles/e-line-pulse.md)
-- [Master Asset Registry — E-Line Pulse](assets/bikes/e-line/pulse/master/README.md)
-- [Master Asset Registry — Urban Flow](assets/bikes/urban/flow/master/README.md)
-- [Master Asset Registry — Trail Rift](assets/bikes/trail/rift/master/README.md)
-- [Master Asset Registry — Aero Vector](assets/bikes/aero/vector/master/README.md)
-- [Master Asset — Aero Vector Side Profile](docs/master-assets/aero-vector-side-profile-master.md)
-- [Master Asset — Aero Vector Drivetrain Detail](docs/master-assets/aero-vector-drivetrain-detail-master.md)
+- **Marca e interface:** [Brand Guidelines](docs/04-brand-guidelines.md), [Design System](docs/05-design-system.md), [Component System](docs/06-component-system.md), [Motion Guidelines](docs/motion-guidelines.md), [Photography Bible](docs/photography/photography-bible.md)
+- **Produto:** [Project Brief](docs/01-project-brief.md), [Catálogo](docs/07-product-catalog.md), [Home](docs/pages/home-page.md), [Páginas e fluxos](docs/pages/site-page-specs.md), [Conteúdo](docs/content-v1.md)
+- **Vehicle Bibles:** [Aero Vector](docs/vehicle-bibles/aero-vector.md), [Trail Rift](docs/vehicle-bibles/trail-rift.md), [Urban Flow](docs/vehicle-bibles/urban-flow.md), [E-Line Pulse](docs/vehicle-bibles/e-line-pulse.md)
+- **Imagens oficiais:** [Aero Vector](assets/bikes/aero/vector/master/README.md), [Trail Rift](assets/bikes/trail/rift/master/README.md), [Urban Flow](assets/bikes/urban/flow/master/README.md), [E-Line Pulse](assets/bikes/e-line/pulse/master/README.md), [manifesto de assets](docs/asset-manifest.md)
+- **Técnica e histórico:** [Stack](docs/03-technical-stack.md), [Arquitetura](docs/02-site-architecture.md), [Plano de implementação](docs/implementation-plan.md), [Decisions Log](docs/11-decisions-log.md), [Roadmap](docs/10-roadmap.md), [Changelog](CHANGELOG.md)
 
-## Aero Vector — Master Asset Set
+## Sobre as imagens e a marca
 
-A Aero Vector possui **8 Masters oficiais**:
+A Velocity é fictícia e não tem relação com nenhuma empresa real. As bicicletas não estão à venda, e as especificações são conceituais.
 
-1. `aero-vector-side-profile-master.png`
-2. `aero-vector-front-3-4-master.png`
-3. `aero-vector-rear-3-4-master.png`
-4. `aero-vector-front-view-master.png`
-5. `aero-vector-frame-detail-master.png`
-6. `aero-vector-cockpit-detail-master.png`
-7. `aero-vector-wheel-brake-detail-master.png`
-8. `aero-vector-drivetrain-detail-master.png`
+As imagens das bicicletas foram geradas com IA a partir das Vehicle Bibles e revisadas uma a uma. São 32 imagens oficiais, oito por modelo. O logo e os grafismos vêm dos SVGs da marca, [aplicados sobre as imagens](docs/13-brand-application-workflow.md) em vez de desenhados pelo gerador.
 
-Todos os source PNGs estão em:
+## Uso
 
-`assets/bikes/aero/vector/master/`
+O código e as imagens estão públicos para leitura e avaliação. O projeto não tem licença aberta, então fale comigo antes de reutilizar qualquer parte. As fontes Barlow Condensed e Inter seguem a SIL Open Font License, com os textos em [`src/fonts`](src/fonts).
 
-Esses assets, em conjunto com a Vehicle Bible e os assets oficiais de marca, formam a referência visual obrigatória da Aero Vector.
+---
 
-## Princípio de implementação responsiva
-
-Evitar medidas rígidas em `px` como regra de implementação. Preferir unidades fluidas/relativas como:
-
-- `rem`
-- `em`
-- `%`
-- `fr`
-- `vw`
-- `vh` / `svh`
-- `clamp()`
-- `min()`
-- `max()`
-
-O layout responsivo deve **recompor** a interface, não apenas reduzir o desktop.
+Feito por [Brenno Maluf](https://portfolio-by-maluf.vercel.app/).
