@@ -1,0 +1,238 @@
+/* Mobile first: copy, then the complete bike on its own stage. */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-top: calc(var(--header) + 1.25rem);
+}
+
+.copy {
+  padding-inline: var(--gutter);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(5.5rem, 29vw, 11rem);
+  line-height: 0.82;
+  letter-spacing: -0.015em;
+  margin-left: -0.03em;
+}
+
+.line {
+  display: block;
+  /* Clips the entrance, with room for the tops of the letters. */
+  overflow: hidden;
+  padding-top: 0.06em;
+  margin-top: -0.06em;
+}
+
+.line > span {
+  display: inline-block;
+  animation: rise 850ms var(--ease-velocity) backwards;
+}
+
+.line:nth-child(2) > span {
+  animation-delay: 80ms;
+}
+
+.line:nth-child(3) > span {
+  animation-delay: 160ms;
+}
+
+.details {
+  margin-top: 1.5rem;
+  animation: settle 700ms 260ms var(--ease-velocity) backwards;
+}
+
+.scene {
+  position: relative;
+  margin-top: 1rem;
+  overflow: hidden;
+  padding-bottom: 5%;
+}
+
+.stage {
+  position: absolute;
+  inset: 0;
+  animation: light 900ms ease-out backwards;
+}
+
+.stage img {
+  object-fit: cover;
+  object-position: 82% 100%;
+}
+
+.falloff {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, var(--color-black), transparent 28%),
+    linear-gradient(to top, var(--color-black), transparent 22%);
+}
+
+.bike {
+  position: relative;
+  width: 104%;
+  margin-left: -1%;
+}
+
+.bike img {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.roll {
+  position: relative;
+  animation: roll 900ms 60ms var(--ease-velocity) backwards;
+}
+
+/* Contact shadows, placed on the two tire patches of the cutout. */
+.shadow,
+.contactRear,
+.contactFront {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.shadow {
+  left: 9%;
+  top: 80%;
+  width: 78%;
+  height: 15%;
+  rotate: 12deg;
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.82), rgb(0 0 0 / 0.5) 45%, transparent);
+}
+
+.contactRear {
+  left: 9%;
+  top: 78.6%;
+  width: 21%;
+  height: 4.4%;
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.95), rgb(0 0 0 / 0.6) 50%, transparent);
+}
+
+.contactFront {
+  left: 57%;
+  top: 92.4%;
+  width: 26%;
+  height: 5.2%;
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.95), rgb(0 0 0 / 0.6) 50%, transparent);
+}
+
+.specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  padding: 0.75rem var(--gutter) 0;
+  font-size: 0.875rem;
+  color: var(--color-steel);
+}
+
+/* Wide: one full-bleed frame, type on the left and the bike lit from the right. */
+@media (min-width: 64rem) and (min-aspect-ratio: 11/10) {
+  .hero {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-height: 100svh;
+    padding-top: var(--header);
+  }
+
+  .copy {
+    position: relative;
+    z-index: 1;
+    align-self: center;
+    justify-self: start;
+    padding-block: 1.5rem;
+  }
+
+  .title {
+    font-size: clamp(5rem, min(12vw, 23svh), 18rem);
+  }
+
+  .details {
+    margin-top: clamp(1.25rem, 3.4svh, 2.25rem);
+  }
+
+  .scene {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .stage {
+    inset: -2% -2% 0;
+  }
+
+  .stage img {
+    object-position: 100% 62%;
+  }
+
+  .falloff {
+    background:
+      linear-gradient(to right, rgb(10 10 10 / 0.72), transparent 46%),
+      linear-gradient(to bottom, rgb(10 10 10 / 0.7), transparent 20%),
+      linear-gradient(to top, var(--color-black), transparent 16%);
+  }
+
+  .bike {
+    position: absolute;
+    right: max(-1vw, (100vw - 175svh) / 2 - 8vw);
+    bottom: 3svh;
+    width: min(63vw, 112svh);
+    margin: 0;
+  }
+
+  .specs {
+    position: relative;
+    z-index: 1;
+    padding-block: 0 2rem;
+    color: rgb(245 245 243 / 0.72);
+    animation: settle 700ms 380ms var(--ease-velocity) backwards;
+  }
+}
+
+/* Short windows: everything still fits above the fold. */
+@media (min-width: 64rem) and (min-aspect-ratio: 11/10) and (max-height: 45rem) {
+  .title {
+    font-size: clamp(4.5rem, min(12vw, 18.5svh), 18rem);
+  }
+
+  .copy {
+    padding-block: 0.75rem;
+  }
+
+  .specs {
+    padding-bottom: 1.25rem;
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(105%);
+  }
+}
+
+@keyframes settle {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}
+
+@keyframes light {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes roll {
+  from {
+    opacity: 0;
+    transform: translateX(-6%);
+  }
+}

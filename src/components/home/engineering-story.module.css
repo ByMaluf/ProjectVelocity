@@ -1,0 +1,155 @@
+/* Default: stacked chapters. Phones, short windows, reduced motion and no-JS all get this. */
+.chapters {
+  display: grid;
+  gap: clamp(4rem, 9vw, 7rem);
+}
+
+.photo {
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+}
+
+.copy {
+  padding: 1.75rem var(--gutter) 0;
+}
+
+.line,
+.nav {
+  display: none;
+}
+
+@media (min-width: 48rem) {
+  .chapter {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+  }
+
+  .chapter:nth-child(even) .photo {
+    order: 2;
+  }
+
+  .copy {
+    padding-top: 0;
+  }
+}
+
+/* Keep in sync with PINNED in engineering-story.tsx. */
+@media (min-width: 64rem) and (min-height: 34rem) and (min-aspect-ratio: 11/10) and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .track:not([data-stacked]) {
+    /* One screen for the panel plus three of travel. */
+    height: 400svh;
+
+    .panel {
+      position: sticky;
+      top: 0;
+      height: 100svh;
+      overflow: hidden;
+      background: var(--color-graphite);
+    }
+
+    .chapters,
+    .chapter {
+      display: block;
+    }
+
+    /* The left edge leans like the head tube, where the bike's own Vector Line turns down. */
+    .photo {
+      --slant-ratio: 0.26;
+      position: absolute;
+      top: var(--header);
+      right: 0;
+      bottom: 0;
+      left: 33%;
+      clip-path: polygon(calc((100svh - var(--header)) * var(--slant-ratio)) 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .layer {
+      position: absolute;
+      inset: 0;
+      transition: opacity 550ms ease-in-out;
+    }
+
+    .layer[data-shown="false"] {
+      opacity: 0;
+    }
+
+    .image {
+      height: 100%;
+      object-fit: cover;
+      object-position: 60% 50%;
+      transform-origin: 60% 50%;
+    }
+
+    .copy {
+      position: absolute;
+      top: var(--header);
+      bottom: 6rem;
+      left: 0;
+      z-index: 1;
+      display: flex;
+      width: min(39vw, 44rem);
+      flex-direction: column;
+      justify-content: center;
+      padding: 0 0 0 var(--gutter);
+      transition:
+        opacity 420ms 160ms var(--ease-velocity),
+        transform 560ms 160ms var(--ease-velocity);
+    }
+
+    .copy:not([data-state="current"]) {
+      opacity: 0;
+      transition-duration: 200ms;
+      transition-delay: 0ms;
+    }
+
+    .copy[data-state="past"] {
+      transform: translateY(-2rem);
+    }
+
+    .copy[data-state="next"] {
+      transform: translateY(2rem);
+    }
+
+    .line {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: block;
+      width: 100%;
+      height: 100%;
+      fill: none;
+      stroke: var(--color-lime);
+      stroke-width: 0.1875rem;
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 1000;
+      pointer-events: none;
+    }
+
+    .nav {
+      position: absolute;
+      bottom: 2.25rem;
+      left: calc(var(--gutter) - 0.75rem);
+      z-index: 3;
+      display: flex;
+    }
+
+    .nav button {
+      min-height: 2.75rem;
+      padding: 0 0.75rem;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--color-steel);
+      transition: color 200ms ease-out;
+    }
+
+    .nav button:hover,
+    .nav button[aria-current] {
+      color: var(--color-white);
+    }
+  }
+}
