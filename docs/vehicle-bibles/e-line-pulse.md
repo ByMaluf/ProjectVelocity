@@ -1,6 +1,6 @@
 # Vehicle Bible 04 — Velocity E-Line Pulse
 
-**v1.0 · Referência visual oficial · 28/12/2026 · 1/8 Masters aprovados**
+**v1.0 · Referência visual oficial · 28/12/2026 · 2/8 Masters aprovados**
 
 ## 1. Identidade
 Velocity E-Line Pulse, bicicleta elétrica premium de pedal assistido para deslocamentos urbanos longos e trajetos de pavimento irregular. Combina mobilidade, autonomia e tecnologia integrada; não é uma Flow motorizada nem uma Rift com bateria. A ficha abaixo é a referência visual aprovada de um catálogo fictício; números são especificações nominais, não resultados de ensaio.
@@ -60,4 +60,10 @@ A proposta física foi refinada segundo o comentário do usuário sobre as solda
 
 - [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png), 1536 × 1024, blob `07cf57d7b23b7ed0cfeb96565236748a4d354be2`.
 - Publicado sem nova edição. Oclusão do pedal distante permanece ressalva fotográfica.
-- [Front 3/4](../prompts/e-line-pulse-front-3-4-master.md) é a próxima vista.
+- [Front 3/4](../prompts/e-line-pulse-front-3-4-master.md) aprovada.
+
+## 17. Front 3/4 Master oficial
+
+- [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png), 1536 × 1024, blob `af42689263444ffb63c1110b5b95cb8124ef7278`.
+- Aprovado sem nova edição; conserva a identidade visual v1.0. Oclusão parcial do braço distante e margem inferior curta, sem corte do pneu, registradas no [prompt e revisão](../prompts/e-line-pulse-front-3-4-master.md).
+- Próxima vista: [Rear 3/4](../prompts/e-line-pulse-rear-3-4-master.md), referenciada pelos dois Masters oficiais.

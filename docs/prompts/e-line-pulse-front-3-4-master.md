@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Front 3/4 Master
 
-**28/12/2026 · Candidata aguardando aprovação · 1/8 Masters aprovados**
+**28/12/2026 · Aprovada e publicada · 2/8 Masters aprovados**
 
 ## Referência única
 [Side Profile Master](../../assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png), PNG 1536 × 1024, blob `07cf57d7b23b7ed0cfeb96565236748a4d354be2`. Seguir a [Vehicle Bible v1.0](../vehicle-bibles/e-line-pulse.md) e [fluxo de marca](../13-brand-application-workflow.md). Não usar outros modelos como referência física.
@@ -22,4 +22,4 @@ A imagem candidata somente será publicada como Master após aprovação. Próxi
 - PNG 1536 × 1024, `e-line-pulse-front-3-4-candidate.png`, blob local `af42689263444ffb63c1110b5b95cb8124ef7278`.
 - Base gerada com o Side Profile oficial. Marca grafite e marcas dos aros aplicadas com geometria vetorial oficial, mais lettering PULSE e Pulse Signal; somente 3.925 de 1.572.864 pixels alterados em relação à base.
 - Cor, silhueta, motor, bateria, suspensão, farol, display, transmissão e estúdio visualmente próximos da referência. Ambos os pedais são visíveis, mas o braço do pedivela distante permanece parcialmente oculto, sem confirmação completa de sua conexão. Margem inferior dianteira menor que a prevista; pneu inteiro dentro do quadro.
-- Aguardando aprovação do usuário; não publicar candidata como Master automaticamente.
+- Aprovação confirmada pelo usuário em 28/12/2026. [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png) publicado sem nenhuma alteração, blob idêntico. Próxima: [Rear 3/4](e-line-pulse-rear-3-4-master.md).

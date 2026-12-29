@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- **E-Line Pulse — Front 3/4 Master aprovado (2/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png) 1536 × 1024, blob `af42689263444ffb63c1110b5b95cb8124ef7278`, preservado sem alterações. A [revisão](docs/prompts/e-line-pulse-front-3-4-master.md) registra aplicação vetorial oficial e oclusão parcial do pedivela distante. Próxima imagem: [Rear 3/4](docs/prompts/e-line-pulse-rear-3-4-master.md), documentada antes da geração com os dois Masters aprovados.
+
 - **E-Line Pulse — Side Profile Master (1/8) e Vehicle Bible v1.0 aprovados.** [Side Profile Master](assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png), PNG original 1536 × 1024, blob `07cf57d7b23b7ed0cfeb96565236748a4d354be2`. Próxima imagem: [Front 3/4](docs/prompts/e-line-pulse-front-3-4-master.md), documentada antes da geração.
 
 - **E-Line Pulse — candidata inicial refinada com marca.** Vehicle Bible v0.2 registra acabamento visual de soldas suavizadas; primeira candidata com grafismos oficiais aguardando aprovação. [Revisão](docs/prompts/e-line-pulse-side-profile-concept.md).
