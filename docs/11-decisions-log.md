@@ -271,3 +271,14 @@ O usuário aprovou a [Drivetrain Detail Master V01](../assets/bikes/e-line/pulse
 
 O usuário solicitou não criar séries extensivas de assets adicionais por modelo e autorizou prosseguir com a preparação completa, criar CLAUDE.md e passar a implementação ao Claude, com revisão posterior das preferências na UI. Adotou-se Aero Vector protagonista do hero e engineering, Trail Rift da campanha. Flow/Pulse usam Masters. Quatro complementares (stage, cutout, landscape, action) produzidos em uma tentativa cada; são candidatas editoriais não aprovadas individualmente, WebP derivados e PNGs origem, fallback Masters. O hero é composto em camadas animáveis, não exige vídeo/3D ou uma geração adicional com a bike inserida no ambiente. 
 A [Home](pages/home-page.md) refina a antiga arquitetura conceitual; [Motion](motion-guidelines.md) define narrativa scroll + microinterações; [Page Specs](pages/site-page-specs.md) coloca foco em Home, catálogo/produto, demais rotas demo; [Content v1](content-v1.md) mantém inglês como padrão inicial e ficha nominal sem alegação comercial. Decisões operacionais delegadas: não inventar preços/tamanhos, local demo cart/checkout sem cobrança, vídeo/3D e autenticação fora do caminho crítico até necessidade concreta. O [CLAUDE.md](../CLAUDE.md) é instrução central. Nenhuma alteração nas quatro Vehicle Bibles ou Masters. Código e validação browser ainda pendentes para Claude.
+
+## Implementação v1 (2026-12-29)
+
+- **Linha da Vector como motivo da interface.** A linha lime do quadro, horizontal e depois diagonal, orienta a narrativa de engenharia, o seletor de modelos e o hover dos botões.
+- **Pin com `position: sticky`.** O pin do GSAP deslocava o painel em rolagem rápida (CLS medido de 1,3 a 3,5). O ScrollTrigger segue controlando linha, imagem e capítulo ativo; o CSS apenas segura o painel.
+- **Crossfade por tempo.** O scroll decide o capítulo e a transição sempre termina, para ninguém parar entre duas fotos sobrepostas.
+- **Categoria e produto dividem `/bikes/[slug]`.** Um teste garante que os slugs não colidem.
+- **Newsletter omitida**, como a especificação da Home permite. Não há formulário que colete dados.
+- **Assistência só aparece como prioridade no Bike Finder** depois que a pessoa pede motor. O resultado avisa que a Pulse não é indicada para trilhas técnicas.
+- **TypeScript 6 e ESLint 9**, porque os plugins usados ainda não suportam as versões seguintes.
+- **Imagens servidas em WebP** pelo otimizador do Next a partir dos PNGs oficiais, que permanecem intactos. Um teste compara os 32 Masters com o manifesto, byte a byte.

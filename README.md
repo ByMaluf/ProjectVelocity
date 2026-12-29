@@ -22,7 +22,7 @@ O objetivo é construir uma experiência digital de fabricante premium — não 
 - **Urban Flow — 8/8 Masters aprovados**. [Vehicle Bible 03 v1.0](docs/vehicle-bibles/urban-flow.md) oficial; [Side Profile Master](assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) e [Front 3/4 Master](assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png), [Rear 3/4 Master](assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png), [Front View Master](assets/bikes/urban/flow/master/urban-flow-front-view-master.png), [Frame Detail Master](assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png), [Cockpit Detail Master](assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png) e [Wheel / Brake Detail Master](assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png) e [Drivetrain Detail Master](assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png) aprovados. [Registro de Masters](assets/bikes/urban/flow/master/README.md). Conjunto completo.
 - **E-Line Pulse — 8/8 Masters aprovados**. [Vehicle Bible v1.0](docs/vehicle-bibles/e-line-pulse.md) oficial; [Side Profile Master](assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png), [Front 3/4 Master](assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png), [Rear 3/4 Master](assets/bikes/e-line/pulse/master/e-line-pulse-rear-3-4-master.png), [Front View Master](assets/bikes/e-line/pulse/master/e-line-pulse-front-view-master.png), [Frame / Motor & Battery Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-frame-motor-battery-detail-master.png), [Cockpit Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-cockpit-detail-master.png), [Wheel / Brake Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-wheel-brake-detail-master.png) e [Drivetrain Detail Master](assets/bikes/e-line/pulse/master/e-line-pulse-drivetrain-detail-master.png) aprovados. [Registro de Masters](assets/bikes/e-line/pulse/master/README.md). Conjunto completo.
 - **Fase de Master Assets concluída: 4/4 bicicletas, 32/32 Masters oficiais.** Photography Bible, direção da Home, motion, escopo de páginas, conteúdo inicial e quatro assets complementares preparados para implementação.
-- **Handoff pronto.** A implementação deve começar pela Home moderna e cinematográfica conforme [CLAUDE.md](CLAUDE.md); não aguardar vídeo/3D ou novas imagens.
+- **Primeira versão do site implementada** na branch `feature/initial-implementation`, em avaliação. Home, catálogo, quatro páginas de produto e páginas complementares funcionam localmente; ainda sem merge na `main` e sem deploy. Veja [Rodar o projeto](#rodar-o-projeto).
 
 ## Produtos da primeira versão
 
@@ -51,9 +51,40 @@ A primeira versão oficial terá **4 linhas + 4 modelos + 4 bicicletas**. Varian
 - Embla Carousel
 - Vercel
 
-## Começar a implementação
+## Rodar o projeto
 
-Leia [CLAUDE.md](CLAUDE.md) como instrução central do agente de implementação. O repositório preserva toda a fundação visual e o plano; o código Next.js ainda deve ser criado. A prioridade é uma versão funcional e visualmente forte para avaliação no navegador.
+Requer Node.js 22.12 ou superior.
+
+```bash
+npm install
+npm run dev        # desenvolvimento em http://localhost:3000
+```
+
+| Comando | O que faz |
+| --- | --- |
+| `npm run build` e `npm start` | build de produção e execução local |
+| `npm run check` | lint, TypeScript, testes unitários e build |
+| `npm run test:e2e` | testes no navegador contra o build de produção (rode `npm run build` antes) |
+| `node scripts/build-social-images.mjs` | refaz as imagens de compartilhamento e o ícone Apple a partir dos assets oficiais |
+
+Os testes e2e usam o Google Chrome instalado. Para usar o Chromium do Playwright: `npx playwright install chromium` e `PW_CHANNEL=chromium`.
+
+No deploy, defina `NEXT_PUBLIC_SITE_URL` com o domínio. Sem essa variável o site se comporta como prévia: não gera URLs canônicas nem sitemap e pede para não ser indexado.
+
+### Estrutura do código
+
+| Pasta | Conteúdo |
+| --- | --- |
+| `src/app` | rotas, metadata, 404 e erro |
+| `src/components` | `home`, `bike`, `layout`, `motion` e `ui` |
+| `src/features` | carrinho demo, catálogo, busca e Bike Finder |
+| `src/data` | bicicletas, histórias e tecnologia, a partir das Vehicle Bibles e do conteúdo v1 |
+| `src/lib` | mapa de assets ligado ao manifesto, fontes e utilitários |
+| `tests` | `unit` (Vitest) e `e2e` (Playwright e axe) |
+
+## Referências da implementação
+
+[CLAUDE.md](CLAUDE.md) é a instrução central do agente de implementação.
 
 - [Home Page v1](docs/pages/home-page.md)
 - [Motion Guidelines](docs/motion-guidelines.md)
