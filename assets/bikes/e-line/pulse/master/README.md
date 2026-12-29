@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Master Assets
 
-**4/8 Masters aprovados.** [Vehicle Bible v1.0 — oficial](../../../../../docs/vehicle-bibles/e-line-pulse.md). [Side Profile — prompt e revisão](../../../../../docs/prompts/e-line-pulse-side-profile-concept.md).
+**5/8 Masters aprovados.** [Vehicle Bible v1.0 — oficial](../../../../../docs/vehicle-bibles/e-line-pulse.md). [Side Profile — prompt e revisão](../../../../../docs/prompts/e-line-pulse-side-profile-concept.md).
 
 | Ordem | Vista | Estado |
 | --- | --- | --- |
@@ -8,8 +8,8 @@
 | 2 | Front 3/4 | Aprovado — [e-line-pulse-front-3-4-master.png](e-line-pulse-front-3-4-master.png) |
 | 3 | Rear 3/4 | Aprovado — [e-line-pulse-rear-3-4-master.png](e-line-pulse-rear-3-4-master.png) |
 | 4 | Front View | Aprovado — [e-line-pulse-front-view-master.png](e-line-pulse-front-view-master.png) |
-| 5 | Frame / Motor & Battery Detail | Em preparação |
-| 6 | Cockpit Detail | Pendente |
+| 5 | Frame / Motor & Battery Detail | Aprovado — [e-line-pulse-frame-motor-battery-detail-master.png](e-line-pulse-frame-motor-battery-detail-master.png) |
+| 6 | Cockpit Detail | Em preparação |
 | 7 | Wheel / Brake Detail | Pendente |
 | 8 | Drivetrain Detail | Pendente |
 
@@ -27,4 +27,8 @@
 
 ## Front View Master
 - PNG 1448 × 1086, blob `d8409c01147f96a36afdca0f6750de37538d3448`. [Prompt e revisão](../../../../../docs/prompts/e-line-pulse-front-view-master.md).
-- Próximo asset: [Frame / Motor & Battery Detail](../../../../../docs/prompts/e-line-pulse-frame-motor-battery-detail-master.md).
+- Quinto asset: [Frame / Motor & Battery Detail](../../../../../docs/prompts/e-line-pulse-frame-motor-battery-detail-master.md).
+
+## Frame / Motor & Battery Detail Master
+- PNG 1536 × 1024, blob `82ab0c3cb169ccc621d7c033989a1c289ace648b`. [Prompt e revisão](../../../../../docs/prompts/e-line-pulse-frame-motor-battery-detail-master.md).
+- Próximo: [Cockpit Detail](../../../../../docs/prompts/e-line-pulse-cockpit-detail-master.md).

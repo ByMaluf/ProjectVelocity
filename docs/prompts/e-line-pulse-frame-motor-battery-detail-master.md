@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Frame / Motor & Battery Detail Master
 
-**28/12/2026 · Candidata aguardando aprovação · 4/8 Masters aprovados**
+**28/12/2026 · Aprovada e publicada · 5/8 Masters aprovados**
 
 ## Referências obrigatórias
 
@@ -36,4 +36,4 @@ Após aprovação, salvar PNG original em `assets/bikes/e-line/pulse/master/e-li
 
 - Uma única geração com quatro PNGs oficiais, base limpa de inscrições. Aplicação posterior do wordmark diretamente do SVG grafite e grafismos PULSE e Pulse Signal nas superfícies correspondentes. Verificação RGB: 11.945 de 1.572.864 pixels alterados (0,76%) exclusivamente pela composição. Não foi necessária segunda geração.
 - Close lateral mostra bateria embutida com recorte da tampa discreto, motor central compacto, coroa protegida, junções suaves, Ion Blue e trechos da suspensão, corrente e pedal. O topo da direção e as rodas/selim ficam fora do enquadramento intencionalmente; o recorte externo da bateria não comprova o seu mecanismo de remoção ou funcionamento.
-- PNG candidato de 1536 × 1024, `e-line-pulse-frame-motor-battery-detail-candidate.png`, blob local `82ab0c3cb169ccc621d7c033989a1c289ace648b`. Aguardando aprovação; não publicar o candidato como Master automaticamente.
+- PNG candidato de 1536 × 1024, `e-line-pulse-frame-motor-battery-detail-candidate.png`, blob local `82ab0c3cb169ccc621d7c033989a1c289ace648b`. Aprovada pelo usuário. [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-frame-motor-battery-detail-master.png) publicado sem alterações, blob idêntico.
