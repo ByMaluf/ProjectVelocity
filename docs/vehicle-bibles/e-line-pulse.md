@@ -1,9 +1,9 @@
 # Vehicle Bible 04 — Velocity E-Line Pulse
 
-**v0.2 · Direção visual refinada, pendente de aprovação final · 28/12/2026 · 0/8 Masters aprovados**
+**v1.0 · Referência visual oficial · 28/12/2026 · 1/8 Masters aprovados**
 
 ## 1. Identidade
-Velocity E-Line Pulse, bicicleta elétrica premium de pedal assistido para deslocamentos urbanos longos e trajetos de pavimento irregular. Combina mobilidade, autonomia e tecnologia integrada; não é uma Flow motorizada nem uma Rift com bateria. A ficha abaixo é uma proposta visual de catálogo fictício, sujeita à aprovação do primeiro perfil; números são especificações nominais, não resultados de ensaio.
+Velocity E-Line Pulse, bicicleta elétrica premium de pedal assistido para deslocamentos urbanos longos e trajetos de pavimento irregular. Combina mobilidade, autonomia e tecnologia integrada; não é uma Flow motorizada nem uma Rift com bateria. A ficha abaixo é a referência visual aprovada de um catálogo fictício; números são especificações nominais, não resultados de ensaio.
 
 ## 2. Personalidade
 Precision, energy, integrated technology. Presença sólida sem volume de moto; desenho limpo, progressivo e funcional. Sem acelerador, motor no cubo ou suspensão traseira.
@@ -51,7 +51,13 @@ Estúdio técnico escuro de tecnologia elétrica: parede grafite antracito de te
 > Velocity E-Line Pulse premium pedal-assist city/all-road ebike, distinctive desaturated satin metallic Ion Blue hydroformed aluminum frame, integrated down-tube battery and compact mid-drive, mildly descending top tube, short-travel black fork, 27.5 × 2.15 urban all-road tires, 1×10 external chain drivetrain, restrained central display, subtle integrated headlight, graphite technical-electric studio. Leave all official graphics blank for precise vector application.
 
 ## 14. Estado
-Proposta textual documentada antes da geração. O método inicialmente adotado nesta etapa é a geração fotográfica da base e aplicação vetorial, continuidade operacional do fluxo Flow/Rift; a alternativa 3D permanece registrada. O usuário aprovou a direção do modelo inicial e a cor Ion Blue, solicitando suavização das soldas. A configuração final e o primeiro Master ainda dependem de aprovação. Validar categoria, identidade, mecânica, cor, estúdio e grafismos com o usuário antes de congelar v1.0.
+Proposta textual documentada antes da geração. O método inicialmente adotado nesta etapa é a geração fotográfica da base e aplicação vetorial, continuidade operacional do fluxo Flow/Rift; a alternativa 3D permanece registrada. O usuário aprovou a direção do modelo inicial e a cor Ion Blue, solicitando suavização das soldas. O usuário aprovou a configuração visual final. A v1.0 está congelada como referência fotográfica, sem validação funcional.
 
 ## 15. Primeira candidata com marca
-A proposta física foi refinada segundo o comentário do usuário sobre as soldas. Wordmark, símbolos dos aros, PULSE e Pulse Signal aplicados deterministicamente. Referência candidata de 1536 × 1024: blob `07cf57d7b23b7ed0cfeb96565236748a4d354be2`. [Revisão e posições](../prompts/e-line-pulse-side-profile-concept.md). Pedal distante ocluso; verificar em outras vistas. A candidata permanece não oficial até aprovação.
+A proposta física foi refinada segundo o comentário do usuário sobre as soldas. Wordmark, símbolos dos aros, PULSE e Pulse Signal aplicados deterministicamente. Referência candidata de 1536 × 1024: blob `07cf57d7b23b7ed0cfeb96565236748a4d354be2`. [Revisão e posições](../prompts/e-line-pulse-side-profile-concept.md). Pedal distante ocluso; verificar em outras vistas. O usuário aprovou a candidata V01 em 28/12/2026.
+
+## 16. Side Profile Master oficial
+
+- [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png), 1536 × 1024, blob `07cf57d7b23b7ed0cfeb96565236748a4d354be2`.
+- Publicado sem nova edição. Oclusão do pedal distante permanece ressalva fotográfica.
+- [Front 3/4](../prompts/e-line-pulse-front-3-4-master.md) é a próxima vista.

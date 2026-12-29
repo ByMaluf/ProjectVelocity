@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- **E-Line Pulse — Side Profile Master (1/8) e Vehicle Bible v1.0 aprovados.** [Side Profile Master](assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png), PNG original 1536 × 1024, blob `07cf57d7b23b7ed0cfeb96565236748a4d354be2`. Próxima imagem: [Front 3/4](docs/prompts/e-line-pulse-front-3-4-master.md), documentada antes da geração.
+
 - **E-Line Pulse — candidata inicial refinada com marca.** Vehicle Bible v0.2 registra acabamento visual de soldas suavizadas; primeira candidata com grafismos oficiais aguardando aprovação. [Revisão](docs/prompts/e-line-pulse-side-profile-concept.md).
 
 - **Velocity Urban Flow — Drivetrain Detail Master v02 aprovado; 8/8 Masters concluídos.** PNG original [oficial](assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png), 1774 × 887, blob `92c00574e8dfae2ea534f78e357207ec520b6895`, sem novas alterações. O conjunto completo preserva a Vehicle Bible v1.0. Ressalvas mecânicas registradas no [prompt e revisão](docs/prompts/urban-flow-drivetrain-detail-master.md).

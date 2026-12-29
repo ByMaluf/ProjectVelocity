@@ -1,8 +1,8 @@
 # Velocity E-Line Pulse — Side Profile Concept
 
-**28/12/2026 · Base candidata inicial · 0/8 Masters aprovados**
+**28/12/2026 · APROVADO / OFICIAL · 1/8 Masters aprovados**
 
-Consultar a [Vehicle Bible v0.2](../vehicle-bibles/e-line-pulse.md), [identidade](../12-product-identity-system.md) e [fluxo de marca](../13-brand-application-workflow.md). Geração física original sem importar geometria de outros modelos. A identidade dos modelos aprovados permanece referência conceitual de família, não de peças. Validar antes de oficializar.
+Consultar a [Vehicle Bible v1.0](../vehicle-bibles/e-line-pulse.md), [identidade](../12-product-identity-system.md) e [fluxo de marca](../13-brand-application-workflow.md). Geração física original sem importar geometria de outros modelos. A identidade dos modelos aprovados permanece referência conceitual de família, não de peças. Validar antes de oficializar.
 
 ## Enquadramento
 Perfil lateral direito, frontal à direita, composição 3:2, rodas circulares e pedais opostos. Preservar o motor central integrado, bateria no tubo inferior, garfo curto, 1×10 de corrente e pneus all-road. Estúdio tecnológio grafite escuro, frio contido, cor Ion Blue legível.
@@ -36,8 +36,10 @@ Wordmark grafite oficial do repositório, marcas branco/lime nos aros, PULSE dis
 
 ## Primeira candidata com identidade gráfica
 
-- Arquivo `e-line-pulse-side-profile-candidate-v01.png`, 1536 × 1024 px, blob Git `07cf57d7b23b7ed0cfeb96565236748a4d354be2`. Candidata pendente de aprovação; não publicada como Master.
+- Arquivo `e-line-pulse-side-profile-candidate-v01.png`, 1536 × 1024 px, blob Git `07cf57d7b23b7ed0cfeb96565236748a4d354be2`. Aprovada pelo usuário e publicada sem alteração como [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png).
 - A edição generativa suavizou as soldas e foi reaplicada apenas nas quatro junções utilizando máscaras elípticas suaves na imagem inicial. Uma segunda edição removeu a representação elevada demais do pedal distante, mantendo a oclusão plausível pelo quadro/roda. Foi reaplicada somente a região do pedal; a foto não comprova a presença do pedal oculto nem a posição do braço distante. Verificar em três quartos após aprovação. Base física `e-line-pulse-physical-refined.png`, blob `9440959a5a9826595abb81f5c599eafb086a7753`.
 - Máscaras (centro x,y; radii x,y em px): (1033,305;103,84), (565,410;65,60), (306,647;46,49), (645,651;52,39), (601,630;61,58). Comparação RGB com base v01: 57.047 pixels alterados na camada física; zero fora das máscaras. O fundo, enquadramento, geometria geral, componentes não solicitados e cor são preservados.
 - Wordmark original de `assets/brand/velocity-logo-bike-graphite.svg`: centro (895,485), rotação -53°, escala uniforme .125. Marcas oficiais de `assets/brand/velocity-mark.svg`: centros (295,904) e (1228,904), escala .019. Nome PULSE em Inter Bold grafite, centro (963,296), rotação -16°, tamanho 13 px. Pulse Signal: dois filetes lime paralelos de 39 e 17 px na projeção, deslocados junto ao selim, origem (606,395), rotação -16°. A camada de grafismos alterou 4.348 pixels sobre a base física; caminhos dos SVGs oficiais mantidos.
 - Aspecto premium com junções suavizadas, compatível com a cor Ion Blue e estúdio já apresentados. O conjunto aguarda aprovação de identidade, mecânica aparente, marca e composição, antes do congelamento da Vehicle Bible v1.0.
+
+Aprovação definitiva em 28/12/2026; referência obrigatória para as demais vistas.

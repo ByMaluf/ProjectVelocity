@@ -20,7 +20,7 @@ O objetivo é construir uma experiência digital de fabricante premium — não 
 - **Aero Vector — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório.**
 - **Trail Rift — conjunto completo de 8/8 Master Assets aprovado e salvo no repositório**. A [Vehicle Bible v1.1](docs/vehicle-bibles/trail-rift.md) registra o [Side Profile](assets/bikes/trail/rift/master/trail-rift-side-profile-master.png), a [Front 3/4](assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png), a [Rear 3/4](assets/bikes/trail/rift/master/trail-rift-rear-3-4-master.png), a [Front View](assets/bikes/trail/rift/master/trail-rift-front-view-master.png), o [Frame / Suspension Detail](assets/bikes/trail/rift/master/trail-rift-frame-suspension-detail-master.png), o [Cockpit Detail](assets/bikes/trail/rift/master/trail-rift-cockpit-detail-master.png), o [Wheel / Brake Detail](assets/bikes/trail/rift/master/trail-rift-wheel-brake-detail-master.png) e o [Drivetrain Detail](assets/bikes/trail/rift/master/trail-rift-drivetrain-detail-master.png). Consulte o [registro dos oito Masters](assets/bikes/trail/rift/master/README.md).
 - **Urban Flow — 8/8 Masters aprovados**. [Vehicle Bible 03 v1.0](docs/vehicle-bibles/urban-flow.md) oficial; [Side Profile Master](assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) e [Front 3/4 Master](assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png), [Rear 3/4 Master](assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png), [Front View Master](assets/bikes/urban/flow/master/urban-flow-front-view-master.png), [Frame Detail Master](assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png), [Cockpit Detail Master](assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png) e [Wheel / Brake Detail Master](assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png) e [Drivetrain Detail Master](assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png) aprovados. [Registro de Masters](assets/bikes/urban/flow/master/README.md). Conjunto completo.
-- **E-Line Pulse — primeiro perfil lateral em avaliação (0/8)**. [Vehicle Bible v0.2](docs/vehicle-bibles/e-line-pulse.md); primeira candidata com grafismos em avaliação.
+- **E-Line Pulse — 1/8 Masters aprovados**. [Vehicle Bible v1.0](docs/vehicle-bibles/e-line-pulse.md) oficial e [Side Profile Master](assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png) aprovado. Próxima vista: [Front 3/4](docs/prompts/e-line-pulse-front-3-4-master.md).
 
 ## Produtos da primeira versão
 
@@ -65,7 +65,7 @@ A primeira versão oficial terá **4 linhas + 4 modelos + 4 bicicletas**. Varian
 - [Vehicle Bible 01 — Aero Vector](docs/vehicle-bibles/aero-vector.md)
 - [Vehicle Bible 02 — Trail Rift](docs/vehicle-bibles/trail-rift.md)
 - [Vehicle Bible 03 — Urban Flow](docs/vehicle-bibles/urban-flow.md)
-- [Vehicle Bible 04 — E-Line Pulse (proposta)](docs/vehicle-bibles/e-line-pulse.md)
+- [Vehicle Bible 04 — E-Line Pulse](docs/vehicle-bibles/e-line-pulse.md)
 - [Master Asset Registry — E-Line Pulse](assets/bikes/e-line/pulse/master/README.md)
 - [Master Asset Registry — Urban Flow](assets/bikes/urban/flow/master/README.md)
 - [Master Asset Registry — Trail Rift](assets/bikes/trail/rift/master/README.md)

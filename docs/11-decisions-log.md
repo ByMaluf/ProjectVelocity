@@ -231,3 +231,7 @@ O usuário aprovou a [Wheel / Brake Detail Master](../assets/bikes/urban/flow/ma
 ## Urban Flow — aprovação da Drivetrain Detail v02 (2026-12-28)
 
 O usuário aprovou a segunda [Drivetrain Detail Master](../assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png). Polia traseira mais distinguível, cubo compacto e correia com dentes menos exagerados. A foto não certifica montagem ou funcionamento. O PNG original foi preservado, completando os 8/8 Masters de Urban Flow. Próxima etapa: [Vehicle Bible 04 — E-Line Pulse](vehicle-bibles/e-line-pulse.md), proposta ainda não aprovada.
+
+## E-Line Pulse — aprovação do Side Profile (2026-12-28)
+
+O usuário aprovou a candidata V01 refinada com juntas suavizadas, Ion Blue e grafismos oficiais. [Side Profile](../assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png) preservado sem alterações, [Vehicle Bible v1.0](vehicle-bibles/e-line-pulse.md) oficial como referência visual. A geração fotográfica e composição vetorial são o fluxo operacional aceito para esta bicicleta, sem certificação mecânica. Conferir o pedal distante nas próximas vistas. Próximo asset: [Front 3/4](prompts/e-line-pulse-front-3-4-master.md).
