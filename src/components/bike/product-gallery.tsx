@@ -87,7 +87,8 @@ export function ProductGallery({ images, name }: { images: AssetImage[]; name: s
         </div>
       </div>
 
-      <div data-js-only className="shell mt-5">
+      {/* Out of reach until the strip can move, so an early tap is not lost. */}
+      <div data-js-only inert={!embla} className="shell mt-5 inert:opacity-30">
         {/* Position in the film strip. */}
         <div aria-hidden className="h-0.5 overflow-hidden bg-line">
           <div className="h-full origin-left bg-lime transition-transform duration-500 ease-velocity" style={{ transform: `scaleX(${(index + 1) / count})` }} />

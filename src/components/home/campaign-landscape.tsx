@@ -35,7 +35,8 @@ export function CampaignLandscape({ film, titleId }: { film: AssetFilm; titleId:
   const top = useTransform(scrollYProgress, OPENING, [47, 0]);
   const bottom = useTransform(scrollYProgress, OPENING, [33, -14]);
   // Once open there is no clip at all: cutting a film on every frame has a cost.
-  const clipPath = useTransform(() => (top.get() > 0 ? `polygon(${top.get()}% 0%, 100% 0%, 100% 100%, ${bottom.get()}% 100%)` : "none"));
+  // Always bound to the element: Motion does not clear a clip it lets go of, and the film would stay cut on a rotated tablet.
+  const clipPath = useTransform(() => (rich && top.get() > 0 ? `polygon(${top.get()}% 0%, 100% 0%, 100% 100%, ${bottom.get()}% 100%)` : "none"));
   const edgeX = useTransform(bottom, (value) => `${value}%`);
   const night = useTransform(scrollYProgress, [0.06, 0.4], [0.82, 0]);
   const titleY = useTransform(scrollYProgress, [0.2, 0.8], ["18%", "-18%"]);
@@ -48,7 +49,7 @@ export function CampaignLandscape({ film, titleId }: { film: AssetFilm; titleId:
     <div ref={ref} className="relative flex flex-col lg:block">
       <div ref={stage} className="relative order-2 aspect-[4/3] overflow-clip sm:aspect-auto sm:h-[56.25vw] sm:max-h-[100svh] lg:bg-graphite">
         <Reveal variant="wipe" when="(max-width: 63.99rem)" className="absolute inset-0">
-          <m.div className="absolute inset-0" style={rich ? { clipPath } : undefined}>
+          <m.div className="absolute inset-0" style={{ clipPath }}>
             <div className={styles.plate}>
               <Image src={film.poster} alt={film.alt} fill quality={90} placeholder="blur" sizes="(min-width: 64rem) 105vw, (min-width: 40rem) 100vw, 134vw" className={MEDIA} />
               {!failed && (
