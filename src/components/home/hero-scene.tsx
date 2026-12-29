@@ -36,7 +36,9 @@ export function HeroScene({ stage, bike, mask, specs }: HeroSceneProps) {
   const [leaving, setLeaving] = useState(false);
 
   const { scrollY } = useScroll();
-  const exit = useTransform(scrollY, (y) => (y <= 0 ? 0 : Math.min(1, y / window.innerHeight)));
+  // Rests at 0 when the frame is not held. Opacities stay bound to it, because Motion does not clear an
+  // opacity it lets go of, and the text would stay hidden on a rotated tablet.
+  const exit = useTransform(() => (held ? Math.min(1, Math.max(0, scrollY.get() / window.innerHeight)) : 0));
 
   const pointerX = useSpring(0, POINTER);
   const pointerY = useSpring(0, POINTER);
@@ -94,7 +96,7 @@ export function HeroScene({ stage, bike, mask, specs }: HeroSceneProps) {
             </TitleLine>
           ))}
         </h1>
-        <m.div style={motion({ opacity: detailsOpacity, y: detailsY })}>
+        <m.div style={{ opacity: detailsOpacity, ...motion({ y: detailsY }) }}>
           <p className={styles.lead}>Precision in every line. Performance in every ride. Meet the Aero Vector.</p>
           <div className={styles.actions}>
             <Magnetic>
@@ -132,10 +134,10 @@ export function HeroScene({ stage, bike, mask, specs }: HeroSceneProps) {
           </div>
         </m.div>
         <div aria-hidden className={styles.veil} />
-        <m.div aria-hidden className={styles.dim} style={motion({ opacity: dim })} />
+        <m.div aria-hidden className={styles.dim} style={{ opacity: dim }} />
       </div>
 
-      <m.ul className={styles.specs} aria-label="Aero Vector highlights" style={motion({ opacity: detailsOpacity })}>
+      <m.ul className={styles.specs} aria-label="Aero Vector highlights" style={{ opacity: detailsOpacity }}>
         {specs.map((item) => (
           <li key={item}>{item}</li>
         ))}

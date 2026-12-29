@@ -99,6 +99,29 @@ test("names of the other models are easy to read and still step back from the ch
   expect(await contrast("Vector")).toBeGreaterThan((await contrast("Flow")) * 2);
 });
 
+for (const [path, unit] of [
+  ["/", "model"],
+  ["/bikes/trail-rift", "view"],
+] as const) {
+  test(`arrows on ${path} are out of reach until a tap on them works`, async ({ page }) => {
+    test.skip(!isMobile(), "mobile only");
+    let release = () => {};
+    const held = new Promise<void>((resolve) => (release = resolve));
+    await page.route("**/_next/static/**/*.js", async (route) => {
+      await held;
+      await route.continue();
+    });
+    await page.goto(path, { waitUntil: "commit" });
+    const next = page.locator(`button[aria-label="Next ${unit}"]`).first();
+    await expect(next).toBeVisible();
+    expect(await next.evaluate((button) => button.closest("[inert]") !== null)).toBe(true);
+
+    release();
+    await next.click();
+    await expect(page.locator(`button[aria-label="Previous ${unit}"]`).first()).toHaveAttribute("aria-disabled", "false");
+  });
+}
+
 test("model carousel reaches all four bikes on touch screens", async ({ page }) => {
   test.skip(!isMobile(), "mobile only");
   await page.goto("/");

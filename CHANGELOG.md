@@ -2,6 +2,8 @@
 
 ## 2026-12-29
 
+- **Correção: toque perdido nos carrosséis.** Em conexões lentas, um toque nas setas antes de a página terminar de carregar não fazia nada. No seletor de modelos do celular e na galeria do produto, os controles agora aparecem apagados até funcionarem.
+- **Correção: a Home ficava presa no layout largo.** Ao girar um tablet, estreitar a janela ou ligar o movimento reduzido no meio da rolagem, o filme da Trail Rift continuava cortado pela diagonal, e o texto e os botões do hero podiam sumir até recarregar a página. Agora os dois voltam ao estado completo na hora.
 - **Ajustes no filme da Trail Rift antes do merge.**
   - **Enquadramento:** o título encostava no ciclista nas cenas de perfil. Agora sobram pelo menos 3,8% da largura da tela entre os dois durante todo o filme. O quadro nunca passa da altura da janela, então capacete, tronco e quadro da bicicleta aparecem juntos também em janelas baixas e ultrawide.
   - **Play/Pause:** o fundo clareava ao passar o mouse e o ícone sumia sobre cenas claras. O botão ganhou uma variante própria para uso sobre imagem, que escurece no hover.

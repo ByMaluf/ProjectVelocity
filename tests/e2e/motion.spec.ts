@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 
 const isMobile = () => test.info().project.name === "mobile";
 
@@ -323,6 +323,48 @@ test.describe("home", () => {
     await expect(shown).toHaveCount(1);
     await expect(shown).toHaveAttribute("alt", /Rift/);
   });
+
+  for (const [change, apply] of [
+    ["a rotated tablet", (page: Page) => page.setViewportSize({ width: 820, height: 1180 })],
+    ["reduced motion turned on", (page: Page) => page.emulateMedia({ reducedMotion: "reduce" })],
+  ] as const) {
+    test(`${change} leaves nothing cut or hidden by the wide layout`, async ({ page }) => {
+      await page.setViewportSize({ width: 1180, height: 820 });
+      await page.goto("/");
+      const film = page.locator("video");
+      /** What is left of an element after every opacity and clip above it. */
+      const seen = (target: Locator) =>
+        target.evaluate((element) => {
+          let opacity = 1;
+          const clips: string[] = [];
+          for (let node: Element | null = element; node; node = node.parentElement) {
+            const style = getComputedStyle(node);
+            opacity *= Number(style.opacity);
+            if (style.clipPath !== "none") clips.push(style.clipPath);
+          }
+          return { opacity, clips };
+        });
+
+      // The hero is leaving and the film has not opened yet: both are at their most hidden.
+      const button = page.getByRole("main").getByRole("link", { name: "Explore bikes" });
+      const specs = page.getByRole("list", { name: "Aero Vector highlights" });
+      await expect.poll(async () => (await seen(film)).clips.length).toBeGreaterThan(0);
+      await page.evaluate(() => scrollTo(0, innerHeight * 0.9));
+      await expect.poll(async () => (await seen(button)).opacity).toBe(0);
+
+      await apply(page);
+      await expect.poll(async () => (await seen(film)).clips).toEqual([]);
+      await expect.poll(async () => (await seen(button)).opacity).toBe(1);
+      await expect.poll(async () => (await seen(specs)).opacity).toBe(1);
+
+      // And back: the sequence of the wide layout still works.
+      await page.setViewportSize({ width: 1180, height: 820 });
+      await page.emulateMedia({ reducedMotion: "no-preference" });
+      await expect.poll(async () => (await seen(film)).clips.length).toBeGreaterThan(0);
+      await page.evaluate(() => scrollTo(0, innerHeight * 0.9));
+      await expect.poll(async () => (await seen(button)).opacity).toBe(0);
+    });
+  }
 
   test("keyboard focus brings the covered opening back", async ({ page }) => {
     await page.goto("/");

@@ -65,7 +65,8 @@ export function LineupCarousel({ bikes }: { bikes: BikeSummary[] }) {
         </div>
       </div>
 
-      <div data-js-only className="mt-8 flex items-center justify-between px-(--gutter)">
+      {/* Out of reach until the carousel can move, so an early tap is not lost. */}
+      <div data-js-only inert={!embla} className="mt-8 flex items-center justify-between px-(--gutter) inert:opacity-30">
         <div className="-ml-1.5 flex">
           {bikes.map((bike, index) => (
             <button
