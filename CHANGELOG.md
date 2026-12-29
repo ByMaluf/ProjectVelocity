@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- **E-Line Pulse — Wheel / Brake Detail Master V02 aprovado (7/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-wheel-brake-detail-master.png) 1448 × 1086, blob `bfbc5c3835cc30a6437fe29864c556bb0a612d7d`, preservado sem alterações. Rotor regenerado e marca original aplicada; ressalva de proporção nominal registrada no [prompt e revisão](docs/prompts/e-line-pulse-wheel-brake-detail-master.md). Próximo e último: [Drivetrain Detail](docs/prompts/e-line-pulse-drivetrain-detail-master.md), documentado antes da geração com sete referências oficiais.
+
 - **E-Line Pulse — Cockpit Detail Master aprovado (6/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-cockpit-detail-master.png) 1672 × 941, blob `a8260a0dad038cf88a27544ae9cb2dbc0dbbc648`, preservado sem alterações. Uma geração e aplicação de PULSE, conforme [prompt e revisão](docs/prompts/e-line-pulse-cockpit-detail-master.md). Próximo: [Wheel / Brake Detail](docs/prompts/e-line-pulse-wheel-brake-detail-master.md), documentado antes da geração com seis Masters oficiais.
 
 - **E-Line Pulse — Frame / Motor & Battery Detail Master aprovado (5/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-frame-motor-battery-detail-master.png) 1536 × 1024, blob `82ab0c3cb169ccc621d7c033989a1c289ace648b`, preservado sem alterações. Uma geração e aplicação vetorial, conforme [prompt e revisão](docs/prompts/e-line-pulse-frame-motor-battery-detail-master.md). Próximo: [Cockpit Detail](docs/prompts/e-line-pulse-cockpit-detail-master.md), documentado antes da geração com cinco Masters oficiais.

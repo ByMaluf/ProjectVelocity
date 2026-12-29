@@ -255,3 +255,8 @@ O usuário aprovou o [Frame / Motor & Battery Detail Master](../assets/bikes/e-l
 ## E-Line Pulse — aprovação de Cockpit Detail (2026-12-28)
 
 O usuário aprovou o [Cockpit Detail Master](../assets/bikes/e-line/pulse/master/e-line-pulse-cockpit-detail-master.png), com display desligado e controles vistos pelo ciclista, inscrição PULSE aplicada na face lateral do tubo. PNG preservado sem alterações, ressalva de conexões internas não verificáveis. 6/8 Masters, Vehicle Bible v1.0 preservada. Próximo: [Wheel / Brake Detail](prompts/e-line-pulse-wheel-brake-detail-master.md), com seis referências aprovadas.
+
+
+## E-Line Pulse — aprovação da Wheel / Brake Detail V02 (2026-12-28)
+
+O usuário reprovou a V01 pelo disco e aprovou a [V02 da Wheel / Brake Detail Master](../assets/bikes/e-line/pulse/master/e-line-pulse-wheel-brake-detail-master.png), gerada do zero, com símbolo SVG oficial e sem nova edição após aprovação. Proporção aparente do rotor e oclusão parcial de parafusos registradas como ressalvas fotográficas. A Pulse chega a 7/8 Masters, Vehicle Bible v1.0 preservada. Última imagem: [Drivetrain Detail](prompts/e-line-pulse-drivetrain-detail-master.md), documentada com as sete referências oficiais antes da geração.
