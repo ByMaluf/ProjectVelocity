@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Front View Master
 
-**28/12/2026 · Preparação · 3/8 Masters aprovados**
+**28/12/2026 · Candidata v03 aguardando aprovação · 3/8 Masters aprovados**
 
 ## Referências obrigatórias
 
@@ -51,3 +51,9 @@ Preserve the SAME desaturated satin metallic Ion Blue petrol-gray aluminum frame
 CRITICAL PEDALS: For this photo only rotate the crankset until the right crank points almost straight FORWARD toward the camera and the left crank straight BACKWARD, i.e. the arms are nearly horizontal and opposite 180 degrees when seen from the side. This is a normal possible pedal rotation and does not alter the design. Thus both rectangular black platform pedals sit at nearly the SAME height, at about 73–75% of image height, distinctly BELOW the FRONT wheel axle line (bottom bracket of an ebike is typically lower than the front wheel axle). The pedals are behind the front wheel in depth, in the middle of the bicycle around the motor. Both pedals appear left and right beside the tire at that lower height, separated from the fork ends vertically by a small plausible gap. Show compact black lower motor housing behind the front wheel only as a natural dark silhouette if visible; each pedal projects laterally from its own black crank arm, with inner connection obscured by the front tire. They cannot attach to the front fork, disc brake or axle, even visually. Never draw rods continuing along the fork and never make a platform stick out of the fork. Pedal on viewer LEFT is slightly closer and may appear slightly larger than viewer RIGHT; both have natural believable thickness and depth. Keep the same components and styling. No accessories, racks, fenders, kickstand, extra lights, rider or props. 
 
 All existing graphic decals occupy side-facing surfaces: VELOCITY graphite logo on lateral downtube, PULSE name and two parallel lime slashes on the lateral top tube, white/lime marks on rim SIDES near valves. In exact frontal view these remain hidden, DO NOT move them onto head tube, fork, tire tread, lamp, handlebar, or display. Absolutely no invented frontal logo, badge, text, numbers or stripes. Match exact dark graphite technical-electric studio of approved images; subtly textured dark charcoal wall, broad diffuse cool vertical lighting, neutral illumination preserving Ion Blue, dry gray mineral microcement floor with realistic soft shadow. No neon, smoke, bright studio or unrelated objects. Crisp full bike in frame, single realistic photo, no collage.
+
+## Candidata v03 — revisão visual (28/12/2026)
+
+- PNG 1448 × 1086, `e-line-pulse-front-view-candidate-v03.png`, blob Git local `d8409c01147f96a36afdca0f6750de37538d3448`. Nova geração com as três referências oficiais, não edição da v02. Vista frontal alinhada, farol apagado, display visto por trás, suspensão de duas hastes e pneu all-road coerentes. Cor e estúdio preservados visualmente, sem logos artificiais; marcas laterais ocultas como esperado.
+- Pedais quase à mesma altura, projetados abaixo do eixo da roda dianteira, separados das pontas do garfo e com silhueta do conjunto de motor atrás do pneu. Melhora a leitura frontal em relação à v01 e à v02. Os braços apresentam projeção lateral algo ampla; oclusão da conexão interna não permite comprovar montagem, dimensões ou funcionamento. A rotação das pedivelas foi alterada em relação ao perfil, sem alterar a especificação nominal.
+- Candidata v03 recomendada para avaliação. Aguardando aprovação do usuário; não publicar como Master automaticamente.
