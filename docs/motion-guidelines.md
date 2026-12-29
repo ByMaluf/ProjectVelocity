@@ -59,7 +59,7 @@ Usam o `<ViewTransition>` do React sobre a View Transitions API. O link escolhe 
 | `MORPH_FROM_BELOW` | o mesmo, a partir de um link no fim da página, como de um modelo para outro | igual ao anterior, sem a cópia do topo, que estava fora da tela |
 | `FILTER` | entre categorias do catálogo | só os cards mudam de lugar |
 
-- O header é o ponto fixo de todas as trocas.
+- O header é o ponto fixo de todas as trocas. Se estava sólido, continua opaco até a página nova cobrir a anterior.
 - A página nova aceita cliques enquanto a transição ainda toca.
 - Sem suporte do navegador, com movimento reduzido ou no Voltar e Avançar, a troca é imediata.
 
@@ -67,7 +67,7 @@ Usam o `<ViewTransition>` do React sobre a View Transitions API. O link escolhe 
 
 - **Conteúdo primeiro.** O HTML do servidor já sai completo e visível. Só é escondido para animar o que ainda está abaixo da dobra. Sem JavaScript nada falta.
 - **A animação não atrasa a primeira tela.** A Home não pode ficar pronta mais tarde do que ficaria sem a entrada.
-- **Movimento reduzido:** página completa e parada, sem pin, parallax nem efeito de ponteiro.
+- **Movimento reduzido:** página completa e parada, sem pin, parallax nem efeito de ponteiro. Menus, diálogos, seletor e etapas trocam de estado na hora, sem fade.
 - **Toque e telas menores que 64rem:** sem efeito de ponteiro e sem pin; os capítulos ficam empilhados e as fotos entram pelo corte.
 - **Rolagem sempre nativa.** Nada intercepta roda, toque ou teclado. Os botões de capítulo apenas rolam até o ponto certo.
 - **A bicicleta não se deforma.** Só translação e escala uniforme. Os reflexos existem apenas dentro do recorte dela.
@@ -81,6 +81,7 @@ Usam o `<ViewTransition>` do React sobre a View Transitions API. O link escolhe 
 - Página nova: envolva o conteúdo em `<PageTransition>` no próprio `page.tsx`. Um layout não serve, porque ele não sai de cena.
 - Os nomes de `<SharedPhoto>` são únicos por página. Se a mesma bicicleta aparece duas vezes, passe `active` só para a escolhida.
 - `useScroll` com `target` exige um elemento com altura e nenhum ancestral com `overflow: hidden`. Use `overflow: clip`.
+- `reducedMotion="user"`, do Motion, só corta `transform`. Quem desliga `opacity` e `clip-path` é o `MotionProvider`, com `MotionGlobalConfig.skipAnimations`. No CSS, a regra geral fica em `globals.css`; `*` não alcança `::backdrop` nem `::view-transition-*`, que precisam ser citados.
 - As condições `HELD` (hero) e `PINNED` (Engineering) existem no TSX e no CSS. Mude os dois lados juntos.
 - O LCP da Home é o fundo do estúdio, pintado no primeiro quadro, ainda sob a penumbra. Ele não diz quando a bicicleta aparece. Ao mudar a entrada, compare também os quadros da tela.
 
@@ -89,7 +90,8 @@ Usam o `<ViewTransition>` do React sobre a View Transitions API. O link escolhe 
 `npm run test:e2e` cobre, no build de produção:
 
 - transições de página, segundo clique no meio de uma transição e navegador sem suporte;
-- movimento reduzido sem nenhuma animação ativa;
+- header opaco enquanto a página anterior ainda está embaixo dele;
+- movimento reduzido sem nenhum movimento, quadro a quadro, no carregamento, na rolagem, em menus, diálogos, seletor, Bike Finder e trocas de página. O mesmo percurso, sem a preferência, precisa registrar cada movimento, para provar que o teste enxerga;
 - Engineering igual para a mesma posição de rolagem na ida, na volta, em saltos e depois de redimensionar;
 - troca rápida no seletor terminando na última escolha;
 - rolagem rápida sem deslocar o layout, capítulos empilhados em telas pequenas e páginas sem JavaScript.

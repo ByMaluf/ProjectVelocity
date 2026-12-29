@@ -295,3 +295,10 @@ A [Home](pages/home-page.md) refina a antiga arquitetura conceitual; [Motion](mo
 - **Entrada do hero encurtada depois de medir.** A primeira versão da sequência deixava a tela pronta mais tarde que a página anterior. Os tempos foram reduzidos até ficar mais rápida que ela, no desktop e no celular.
 - **Luz da página de produto feita com a própria foto.** O fundo ao redor da imagem usa a prévia desfocada que o Next já gera, sem arquivo novo e sem tocar nos Masters.
 - **Nenhuma dependência adicionada.** A reordenação de listas usa a Web Animations API em um hook próprio (`use-flip.ts`).
+
+## Estabilização antes do merge (2026-12-29)
+
+- **Token próprio para a opção não escolhida.** Os nomes inativos do seletor usavam `--color-muted` (3,16:1 sobre o preto). O novo `--color-idle` (`#767B80`, 4,63:1) fica entre Muted e Steel, para o hover em Steel continuar mais claro. O Muted da marca não mudou.
+- **Header espera a troca de página para clarear.** A página nova começa no topo, então ele ficava transparente com a anterior ainda embaixo. O atraso é de CSS, vale só com uma transição de página ativa e usa o tempo do corte.
+- **Movimento reduzido sem exceção.** Um fade curto costuma ser aceito nesse modo, mas a regra do projeto é página parada. O `MotionProvider` desliga todas as animações do Motion, e não apenas os deslocamentos.
+- **O teste registra o percurso, não o instante.** A cada navegação o React cria dois registros de duração zero (`::view-transition` e o grupo `root`) para esconder a imagem da raiz. Eles duram até a transição terminar e às vezes eram contados como animação. O teste agora ignora o que não tem duração e anota, a cada quadro, tudo o que tem.

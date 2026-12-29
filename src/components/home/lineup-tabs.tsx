@@ -87,7 +87,7 @@ export function LineupTabs({ bikes }: { bikes: BikeSummary[] }) {
               <span
                 className={cn(
                   "display text-[clamp(4rem,8.2vw,8.5rem)] leading-[0.8] transition-[color,translate] duration-350 ease-velocity",
-                  selected ? "text-white" : "text-muted hoverable:group-hover:translate-x-2 hoverable:group-hover:text-steel",
+                  selected ? "text-white" : "text-idle hoverable:group-hover:translate-x-2 hoverable:group-hover:text-steel",
                 )}
               >
                 {item.model}

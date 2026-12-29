@@ -13,6 +13,8 @@
   --color-carbon: #242629;
   --color-steel: #8a8f93;
   --color-muted: #5c6166;
+  /* A choice that is not the current one: between muted and steel, 4.6:1 on black. */
+  --color-idle: #767b80;
   --color-line: rgb(245 245 243 / 0.12);
   --color-line-strong: rgb(245 245 243 / 0.26);
 
@@ -260,11 +262,13 @@
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
-  *::after {
+  *::after,
+  *::backdrop {
     animation-duration: 0.01ms !important;
     animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
     scroll-behavior: auto !important;
   }
 }

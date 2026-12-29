@@ -74,6 +74,31 @@ test("model selector works with keyboard and pointer", async ({ page }) => {
   await expect(page).toHaveURL("/bikes/urban-flow");
 });
 
+test("names of the other models are easy to read and still step back from the chosen one", async ({ page }) => {
+  test.skip(isMobile(), "desktop only");
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/");
+  /** WCAG contrast between the color on screen and the background of the section. */
+  const contrast = (model: string) =>
+    page.getByRole("tab", { name: model }).evaluate((tab) => {
+      const luminance = (color: string) => {
+        const [r, g, b] = color.match(/\d+/g)!.map((value) => {
+          const channel = Number(value) / 255;
+          return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+        });
+        return 0.2126 * r! + 0.7152 * g! + 0.0722 * b!;
+      };
+      const text = luminance(getComputedStyle(tab.firstElementChild!).color);
+      return (text + 0.05) / (luminance(getComputedStyle(tab.closest("section")!).backgroundColor) + 0.05);
+    });
+
+  for (const model of ["Rift", "Flow", "Pulse"]) expect(await contrast(model), model).toBeGreaterThanOrEqual(4.5);
+  const idle = await contrast("Flow");
+  await page.getByRole("tab", { name: "Flow" }).hover();
+  await expect.poll(() => contrast("Flow")).toBeGreaterThan(idle + 1);
+  expect(await contrast("Vector")).toBeGreaterThan((await contrast("Flow")) * 2);
+});
+
 test("model carousel reaches all four bikes on touch screens", async ({ page }) => {
   test.skip(!isMobile(), "mobile only");
   await page.goto("/");

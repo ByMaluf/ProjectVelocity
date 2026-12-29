@@ -51,7 +51,7 @@ Este registro de progresso **substitui as indicações históricas de tarefas pr
 
 ## Etapa atual
 
-Aero Vector, Trail Rift, Urban Flow e E-Line Pulse possuem Vehicle Bibles oficiais e conjuntos completos (32 Masters). O handoff está pronto; iniciar código e avaliar UI/UX + Motion na prática. Refinamentos só conforme necessidade encontrada no browser. A primeira versão do código foi aprovada como base. O refinamento visual e de motion está na mesma branch, `feature/initial-implementation`, aguardando avaliação do usuário; merge e deploy ainda não foram executados.
+Aero Vector, Trail Rift, Urban Flow e E-Line Pulse possuem Vehicle Bibles oficiais e conjuntos completos (32 Masters). O handoff está pronto; iniciar código e avaliar UI/UX + Motion na prática. Refinamentos só conforme necessidade encontrada no browser. A primeira versão do código foi aprovada como base. O refinamento visual e de motion foi aprovado na mesma branch, `feature/initial-implementation`, e recebeu os ajustes finais de estabilização. Falta o merge na main, que depende do usuário; o deploy ainda não foi feito.
 
 ## Próximas etapas macro
 

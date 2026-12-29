@@ -4,6 +4,7 @@ const isMobile = () => test.info().project.name === "mobile";
 
 interface MotionWindow {
   transitions: { started: number; failed: string[] };
+  motion: { moved: Set<string>; playing: Promise<unknown>[] };
 }
 
 /** Counts view transitions and keeps the reason of any that could not play, such as a repeated name. */
@@ -27,10 +28,118 @@ async function watchTransitions(page: Page) {
 
 const transitions = (page: Page) => page.evaluate(() => (window as unknown as MotionWindow).transitions);
 
-const running = (page: Page) =>
+const title = (page: Page) => page.getByRole("heading", { level: 1 });
+
+/** View transition records still registered, moving or not. Zero once a transition is completely gone. */
+const remaining = (page: Page) =>
   page.evaluate(() => document.getAnimations().filter(({ effect }) => (effect as KeyframeEffect).pseudoElement?.startsWith("::view-transition")).length);
 
-const title = (page: Page) => page.getByRole("heading", { level: 1 });
+/**
+ * Writes down everything that moves, frame by frame, so motion that is over by the time of the
+ * assertion still counts. Records without a duration do not move anything: on every navigation
+ * React adds two of them (`::view-transition` and its root group) to hide the root snapshot, and
+ * they stay registered until the transition ends.
+ */
+async function recordMotion(page: Page) {
+  await page.addInitScript(() => {
+    const log = { moved: new Set<string>(), playing: [] as Promise<unknown>[] };
+    (window as unknown as MotionWindow).motion = log;
+
+    const collect = () => {
+      for (const { effect } of document.getAnimations()) {
+        const { target, pseudoElement } = effect as KeyframeEffect;
+        // The end includes the delay: a late jump is as noticeable as a slow one.
+        if (Number(effect!.getComputedTiming().endTime) <= 1) continue;
+        const properties = Object.keys((effect as KeyframeEffect).getKeyframes()[0] ?? {}).filter((key) => !/offset|easing|composite/i.test(key));
+        log.moved.add(`${target?.id || target?.className || target?.nodeName}${pseudoElement ?? ""}: ${properties.join(", ")}`);
+      }
+    };
+    const everyFrame = () => {
+      collect();
+      requestAnimationFrame(everyFrame);
+    };
+    requestAnimationFrame(everyFrame);
+
+    const start = document.startViewTransition;
+    document.startViewTransition = function (this: Document, ...args: Parameters<typeof start>) {
+      const transition = start.apply(this, args);
+      transition.ready.then(collect, () => {});
+      log.playing.push(transition.finished);
+      return transition;
+    };
+
+    // Libraries can also animate by writing styles themselves, which the browser does not list.
+    const written = new WeakMap<Node, Set<string>>();
+    new MutationObserver((changes) => {
+      for (const { target } of changes) {
+        const { style, id, className } = target as HTMLElement;
+        const looks = written.get(target) ?? new Set();
+        written.set(target, looks.add([style.opacity, style.transform, style.translate, style.scale, style.clipPath].join()));
+        if (looks.size > 3) log.moved.add(`${id || className}: written by script`);
+      }
+    }).observe(document, { subtree: true, attributeFilter: ["style"] });
+  });
+}
+
+/** What moved since the last call. Page transitions finish first, then two frames show what the page just started. */
+const takeMotion = (page: Page) =>
+  page.evaluate(async () => {
+    const { moved, playing } = (window as unknown as MotionWindow).motion;
+    await Promise.all(playing.splice(0));
+    for (let i = 0; i < 2; i++) await new Promise(requestAnimationFrame);
+    const seen = [...moved];
+    moved.clear();
+    return seen;
+  });
+
+/** Passes through the whole page, so entrances tied to the scroll have their chance to play. */
+const scrollThrough = (page: Page) =>
+  page.evaluate(async () => {
+    for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight * 0.6) {
+      scrollTo(0, y);
+      for (let i = 0; i < 3; i++) await new Promise(requestAnimationFrame);
+    }
+  });
+
+/** Starts each kind of motion a visitor can cause. Reports, with its final state on screen, what should have moved. */
+async function explore(page: Page, report: (step: string, moves: RegExp) => Promise<void>) {
+  await page.goto("/");
+  if (isMobile()) {
+    await page.getByRole("button", { name: "Open menu" }).click();
+    await expect(page.getByRole("dialog", { name: "Menu" })).toBeVisible();
+    await report("mobile menu", /^sheet.*: .*transform/);
+    await page.getByRole("button", { name: "Close menu" }).click();
+  } else {
+    const trigger = page.getByRole("banner").getByRole("button", { name: "Bikes" });
+    await trigger.click();
+    await expect(page.locator("#bikes-menu")).toBeVisible();
+    await report("bikes menu opens", /^bikes-menu: clipPath/);
+    await trigger.click();
+    await expect(page.locator("#bikes-menu")).toHaveCount(0);
+    await report("bikes menu closes", /^bikes-menu: clipPath/);
+    await page.getByRole("tab", { name: "Rift" }).click();
+    await expect(page.getByRole("tabpanel").getByRole("link", { name: "Explore Rift" })).toBeVisible();
+    await report("model selector", /layer.*: clipPath/);
+  }
+  await page.getByRole("button", { name: "Search", exact: true }).click();
+  await expect(page.getByRole("dialog", { name: /Search/ })).toBeVisible();
+  await report("search", /^sheet.*: .*transform/);
+  await page.keyboard.press("Escape");
+
+  await page.locator("#site-footer").getByRole("link", { name: "Stories" }).click();
+  await expect(title(page)).toHaveText("Stories in motion.");
+  await report("cut between pages", /::view-transition-new.*: clipPath/);
+
+  await page.goto("/bikes");
+  await page.getByRole("main").getByRole("link", { name: "Velocity Aero Vector" }).click();
+  await expect(title(page)).toContainText("Vector");
+  await report("photo carried into the product page", /::view-transition-group\(bike-aero-vector\): .*transform/);
+
+  await page.goto("/bike-finder");
+  await page.getByRole("button", { name: /Road/ }).click();
+  await expect(page.getByRole("heading", { name: "Whose energy?" })).toBeVisible();
+  await report("finder step", /: opacity/);
+}
 
 test.describe("page transitions", () => {
   test("play between bikes, catalog and editorial pages, and leave nothing behind", async ({ page }) => {
@@ -38,18 +147,18 @@ test.describe("page transitions", () => {
     await page.goto("/bikes");
     await page.getByRole("main").getByRole("link", { name: "Velocity Trail Rift" }).click();
     await expect(title(page)).toContainText("Rift");
-    await expect.poll(() => running(page)).toBe(0);
+    await expect.poll(() => remaining(page)).toBe(0);
 
     await page.getByRole("region", { name: "Other ways to ride" }).getByRole("link", { name: /Flow/ }).click();
     await expect(title(page)).toContainText("Flow");
-    await expect.poll(() => running(page)).toBe(0);
+    await expect.poll(() => remaining(page)).toBe(0);
     expect(await page.evaluate(() => scrollY)).toBe(0);
 
     await page.getByRole("navigation", { name: "Breadcrumb" }).getByRole("link", { name: "Bikes" }).click();
     await expect(title(page)).toHaveText("All bikes");
     await page.locator("#site-footer").getByRole("link", { name: "Technology" }).click();
     await expect(page).toHaveURL("/technology");
-    await expect.poll(() => running(page)).toBe(0);
+    await expect.poll(() => remaining(page)).toBe(0);
 
     const { started, failed } = await transitions(page);
     expect(started).toBeGreaterThanOrEqual(4);
@@ -68,7 +177,30 @@ test.describe("page transitions", () => {
     await expect(title(page)).toHaveText("Your selection");
     await page.goBack();
     await expect(title(page)).toContainText("Vector");
-    await expect.poll(() => running(page)).toBe(0);
+    await expect.poll(() => remaining(page)).toBe(0);
+  });
+
+  test("keep the header opaque until the next page has covered the last one", async ({ page }) => {
+    await page.goto("/bikes/aero-vector");
+    const header = page.getByRole("banner");
+    await page.evaluate(() => scrollTo(0, 900));
+    await expect(header).toHaveCSS("background-color", "rgb(24, 24, 24)");
+    // The background of the header on every frame of the cut but the last ones, when the old page is gone.
+    const backgrounds = page.evaluate(async () => {
+      const seen = new Set<string>();
+      for (let progress = 0; progress < 0.8; ) {
+        await new Promise(requestAnimationFrame);
+        const cut = document.getAnimations().find((animation) => (animation as CSSAnimation).animationName === "page-in");
+        if (!cut) continue;
+        progress = cut.effect!.getComputedTiming().progress ?? 1;
+        seen.add(getComputedStyle(document.querySelector("header")!).backgroundColor);
+      }
+      return [...seen];
+    });
+    await page.locator("#site-footer").getByRole("link", { name: "Technology" }).evaluate((link: HTMLElement) => link.click());
+    expect(await backgrounds).toEqual(["rgb(24, 24, 24)"]);
+    await expect(page).toHaveURL("/technology");
+    await expect(header).toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
   });
 
   test("are optional: browsers without the API just change page", async ({ page }) => {
@@ -83,22 +215,29 @@ test.describe("page transitions", () => {
   });
 
   test("reduced motion stops every animation, not just some", async ({ page }) => {
+    await recordMotion(page);
     await page.emulateMedia({ reducedMotion: "reduce" });
     for (const route of ["/", "/bikes", "/bikes/e-line-pulse", "/technology", "/stories", "/bike-finder"]) {
       await page.goto(route);
-      const lasting = await page.evaluate(() =>
-        document
-          .getAnimations()
-          .filter(({ effect }) => Number(effect?.getComputedTiming().activeDuration) > 1)
-          .map((animation) => (animation as CSSAnimation).animationName ?? animation.constructor.name),
-      );
-      expect(lasting, route).toEqual([]);
+      await scrollThrough(page);
+      expect(await takeMotion(page), route).toEqual([]);
     }
     await page.goto("/");
     await expect(title(page).locator("xpath=ancestor::section")).not.toHaveCSS("position", "sticky");
-    await page.locator("#site-footer").getByRole("link", { name: "Stories" }).click();
-    await expect(title(page)).toHaveText("Stories in motion.");
-    expect(await running(page)).toBe(0);
+  });
+
+  test("reduced motion also covers menus, dialogs, the selector, the finder and page changes", async ({ page }) => {
+    await recordMotion(page);
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await explore(page, async (step) => expect(await takeMotion(page), step).toEqual([]));
+  });
+
+  test("the reduced motion checks are not blind: without the preference they see every step move", async ({ page }) => {
+    await recordMotion(page);
+    await page.goto("/");
+    await scrollThrough(page);
+    expect(await takeMotion(page), "home").not.toEqual([]);
+    await explore(page, async (step, moves) => expect(await takeMotion(page), step).toContainEqual(expect.stringMatching(moves)));
   });
 });
 
