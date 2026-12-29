@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Route } from "next";
 import { Logo } from "@/components/ui/logo";
+import { Signature } from "@/components/ui/signature";
 import { BIKES, CATEGORIES } from "@/data/bikes";
 import { DEMO_NOTICE } from "@/lib/site";
 
@@ -48,9 +49,12 @@ export function SiteFooter() {
 
         <Logo alt="Velocity" className="mt-20 w-full lg:mt-28" />
 
-        <div className="mt-10 flex flex-col gap-2 text-sm text-steel md:flex-row md:justify-between">
-          <p className="text-white">Built for Motion.</p>
-          <p>{DEMO_NOTICE}</p>
+        <div className="mt-10 flex flex-col gap-6 text-sm text-steel md:flex-row md:items-end md:justify-between">
+          <div className="grid gap-1.5">
+            <p className="text-white">Built for Motion.</p>
+            <p>{DEMO_NOTICE}</p>
+          </div>
+          <Signature className="md:-mb-2.5" />
         </div>
       </div>
     </footer>

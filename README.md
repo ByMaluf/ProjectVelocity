@@ -2,6 +2,8 @@
 
 Projeto fictício de portfólio para uma fabricante premium de bicicletas chamada **Velocity**.
 
+Design e desenvolvimento: [Brenno Maluf](https://portfolio-by-maluf.vercel.app/).
+
 > **Velocity — Built for Motion.**
 
 O objetivo é construir uma experiência digital de fabricante premium — não apenas uma loja — com forte foco em **frontend moderno, UI/UX, motion design, storytelling de produto, arquitetura realista de catálogo e consistência visual de marca**.

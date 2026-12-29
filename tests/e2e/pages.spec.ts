@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
+import { AUTHOR } from "../../src/lib/site";
 
 const ROUTES = [
   "/",
@@ -65,6 +66,8 @@ test("every internal link resolves", async ({ page, request }) => {
     const found = await page.locator("a[href]").evaluateAll((anchors) => anchors.map((anchor) => (anchor as HTMLAnchorElement).href));
     found.forEach((href) => links.add(href));
   }
+  // The author credit is the only link that leaves the site.
+  expect(links.delete(AUTHOR.url)).toBe(true);
   const origin = new URL(page.url()).origin;
   for (const href of links) {
     expect(href.startsWith(origin), `${href} leaves the site`).toBe(true);
@@ -74,6 +77,16 @@ test("every internal link resolves", async ({ page, request }) => {
       await page.goto(pathname);
       await expect(page.locator(hash), href).toHaveCount(1);
     }
+  }
+});
+
+test("every page credits the author", async ({ page }) => {
+  for (const route of ["/", "/bikes/aero-vector", "/cart"]) {
+    await page.goto(route);
+    const credit = page.getByRole("contentinfo").getByRole("link", { name: `Designed and developed by ${AUTHOR.name}` });
+    await expect(credit).toHaveAttribute("href", AUTHOR.url);
+    await expect(credit.getByRole("img", { name: AUTHOR.name })).toBeVisible();
+    await expect(page.locator('meta[name="author"]')).toHaveAttribute("content", AUTHOR.name);
   }
 });
 

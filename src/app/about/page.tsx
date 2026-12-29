@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Reveal } from "@/components/motion/reveal";
 import { ButtonLink } from "@/components/ui/button";
 import { PageIntro } from "@/components/ui/page-intro";
+import { Signature } from "@/components/ui/signature";
 import { BIKES } from "@/data/bikes";
 import { canonical } from "@/lib/site";
 
@@ -68,6 +69,7 @@ export default function AboutPage() {
               The bikes, photographs and specifications were created for the project. Figures are nominal. The cart and checkout
               are demonstrations: nothing is sold, shipped or charged.
             </p>
+            <Signature className="mt-6" />
             <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
               <ButtonLink href="/bikes">Explore bikes</ButtonLink>
               <Link href="/privacy" className="link-line font-medium">
