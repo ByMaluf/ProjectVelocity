@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Front View Master
 
-**28/12/2026 · Candidata v03 aguardando aprovação · 3/8 Masters aprovados**
+**28/12/2026 · V03 aprovada e publicada · 4/8 Masters aprovados**
 
 ## Referências obrigatórias
 
@@ -56,4 +56,4 @@ All existing graphic decals occupy side-facing surfaces: VELOCITY graphite logo 
 
 - PNG 1448 × 1086, `e-line-pulse-front-view-candidate-v03.png`, blob Git local `d8409c01147f96a36afdca0f6750de37538d3448`. Nova geração com as três referências oficiais, não edição da v02. Vista frontal alinhada, farol apagado, display visto por trás, suspensão de duas hastes e pneu all-road coerentes. Cor e estúdio preservados visualmente, sem logos artificiais; marcas laterais ocultas como esperado.
 - Pedais quase à mesma altura, projetados abaixo do eixo da roda dianteira, separados das pontas do garfo e com silhueta do conjunto de motor atrás do pneu. Melhora a leitura frontal em relação à v01 e à v02. Os braços apresentam projeção lateral algo ampla; oclusão da conexão interna não permite comprovar montagem, dimensões ou funcionamento. A rotação das pedivelas foi alterada em relação ao perfil, sem alterar a especificação nominal.
-- Candidata v03 recomendada para avaliação. Aguardando aprovação do usuário; não publicar como Master automaticamente.
+- V03 aprovada pelo usuário e [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-front-view-master.png) publicado sem alterações, blob idêntico. Próximo asset: [Frame / Motor & Battery Detail](e-line-pulse-frame-motor-battery-detail-master.md).

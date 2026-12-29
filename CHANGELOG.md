@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- **E-Line Pulse — Front View Master v03 aprovado (4/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-front-view-master.png) 1448 × 1086, blob `d8409c01147f96a36afdca0f6750de37538d3448`, preservado sem alterações. O [prompt e revisão](docs/prompts/e-line-pulse-front-view-master.md) registram rotação das pedivelas e ressalva de projeção lateral. Próximo asset: [Frame / Motor & Battery Detail](docs/prompts/e-line-pulse-frame-motor-battery-detail-master.md) documentado antes da geração com os quatro Masters oficiais.
+
 - **E-Line Pulse — Rear 3/4 Master aprovado (3/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-rear-3-4-master.png) de 1536 × 1024, blob `87b7b3d96fda86a748c25ed1c79afafc1f7631dc`, preservado sem alterações. A [revisão](docs/prompts/e-line-pulse-rear-3-4-master.md) registra a limpeza generativa, aplicação dos SVGs e oclusão do braço distante. [Front View](docs/prompts/e-line-pulse-front-view-master.md) documentada antes da geração com os três Masters oficiais.
 
 - **E-Line Pulse — Front 3/4 Master aprovado (2/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png) 1536 × 1024, blob `af42689263444ffb63c1110b5b95cb8124ef7278`, preservado sem alterações. A [revisão](docs/prompts/e-line-pulse-front-3-4-master.md) registra aplicação vetorial oficial e oclusão parcial do pedivela distante. Próxima imagem: [Rear 3/4](docs/prompts/e-line-pulse-rear-3-4-master.md), documentada antes da geração com os dois Masters aprovados.
