@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Wheel / Brake Detail Master
 
-**28/12/2026 · Preparação · 6/8 Masters aprovados**
+**28/12/2026 · Candidata aguardando aprovação · 6/8 Masters aprovados**
 
 ## Referências obrigatórias
 
@@ -31,3 +31,10 @@ Match exactly the black short-travel suspension fork from the approved images: p
 ## Publicação
 
 Após aprovação, publicar PNG em `assets/bikes/e-line/pulse/master/e-line-pulse-wheel-brake-detail-master.png`. Próximo e último asset: Drivetrain Detail Master.
+
+## Revisão da candidata (28/12/2026)
+
+- Uma única geração com quatro vistas oficiais individuais e prancha de dois detalhes oficiais; PNG 1448 × 1086, `e-line-pulse-wheel-brake-detail-candidate.png`, blob local `991906b92474709e9fa21636d1ff3dd70ae54307`.
+- Roda dianteira pelo lado do disco, arco inferior completo, pneu all-road, garfo preto, pinça, rotor e mangueira visualmente coerentes. Proporção aparente do rotor ~29% do diâmetro externo projetado da roda, ligeiramente maior que o alvo nominal ~26%; ângulo e crop limitam a avaliação dimensional. Não certifica montagem/funcionamento.
+- Símbolo branco/lime aplicado diretamente dos paths SVG oficiais na face do aro sob a válvula. A composição alterou somente 197 de 1.572.528 pixels (0,013%) em relação à base gerada, sem nova geração.
+- Aguardando aprovação do usuário; não publicar como Master automaticamente.
