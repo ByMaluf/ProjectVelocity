@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Drivetrain Detail Master
 
-**28/12/2026 · Candidata V01 aguardando aprovação · 7/8 Masters aprovados**
+**28/12/2026 · V01 APROVADA / OFICIAL · 8/8 Masters aprovados**
 
 ## Referências obrigatórias
 
@@ -44,4 +44,4 @@ Somente após aprovação, publicar `assets/bikes/e-line/pulse/master/e-line-pul
 
 - Uma única geração com as sete referências oficiais verificadas pelos blobs Git, agrupadas nas três vistas individuais e duas pranchas previstas. PNG original 1774 × 887, `e-line-pulse-drivetrain-detail-candidate.png`, blob local `c8534f3ac48f0df8a16de4dd8978eb735c5426bd`.
 - Identidade visual coerente com o conjunto: quadro Ion Blue, junções suaves, motor central e tampa de bateria integrada, coroa/guardas pretas, pedal plataforma, cassete escalonado, câmbio e corrente metálica visíveis, pneu all-road e estúdio grafite. Rotor traseiro aparece atrás do cassete, com deslocamento aparente pela perspectiva. O percurso da corrente é visualmente legível; engrenamento no cassete, roldana superior e parte dos dentes da coroa ficam parcialmente oclusos. Não é possível confirmar todas as dez velocidades nominais ou o funcionamento mecânico apenas pela imagem.
-- Enquadramento deixa os grafismos fora de campo, portanto sem aplicação de marcas ou outras edições; PNG preservado exatamente como gerado. Aguardando aprovação; não publicado como Master.
+- Enquadramento deixa os grafismos fora de campo, portanto sem aplicação de marcas ou outras edições; PNG preservado exatamente como gerado. Aprovada pelo usuário e publicada sem alterações como [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-drivetrain-detail-master.png), blob `c8534f3ac48f0df8a16de4dd8978eb735c5426bd`. Conjunto Pulse 8/8 concluído; quatro bicicletas e 32 Masters oficiais concluídos.

@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- **E-Line Pulse — Drivetrain Detail Master V01 aprovado (8/8); 32/32 Master Assets oficiais concluídos.** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-drivetrain-detail-master.png) 1774 × 887, blob `c8534f3ac48f0df8a16de4dd8978eb735c5426bd`, preservado sem alterações. Gerado com as sete referências oficiais; ressalvas de oclusão registradas no [prompt e revisão](docs/prompts/e-line-pulse-drivetrain-detail-master.md). As quatro Vehicle Bibles e seus oito Masters por modelo estão aprovados. Próxima etapa prevista: Photography Bible global.
+
 - **E-Line Pulse — Wheel / Brake Detail Master V02 aprovado (7/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-wheel-brake-detail-master.png) 1448 × 1086, blob `bfbc5c3835cc30a6437fe29864c556bb0a612d7d`, preservado sem alterações. Rotor regenerado e marca original aplicada; ressalva de proporção nominal registrada no [prompt e revisão](docs/prompts/e-line-pulse-wheel-brake-detail-master.md). Próximo e último: [Drivetrain Detail](docs/prompts/e-line-pulse-drivetrain-detail-master.md), documentado antes da geração com sete referências oficiais.
 
 - **E-Line Pulse — Cockpit Detail Master aprovado (6/8).** [PNG oficial](assets/bikes/e-line/pulse/master/e-line-pulse-cockpit-detail-master.png) 1672 × 941, blob `a8260a0dad038cf88a27544ae9cb2dbc0dbbc648`, preservado sem alterações. Uma geração e aplicação de PULSE, conforme [prompt e revisão](docs/prompts/e-line-pulse-cockpit-detail-master.md). Próximo: [Wheel / Brake Detail](docs/prompts/e-line-pulse-wheel-brake-detail-master.md), documentado antes da geração com seis Masters oficiais.
