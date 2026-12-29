@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Rear 3/4 Master
 
-**28/12/2026 · Preparação · 2/8 Masters aprovados**
+**28/12/2026 · Candidata aguardando aprovação · 2/8 Masters aprovados**
 
 ## Referências obrigatórias
 
@@ -35,3 +35,10 @@ Candidata em revisão antes da aprovação; somente depois salvar em `assets/bik
 A primeira geração reproduziu inscrições de forma generativa apesar da instrução de deixar as superfícies limpas. A pose, estúdio e componentes são aproveitáveis; limpar exclusivamente as cinco áreas de grafismos e reaplicar os SVGs oficiais. Prompt da edição localizada (antes de executá-la):
 
 Edit the supplied photo with ONLY a very localized removal of ALL the graphics on the bicycle. Do NOT change the camera, composition, framing, tire sizes, drivetrain, wheels, pedals, frame design, saddle, paint hue, display, headlight, lighting or any other part. Keep the exact image as close to pixel-identical as possible outside these small areas. Remove the entire black VELOCITY lettering on the blue downtube, the small black PULSE word on top tube near head, the two lime slashes on top tube near saddle, and the two tiny white/lime V symbols on the black rims immediately below the valve stems. Carefully reconstruct ONLY the underlying satin metallic Ion Blue paint texture, highlight gradients and black rim surfaces. Retain both valve stems and rims, retain the same geometry, preserve all other details. No text or marks at all. A brand-clean version of this EXACT photo for direct application of official SVG decals afterwards.
+
+## Candidata v01 — revisão visual (28/12/2026)
+
+- PNG 1536 × 1024, `e-line-pulse-rear-3-4-candidate.png`, blob Git local `87b7b3d96fda86a748c25ed1c79afafc1f7631dc`. A geração partiu dos dois Masters oficiais com hashes verificados antes da operação.
+- A edição generativa removeu as cinco inscrições/assinaturas mantendo a composição visual; a comparação RGB indica alterações em 1.545.904 de 1.572.864 pixels entre a primeira geração e a versão limpa, inclusive fora das regiões de marca. Não se trata de edição pixel a pixel invariável. Aplicação vetorial posterior, com paths originais, PULSE e Pulse Signal, alterou somente 3.985 pixels (0,253%) em relação à base limpa.
+- Vista traseira direita com roda traseira visualmente maior pela perspectiva, pneus inteiros, margem inferior maior que na Front 3/4. Quadro, azul Ion Blue, junções suavizadas, bateria, motor, garfo, headlight, display, selim e iluminação coerentes com as duas referências. Cassete, câmbio e corrente visíveis; ambos os pedais aparecem, mas braço distante parcialmente oculto. Somente avaliação visual, sem validação dimensional ou mecânica.
+- Candidata aguardando aprovação; não promover ao repositório como Master antes do aceite.
