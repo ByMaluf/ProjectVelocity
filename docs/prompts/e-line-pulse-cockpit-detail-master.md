@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Cockpit Detail Master
 
-**28/12/2026 · Preparação · 5/8 Masters aprovados**
+**28/12/2026 · Candidata aguardando aprovação · 5/8 Masters aprovados**
 
 ## Referências obrigatórias
 
@@ -30,3 +30,9 @@ Preserve the exact SAME moderately raised black backswept handlebar pictured, ro
 ## Publicação
 
 Após aprovação, PNG original em `assets/bikes/e-line/pulse/master/e-line-pulse-cockpit-detail-master.png`. Próximo: Wheel / Brake Detail Master.
+
+## Revisão da candidata (28/12/2026)
+
+- Geração única com cinco referências oficiais, 1672 × 941 px; composição mostra as duas manoplas e manetes, display central desligado pelo lado do ciclista, comandos discretos de assistência/marcha, mesa, headset, cabeamento e farol parcialmente visível na posição original. Cor e acabamento Ion Blue e estúdio coerentes.
+- PULSE aplicado como texto vetorial Inter bold na face visível do tubo superior, sem logos novos. A composição alterou 1.064 de 1.573.352 pixels (0,068%); restante da base preservado. Pulse Signal e wordmark principal fora do recorte. O cabeamento e componentes são referências fotográficas; a imagem não confirma conexões internas/funcionamento dos comandos.
+- PNG candidato `e-line-pulse-cockpit-detail-candidate.png`, blob local `a8260a0dad038cf88a27544ae9cb2dbc0dbbc648`. Aguardando aprovação, sem publicação automática.
