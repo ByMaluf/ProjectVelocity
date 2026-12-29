@@ -9,11 +9,11 @@ Este registro de progresso **substitui qualquer indicação histórica abaixo** 
 - **Urban Flow** — 8/8 Masters aprovados. [Vehicle Bible 03 v1.0](vehicle-bibles/urban-flow.md) oficial; [Side Profile Master](../assets/bikes/urban/flow/master/urban-flow-side-profile-master.png) e [Front 3/4 Master](../assets/bikes/urban/flow/master/urban-flow-front-3-4-master.png), [Rear 3/4 Master](../assets/bikes/urban/flow/master/urban-flow-rear-3-4-master.png), [Front View Master](../assets/bikes/urban/flow/master/urban-flow-front-view-master.png), [Frame Detail Master](../assets/bikes/urban/flow/master/urban-flow-frame-detail-master.png), [Cockpit Detail Master](../assets/bikes/urban/flow/master/urban-flow-cockpit-detail-master.png) e [Wheel / Brake Detail Master](../assets/bikes/urban/flow/master/urban-flow-wheel-brake-detail-master.png) e [Drivetrain Detail Master](../assets/bikes/urban/flow/master/urban-flow-drivetrain-detail-master.png) aprovados e salvos no repositório. O desenho, cor prata acetinada, correia, grafismos e estúdio de grafite arquitetônico permanecem a referência visual.
 - **Marca** — Os SVGs oficiais continuam sendo a referência para a geometria do logotipo e dos símbolos dos aros.
 - **Método:** o usuário decidiu continuar com geração de imagens para a Rift, como exceção operacional documentada no registro de decisões. O pipeline 3D continua documentado como alternativa, mas não bloqueia esta etapa.
-- **E-Line Pulse:** [Vehicle Bible 04 v1.0](vehicle-bibles/e-line-pulse.md) oficial; [Side Profile Master](../assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png) e [Front 3/4 Master](../assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png) aprovados (2/8).
+- **E-Line Pulse:** [Vehicle Bible 04 v1.0](vehicle-bibles/e-line-pulse.md) oficial; [Side Profile Master](../assets/bikes/e-line/pulse/master/e-line-pulse-side-profile-master.png), [Front 3/4 Master](../assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png) e [Rear 3/4 Master](../assets/bikes/e-line/pulse/master/e-line-pulse-rear-3-4-master.png) aprovados (3/8).
 
 ### Próxima ação imediata
 
-Gerar e avaliar a [Rear 3/4 Master da E-Line Pulse](prompts/e-line-pulse-rear-3-4-master.md), com as duas imagens oficiais de referência.
+Gerar e avaliar a [Front View Master da E-Line Pulse](prompts/e-line-pulse-front-view-master.md), com as três imagens oficiais de referência.
 
 ---
 
@@ -44,14 +44,14 @@ Gerar e avaliar a [Rear 3/4 Master da E-Line Pulse](prompts/e-line-pulse-rear-3-
 
 ## Etapa atual
 
-Aero Vector e Trail Rift têm suas Vehicle Bibles oficiais e os conjuntos completos de Masters aprovados. A Urban Flow também tem Vehicle Bible oficial e os oito Masters aprovados. A E-Line Pulse possui Vehicle Bible v1.0 e os dois primeiros Masters aprovados.
+Aero Vector e Trail Rift têm suas Vehicle Bibles oficiais e os conjuntos completos de Masters aprovados. A Urban Flow também tem Vehicle Bible oficial e os oito Masters aprovados. A E-Line Pulse possui Vehicle Bible v1.0 e os três primeiros Masters aprovados.
 
 ## Próximas etapas macro
 
 1. Vehicle Bible 03 — Urban Flow (concluída);
 2. Master Assets Urban Flow (8/8, concluída);
 3. Vehicle Bible 04 — E-Line Pulse (concluída);
-4. Master Assets E-Line Pulse (2/8);
+4. Master Assets E-Line Pulse (3/8);
 5. Photography Bible global;
 6. assets ambientais/campaigns;
 7. especificação final das páginas;

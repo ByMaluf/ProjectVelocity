@@ -239,3 +239,7 @@ O usuário aprovou a candidata V01 refinada com juntas suavizadas, Ion Blue e gr
 ## E-Line Pulse — aprovação da Front 3/4 (2026-12-28)
 
 O usuário aprovou a [Front 3/4 Master](../assets/bikes/e-line/pulse/master/e-line-pulse-front-3-4-master.png). O PNG candidato v01 de 1536 × 1024 foi preservado exatamente, com aplicação vetorial dos SVGs oficiais. Ambos os pedais visíveis, braço distante parcialmente oculto; margem inferior menor que a prevista, sem corte. Aprovação visual, não mecânica. 2/8 Masters; Vehicle Bible v1.0 permanece congelada. Próxima vista: [Rear 3/4](prompts/e-line-pulse-rear-3-4-master.md) com os dois PNGs oficiais.
+
+## E-Line Pulse — aprovação da Rear 3/4 (2026-12-28)
+
+O usuário aprovou a [Rear 3/4 Master](../assets/bikes/e-line/pulse/master/e-line-pulse-rear-3-4-master.png), produzida com os dois PNGs oficiais, limpeza generativa das inscrições e aplicação geométrica dos SVGs originais. O PNG aprovado foi publicado sem nenhuma alteração; as ressalvas da limpeza e da oclusão do pedivela distante seguem registradas. A Pulse chega a 3/8 Masters, sem alterar a Vehicle Bible v1.0. Próxima vista: [Front View](prompts/e-line-pulse-front-view-master.md), com três referências oficiais.

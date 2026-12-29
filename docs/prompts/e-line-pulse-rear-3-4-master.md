@@ -1,6 +1,6 @@
 # Velocity E-Line Pulse — Rear 3/4 Master
 
-**28/12/2026 · Candidata aguardando aprovação · 2/8 Masters aprovados**
+**28/12/2026 · Aprovada e publicada · 3/8 Masters aprovados**
 
 ## Referências obrigatórias
 
@@ -41,4 +41,4 @@ Edit the supplied photo with ONLY a very localized removal of ALL the graphics o
 - PNG 1536 × 1024, `e-line-pulse-rear-3-4-candidate.png`, blob Git local `87b7b3d96fda86a748c25ed1c79afafc1f7631dc`. A geração partiu dos dois Masters oficiais com hashes verificados antes da operação.
 - A edição generativa removeu as cinco inscrições/assinaturas mantendo a composição visual; a comparação RGB indica alterações em 1.545.904 de 1.572.864 pixels entre a primeira geração e a versão limpa, inclusive fora das regiões de marca. Não se trata de edição pixel a pixel invariável. Aplicação vetorial posterior, com paths originais, PULSE e Pulse Signal, alterou somente 3.985 pixels (0,253%) em relação à base limpa.
 - Vista traseira direita com roda traseira visualmente maior pela perspectiva, pneus inteiros, margem inferior maior que na Front 3/4. Quadro, azul Ion Blue, junções suavizadas, bateria, motor, garfo, headlight, display, selim e iluminação coerentes com as duas referências. Cassete, câmbio e corrente visíveis; ambos os pedais aparecem, mas braço distante parcialmente oculto. Somente avaliação visual, sem validação dimensional ou mecânica.
-- Candidata aguardando aprovação; não promover ao repositório como Master antes do aceite.
+- Aprovação confirmada pelo usuário em 28/12/2026. [PNG oficial](../../assets/bikes/e-line/pulse/master/e-line-pulse-rear-3-4-master.png) publicado sem alterações, blob idêntico. Próxima vista: [Front View](e-line-pulse-front-view-master.md).
