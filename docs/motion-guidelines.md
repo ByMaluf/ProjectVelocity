@@ -51,14 +51,14 @@ Um efeito novo precisa caber em um desses dois motivos. Ficam de fora partícula
 
 ## Filme da campanha
 
-A rolagem abre o quadro; o filme corre no próprio tempo. A câmera dele é a única que se move: a imagem não tem parallax, só o título.
+A rolagem abre o quadro; o filme corre no próprio tempo. A câmera dele é a única que se move: a imagem não tem parallax, só o título. As duas linhas dele chegam de lados opostos e já estão no lugar quando o quadro termina de abrir.
 
 - **Do pôster ao filme:** o pôster é o primeiro quadro do próprio vídeo. O filme aparece por cima quando já pode mostrar esse mesmo quadro, por isso a troca não se nota.
 - **Recomeço:** o último quadro fica por cima enquanto a primeira cena chega por baixo, já em movimento, por uma borda suave na inclinação do corte. Sem fio lime.
 - **Carregamento:** nada é baixado até a seção ficar a uma tela e meia de distância.
 - **Início:** sozinho, só quando o navegador prevê tocar até o fim sem parar. Até lá, fica a foto. O botão ignora essa espera.
-- **Pausa:** fora da tela ou com a aba escondida, para e depois continua de onde estava. A pausa feita pela pessoa vale até ela apertar Play.
-- **Só pelo botão:** com movimento reduzido, economia de dados, rede lenta ou navegador que recusa o início automático. Com movimento reduzido, toca uma vez e volta à foto.
+- **Pausa:** fora da tela ou com a aba escondida, para e depois continua de onde estava. A pausa feita pela pessoa vale até ela apertar Play: rolar, trocar de aba, mudar o movimento reduzido ou chegar ao fim do filme não a desfazem.
+- **Só pelo botão:** com movimento reduzido, economia de dados, rede lenta ou navegador que recusa o início automático. Com movimento reduzido, toca uma vez e volta à foto. Ligar essa preferência para o filme; desligar o deixa tocar sozinho de novo, se a pessoa não o pausou.
 - **Falha:** ficam a foto e os links; o botão some, porque não teria função.
 
 ## Transições de página

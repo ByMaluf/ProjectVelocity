@@ -14,7 +14,7 @@ export function Campaign() {
     <section aria-labelledby="campaign-title" className="relative overflow-clip">
       <CampaignLandscape film={getFilm("trail-rift-fpv")} titleId="campaign-title" />
 
-      <div className="shell page-grid relative z-10 gap-y-10 pt-10 pb-(--section) lg:-mt-[5vw] lg:pt-0">
+      <div className="shell page-grid relative z-10 gap-y-10 pt-10 pb-(--section) lg:-mt-[4vw] lg:pt-0 lg:wide:mt-0 lg:wide:pt-[3vw]">
         <Reveal as="figure" variant="wipe" className="col-span-full -mx-(--gutter) md:col-span-4 md:mx-0 lg:col-span-5">
           <Image
             src={action.src}

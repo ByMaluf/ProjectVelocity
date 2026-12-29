@@ -83,6 +83,8 @@
 }
 
 @custom-variant hoverable (@media (hover: hover) and (pointer: fine));
+/* Short or ultrawide windows, where a 16:9 film does not fit. */
+@custom-variant wide (@media (min-aspect-ratio: 2/1));
 @custom-variant no-js (@media (scripting: none));
 
 :root {
