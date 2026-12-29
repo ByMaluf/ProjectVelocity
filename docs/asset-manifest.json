@@ -297,6 +297,25 @@
       "fallback": "assets/bikes/trail/rift/master/trail-rift-front-3-4-master.png"
     }
   ],
+  "films": [
+    {
+      "id": "trail-rift-fpv",
+      "source": "public/videos/campaigns/home/trail-rift-fpv.mp4",
+      "url": "/videos/campaigns/home/trail-rift-fpv.mp4",
+      "sourceSha": "baa207eedd980726a82ed8bb4b4ef8da6d8d2c3a",
+      "sourceBytes": 9176308,
+      "width": 1920,
+      "height": 1080,
+      "framesPerSecond": 24,
+      "seconds": 15,
+      "codec": "H.264",
+      "audio": false,
+      "poster": "assets/campaigns/home/web/trail-rift-fpv-poster.webp",
+      "posterSha": "1b8c54d5abe5441a55993a7e2001880d4c69578a",
+      "posterBytes": 160812,
+      "alt": "A cyclist descending a rocky mountain trail on a Velocity Trail Rift, with snow-capped peaks behind"
+    }
+  ],
   "brand": [
     {
       "source": "assets/brand/velocity-icon-black.svg",

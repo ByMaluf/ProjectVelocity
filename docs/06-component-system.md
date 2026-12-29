@@ -46,6 +46,11 @@ Deve combinar:
 - baixa decoração;
 - ideal para ações editoriais.
 
+### Icon button
+- área de toque mínima de 44 px e nome acessível;
+- `plain`: sem fundo, clareia no hover; para superfícies escuras lisas;
+- `media`: fundo preto translúcido e borda, escurece no hover; para controles sobre foto ou vídeo.
+
 ## Chips e badges
 
 Uso:

@@ -1,0 +1,57 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-height: 3.125rem;
+  padding: 0.8rem 1.5rem;
+  border: 0.0625rem solid transparent;
+  border-radius: var(--radius-md);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  /* Two-tone diagonal fill: the hover wipe follows the slash in the logo. */
+  background-image: linear-gradient(105deg, var(--to) 50%, var(--from) 50.2%);
+  background-origin: border-box;
+  background-repeat: no-repeat;
+  background-size: 230% 100%;
+  background-position: 100% 0;
+  transition:
+    background-position 420ms var(--ease-velocity),
+    color 200ms ease-out,
+    border-color 200ms ease-out,
+    scale 160ms ease-out;
+}
+
+.button:active {
+  scale: 0.98;
+}
+
+.button:disabled {
+  opacity: 0.45;
+}
+
+.primary {
+  --from: var(--color-lime);
+  --to: var(--color-white);
+  color: var(--color-black);
+}
+
+.secondary {
+  --from: transparent;
+  --to: var(--color-white);
+  border-color: var(--color-line-strong);
+  color: var(--color-white);
+}
+
+@media (hover: hover) {
+  .button:not(:disabled):hover {
+    background-position: 0 0;
+  }
+
+  .secondary:not(:disabled):hover {
+    border-color: var(--color-white);
+    color: var(--color-black);
+  }
+}

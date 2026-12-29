@@ -271,3 +271,50 @@ O usuário aprovou a [Drivetrain Detail Master V01](../assets/bikes/e-line/pulse
 
 O usuário solicitou não criar séries extensivas de assets adicionais por modelo e autorizou prosseguir com a preparação completa, criar CLAUDE.md e passar a implementação ao Claude, com revisão posterior das preferências na UI. Adotou-se Aero Vector protagonista do hero e engineering, Trail Rift da campanha. Flow/Pulse usam Masters. Quatro complementares (stage, cutout, landscape, action) produzidos em uma tentativa cada; são candidatas editoriais não aprovadas individualmente, WebP derivados e PNGs origem, fallback Masters. O hero é composto em camadas animáveis, não exige vídeo/3D ou uma geração adicional com a bike inserida no ambiente. 
 A [Home](pages/home-page.md) refina a antiga arquitetura conceitual; [Motion](motion-guidelines.md) define narrativa scroll + microinterações; [Page Specs](pages/site-page-specs.md) coloca foco em Home, catálogo/produto, demais rotas demo; [Content v1](content-v1.md) mantém inglês como padrão inicial e ficha nominal sem alegação comercial. Decisões operacionais delegadas: não inventar preços/tamanhos, local demo cart/checkout sem cobrança, vídeo/3D e autenticação fora do caminho crítico até necessidade concreta. O [CLAUDE.md](../CLAUDE.md) é instrução central. Nenhuma alteração nas quatro Vehicle Bibles ou Masters. Código e validação browser ainda pendentes para Claude.
+
+## Implementação v1 (2026-12-29)
+
+- **Linha da Vector como motivo da interface.** A linha lime do quadro, horizontal e depois diagonal, orienta a narrativa de engenharia, o seletor de modelos e o hover dos botões.
+- **Pin com `position: sticky`.** O pin do GSAP deslocava o painel em rolagem rápida (CLS medido de 1,3 a 3,5). O ScrollTrigger segue controlando linha, imagem e capítulo ativo; o CSS apenas segura o painel.
+- **Crossfade por tempo.** O scroll decide o capítulo e a transição sempre termina, para ninguém parar entre duas fotos sobrepostas. *Substituído no mesmo dia pelo corte guiado pela rolagem; veja a seção seguinte.*
+- **Categoria e produto dividem `/bikes/[slug]`.** Um teste garante que os slugs não colidem.
+- **Newsletter omitida**, como a especificação da Home permite. Não há formulário que colete dados.
+- **Assistência só aparece como prioridade no Bike Finder** depois que a pessoa pede motor. O resultado avisa que a Pulse não é indicada para trilhas técnicas.
+- **TypeScript 6 e ESLint 9**, porque os plugins usados ainda não suportam as versões seguintes.
+- **Imagens servidas em WebP** pelo otimizador do Next a partir dos PNGs oficiais, que permanecem intactos. Um teste compara os 32 Masters com o manifesto, byte a byte.
+
+## Refinamento visual e motion (2026-12-29)
+
+- **O corte do logo como aresta única.** Toda foto, seção, capítulo e página entra pela mesma inclinação. Isso dá unidade a movimentos diferentes sem repetir o fade da primeira versão. O comportamento completo está nas [Motion Guidelines v2](motion-guidelines.md).
+- **Busca do catálogo em memória, URL como espelho.** O campo era controlado por `useSearchParams`. O Next aplica `history.replaceState` em uma transição de baixa prioridade, então o React devolvia o texto antigo ao campo e a tecla seguinte partia dele. Atrasar só a escrita na URL não bastaria, porque a leitura continuaria defasada. O estado passou a ser síncrono (`search-state.ts`), com as escritas na URL agrupadas em 180 ms, e só navegações reais voltam da URL para o campo.
+- **Corte guiado pela rolagem na Engineering.** O crossfade por tempo separava a imagem do gesto. Com o corte, parar no meio mostra duas fotos lado a lado, nunca sobrepostas, e a volta é idêntica à ida. O texto continua com tempo próprio, porque meia frase não se lê.
+- **`clip-path` aceito, apesar da preferência por `transform` e `opacity`.** O corte não existe sem ele. Em GPU integrada, a rolagem da Home manteve média de 8,3 a 8,5 ms por quadro, sem deslocar o layout.
+- **Transições de página com a View Transitions API**, pelo `<ViewTransition>` do React. A alternativa com Motion exigiria manter a página antiga montada e atrasar a rota. Onde a API não existe, a página apenas troca. Voltar e Avançar não animam: é o comportamento do React, e preserva a posição de rolagem.
+- **Hero parado por CSS, não por script.** A próxima seção sobe sobre ele com `position: sticky`, sem trilho extra de rolagem.
+- **Uma ferramenta por elemento.** CSS nas entradas, Motion em rolagem e ponteiro, GSAP só na Engineering. Quando dividem uma cena, cada uma escreve no próprio elemento.
+- **Entrada do hero encurtada depois de medir.** A primeira versão da sequência deixava a tela pronta mais tarde que a página anterior. Os tempos foram reduzidos até ficar mais rápida que ela, no desktop e no celular.
+- **Luz da página de produto feita com a própria foto.** O fundo ao redor da imagem usa a prévia desfocada que o Next já gera, sem arquivo novo e sem tocar nos Masters.
+- **Nenhuma dependência adicionada.** A reordenação de listas usa a Web Animations API em um hook próprio (`use-flip.ts`).
+
+## Estabilização antes do merge (2026-12-29)
+
+- **Token próprio para a opção não escolhida.** Os nomes inativos do seletor usavam `--color-muted` (3,16:1 sobre o preto). O novo `--color-idle` (`#767B80`, 4,63:1) fica entre Muted e Steel, para o hover em Steel continuar mais claro. O Muted da marca não mudou.
+- **Header espera a troca de página para clarear.** A página nova começa no topo, então ele ficava transparente com a anterior ainda embaixo. O atraso é de CSS, vale só com uma transição de página ativa e usa o tempo do corte.
+- **Movimento reduzido sem exceção.** Um fade curto costuma ser aceito nesse modo, mas a regra do projeto é página parada. O `MotionProvider` desliga todas as animações do Motion, e não apenas os deslocamentos.
+- **O teste registra o percurso, não o instante.** A cada navegação o React cria dois registros de duração zero (`::view-transition` e o grupo `root`) para esconder a imagem da raiz. Eles duram até a transição terminar e às vezes eram contados como animação. O teste agora ignora o que não tem duração e anota, a cada quadro, tudo o que tem.
+
+## Filme da campanha na Home (2026-12-29)
+
+O vídeo da Trail Rift foi fornecido e pedido para a Home. Isso substitui, só nesta seção, a orientação de não usar vídeo por padrão.
+
+- **Sem parar na tela.** Segurar o filme com `position: sticky`, como no hero, cortaria até um quarto da altura em notebooks comuns, e a bicicleta ocupa quase toda ela. A página rola pelo quadro, que segue em 16:9 até o limite da altura da janela. No celular, o corte é 4:3: o ciclista fica entre 24% e 87% da largura durante o filme, então a bicicleta aparece inteira em todas as cenas.
+- **Corte planejado em janelas largas.** A bicicleta inteira não cabe em proporções próximas de 21:9 sem faixas pretas. Nelas, o corte guarda capacete, tronco, quadro e as rodas até perto dos cubos, e perde o chão. Antes o quadro podia ter 125% da altura da janela, e nenhuma posição da rolagem mostrava a cena toda.
+- **Título menor no desktop.** De 190 para 125 px em uma tela de 1440. No tamanho original ele cobria as costas do ciclista; com 133 px, o ponto final ainda encostava nele entre 5 e 8 s.
+- **Distância entre título e ciclista.** Reduzir só o título custaria impacto. A imagem ficou 5% mais larga que o quadro no desktop, presa à esquerda, o que leva o ciclista para a direita sem distorcer. Na abertura, as duas linhas chegam de lados opostos: a mais longa vem da margem e não passa sobre ele. No pior momento do filme sobram de 3,8% a 6,3% da largura, conforme a tela.
+- **Sombra só onde há texto.** O escurecimento lateral caiu de 70% para 44%, e uma sombra acompanha o título. O contraste, medido na tela a cada meio segundo do filme, nunca fica abaixo de 3,29:1. O mínimo para texto grande é 3:1.
+- **Foto complementar em corte vertical.** A `trail-action` mostra a mesma cena do primeiro quadro do filme, e as duas ficavam repetidas em sequência. O arquivo é o mesmo; mudou o enquadramento.
+- **Três perguntas separadas para tocar.** O que a pessoa escolheu, o que o filme pode fazer sozinho e o que está na tela ficam em variáveis distintas, combinadas em um só lugar (`mayPlay`). Antes, uma única variável guardava as três, e a mudança de movimento reduzido apagava a pausa feita à mão.
+- **Botão sobre imagem é uma variante.** `cn()` só junta nomes de classe: com dois fundos no mesmo elemento, vence a ordem do CSS, não a do componente. O `IconButton` agora tem `plain` e `media`, cada um com um único fundo. Evita `!important` e uma dependência só para resolver conflitos.
+- **Recomeço com um só vídeo.** Dois vídeos alternados poderiam baixar o arquivo duas vezes. Um `canvas` guarda o último quadro durante a passagem.
+- **Esperar em vez de engasgar.** O filme pede cerca de 5 Mbit/s. Abaixo disso ele começava e engasgava; agora a foto fica até haver vídeo suficiente.
+- **`trail-landscape` continua em uso** na capa da história "Beyond the road".

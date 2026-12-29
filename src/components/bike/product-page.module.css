@@ -1,0 +1,143 @@
+.hero {
+  --floor: 2.5rem;
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+}
+
+.stage {
+  position: relative;
+  padding-top: var(--header);
+}
+
+/*
+ * The studio carries on past the photo. It is the tiny preview the page already holds: border-image
+ * stretches only its outer pixels, so the wall keeps the tone it has where the photo ends.
+ */
+.studio {
+  position: absolute;
+  z-index: -1;
+  inset: 0 -2rem calc(var(--floor) * -1);
+  border: 0 solid transparent;
+  border-width: var(--header) 2rem var(--floor);
+  border-image-slice: 1 fill;
+  filter: blur(1.5rem);
+  mask-image: linear-gradient(rgb(0 0 0 / 0.55), black var(--header), black calc(100% - 3.5rem), transparent calc(100% - 0.5rem));
+  animation: lights 1200ms ease-out backwards;
+}
+
+.photo {
+  mask-image: linear-gradient(transparent, black 9%, black 90%, transparent);
+}
+
+.photo img {
+  width: 100%;
+  height: auto;
+}
+
+.copy {
+  padding: 1.5rem var(--gutter) 3.5rem;
+}
+
+.model {
+  font-size: clamp(6rem, 32vw, 12rem);
+  line-height: 0.8;
+  letter-spacing: -0.015em;
+  margin-left: -0.03em;
+  /* Long names may run past the column, over the photo. */
+  overflow-y: clip;
+  padding-block: 0.1em;
+  margin-block: -0.1em;
+}
+
+.model > span {
+  display: block;
+  animation: rise 900ms 140ms var(--ease-velocity) backwards;
+}
+
+/* Wide: the studio photo bleeds off the right edge, low enough to keep handlebars clear of the navigation. */
+@media (min-width: 64rem) {
+  .hero {
+    --photo: min(65vw, 122svh);
+    --drop: calc(var(--header) * 0.65);
+    --floor: clamp(3rem, 6vw, 6rem);
+    --wall: calc(100vw - var(--photo));
+    display: grid;
+    align-items: end;
+    min-height: calc(var(--photo) * 0.75 + var(--drop) + var(--floor));
+    overflow: hidden;
+  }
+
+  .stage {
+    position: absolute;
+    inset: 0;
+    padding: 0;
+  }
+
+  .studio {
+    inset: -2rem -2rem 0 0;
+    border-width: calc(var(--drop) + 2rem) 2rem var(--floor) var(--wall);
+    mask-image:
+      linear-gradient(
+        to right,
+        transparent calc(var(--wall) * 0.15),
+        rgb(0 0 0 / 0.14) calc(var(--wall) * 0.4),
+        rgb(0 0 0 / 0.5) calc(var(--wall) * 0.72),
+        black calc(var(--wall) * 1.04)
+      ),
+      linear-gradient(to top, transparent 1%, rgb(0 0 0 / 0.3) 7%, black 17%);
+    mask-composite: intersect;
+  }
+
+  .photo {
+    position: absolute;
+    top: var(--drop);
+    right: 0;
+    width: var(--photo);
+    aspect-ratio: 4 / 3;
+    mask-image:
+      linear-gradient(to right, transparent, black 8%),
+      linear-gradient(transparent, black 10%, black 92%, transparent);
+    mask-composite: intersect;
+    animation: arrive 900ms var(--ease-velocity) backwards;
+  }
+
+  .photo img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .copy {
+    position: relative;
+    max-width: var(--wall);
+    padding-block: calc(var(--header) + 2rem) calc(var(--floor) + 2.5rem);
+  }
+
+  .model {
+    font-size: clamp(6rem, 12.4vw, 15rem);
+  }
+}
+
+/* The page transition already brought the photo and its light here. */
+:global(html[data-navigated]) :is(.photo, .studio) {
+  animation: none;
+}
+
+@keyframes lights {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(112%);
+  }
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateX(2.5%);
+  }
+}

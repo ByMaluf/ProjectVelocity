@@ -1,0 +1,144 @@
+/*
+ * Page transitions, driven by React's <ViewTransition> on top of the View Transitions API.
+ * Browsers without it, reduced motion and history navigation simply change page.
+ *
+ * Kinds: the default "cut" between unrelated pages, "morph" when a photo continues on the next
+ * page, "filter" between views of the catalog.
+ */
+
+:root {
+  --cut-time: 540ms;
+  --cut-ease: cubic-bezier(0.6, 0, 0.15, 1);
+  /* Horizontal run of the slash over one screen: tan(14.6deg), the angle of the logo. */
+  --cut-run: 26svh;
+}
+
+/* The page stays usable while a transition plays. */
+::view-transition {
+  pointer-events: none;
+  background: var(--color-black);
+}
+
+/* The header is the fixed point of every navigation. */
+::view-transition-group(site-header) {
+  z-index: 100;
+  animation: none;
+}
+
+::view-transition-old(site-header) {
+  display: none;
+}
+
+::view-transition-new(site-header) {
+  animation: none;
+}
+
+/* Cut: the next page is uncovered by a slanted edge, the current one falls back into the dark. */
+::view-transition-old(.page-out) {
+  animation: page-out var(--cut-time) var(--cut-ease) both;
+}
+
+::view-transition-new(.page-in) {
+  animation: page-in var(--cut-time) var(--cut-ease) both;
+}
+
+/* The same edge, a hair ahead of the page and in lime. */
+::view-transition-image-pair(.page-in) {
+  background: var(--color-lime);
+  animation: page-edge var(--cut-time) var(--cut-ease) both;
+}
+
+/* Morph: the photo travels, everything else gives way to it. */
+::view-transition-old(.page-fade-out) {
+  animation: page-fade 160ms ease-in reverse both;
+}
+
+::view-transition-new(.page-fade-in) {
+  animation: page-fade 320ms 120ms ease-out both;
+}
+
+::view-transition-group(.morph) {
+  /* Layers are stacked in order of appearance, which would leave the new page on top. */
+  z-index: 1;
+  animation-duration: 560ms;
+  animation-timing-function: var(--ease-velocity);
+}
+
+/* Photos keep their proportions while the frame changes shape around them. */
+::view-transition-old(.morph),
+::view-transition-new(.morph) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  overflow: clip;
+  animation-duration: 200ms;
+}
+
+/* Copy that overlaps the photo gets its own layer, or the traveling photo would cover it. */
+html:active-view-transition-type(morph) [data-over-photo] {
+  view-transition-name: over-photo;
+}
+
+::view-transition-group(over-photo) {
+  z-index: 2;
+  animation: none;
+}
+
+::view-transition-old(over-photo) {
+  animation: page-fade 120ms ease-in reverse both;
+}
+
+html:active-view-transition-type(from-below)::view-transition-old(over-photo) {
+  display: none;
+}
+
+::view-transition-new(over-photo) {
+  animation: over-photo 480ms 180ms var(--ease-velocity) both;
+}
+
+@keyframes page-in {
+  from {
+    clip-path: polygon(calc(100vw + var(--cut-run)) 0, calc(100vw + var(--cut-run)) 0, 100vw 100svh, 100vw 100svh);
+  }
+  to {
+    clip-path: polygon(0 0, calc(100vw + var(--cut-run)) 0, 100vw 100svh, calc(-1 * var(--cut-run)) 100svh);
+  }
+}
+
+@keyframes page-edge {
+  from {
+    clip-path: polygon(calc(100vw + var(--cut-run)) 0, calc(100vw + var(--cut-run)) 0, 100vw 100svh, 100vw 100svh);
+  }
+  to {
+    clip-path: polygon(-0.25rem 0, calc(100vw + var(--cut-run)) 0, 100vw 100svh, calc(-1 * var(--cut-run) - 0.25rem) 100svh);
+  }
+}
+
+@keyframes page-out {
+  to {
+    opacity: 0.25;
+    transform: translateX(-4vw);
+  }
+}
+
+@keyframes page-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes over-photo {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-image-pair(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

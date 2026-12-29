@@ -1,0 +1,61 @@
+.plate {
+  position: absolute;
+  inset: 0;
+}
+
+/* The first shots keep the rider on the right. When they reach the center, they stay off this column. */
+.shade {
+  position: absolute;
+  inset: 0;
+  display: none;
+  /* Measured on the whole film: the title keeps at least 3:1, even against the sunset. */
+  background: linear-gradient(105deg, rgb(10 10 10 / 0.44), rgb(10 10 10 / 0.38) 24%, rgb(10 10 10 / 0.3) 40%, transparent 60%);
+  pointer-events: none;
+}
+
+/* The ground fades into the page. Eased by hand, so the wheels stay clear and no band shows. */
+.ground {
+  position: absolute;
+  inset: auto -0.0625rem -0.0625rem;
+  height: 22%;
+  background: linear-gradient(to top, rgb(10 10 10), rgb(10 10 10 / 0.74) 22%, rgb(10 10 10 / 0.36) 48%, rgb(10 10 10 / 0.1) 76%, transparent);
+  pointer-events: none;
+}
+
+/* In wide windows the wheels run down to the edge of the crop, so the fade is shorter. */
+@media (min-aspect-ratio: 2/1) {
+  .ground {
+    height: 13%;
+  }
+}
+
+/* Last frame of the film, wiped by a soft edge with the slope of the cut. */
+.cover {
+  mask-image: linear-gradient(105deg, #000 42%, transparent 58%);
+  mask-size: 300% 100%;
+  mask-repeat: no-repeat;
+}
+
+@media (min-width: 64rem) {
+  /* A little wider than the frame and held on the left: it moves the rider away from the title. */
+  .plate {
+    right: -5%;
+  }
+
+  .shade {
+    display: block;
+  }
+
+  /* Travels with the title and darkens only what is behind it, so the shade can leave the mountains alone. */
+  .title {
+    isolation: isolate;
+  }
+
+  .title::before {
+    content: "";
+    position: absolute;
+    inset: -45% -22% -45% -10%;
+    z-index: -1;
+    background: radial-gradient(closest-side, rgb(10 10 10 / 0.42), rgb(10 10 10 / 0.3) 45%, transparent);
+  }
+}

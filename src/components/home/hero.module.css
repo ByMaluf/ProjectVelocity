@@ -1,0 +1,353 @@
+/* Mobile first: copy, then the complete bike on its own stage. */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-top: calc(var(--header) + 1.25rem);
+}
+
+.copy {
+  padding-inline: var(--gutter);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(5.5rem, 29vw, 11rem);
+  line-height: 0.82;
+  letter-spacing: -0.015em;
+  margin-left: -0.03em;
+}
+
+.line {
+  display: block;
+  /* Clips the entrance, with room for the tops of the letters. */
+  overflow: hidden;
+  padding-top: 0.06em;
+  margin-top: -0.06em;
+}
+
+/*
+ * Entrance, one sequence: the studio light opens from the right (veil), the bike rolls in,
+ * the title rises line by line, then the copy, the actions and the figures. A reflection
+ * crosses the frame at the end. The delays are short on purpose: the sequence may not make the
+ * first screen complete later than a plain page would be.
+ */
+.line > span {
+  display: inline-block;
+  animation: rise 800ms var(--ease-velocity) backwards;
+}
+
+.line:nth-child(1) > span {
+  animation-delay: 0ms;
+}
+
+.line:nth-child(2) > span {
+  animation-delay: 60ms;
+}
+
+.line:nth-child(3) > span {
+  animation-delay: 120ms;
+}
+
+.lead {
+  max-width: 26rem;
+  margin-top: 1.5rem;
+  font-size: var(--text-lead);
+  line-height: var(--text-lead--line-height);
+  color: rgb(245 245 243 / 0.85);
+  animation: settle 550ms 200ms var(--ease-velocity) backwards;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+  animation: settle 550ms 250ms var(--ease-velocity) backwards;
+}
+
+.scene {
+  position: relative;
+  margin-top: 1rem;
+  overflow: hidden;
+  padding-bottom: 5%;
+}
+
+.stage {
+  position: absolute;
+  inset: 0;
+}
+
+.stage img {
+  object-fit: cover;
+  object-position: 82% 100%;
+}
+
+/* A soft pool of light on the backdrop that leans toward the pointer. */
+.light {
+  position: absolute;
+  inset: -12%;
+  background: radial-gradient(38% 46% at 68% 44%, rgb(245 245 243 / 0.09), transparent);
+}
+
+.falloff {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, var(--color-black), transparent 28%),
+    linear-gradient(to top, var(--color-black), transparent 22%);
+}
+
+/* Darkness with a slanted edge. The right side is lit from the first frame and the light opens to the left. */
+.veil {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 220%;
+  background: linear-gradient(105deg, var(--color-black) 52%, transparent 76%);
+  transform: translateX(-100%);
+  animation: unveil 1000ms cubic-bezier(0.22, 0.2, 0.1, 1) backwards;
+  pointer-events: none;
+}
+
+.dim {
+  position: absolute;
+  inset: 0;
+  background: var(--color-black);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.bike {
+  position: relative;
+  width: 104%;
+  margin-left: -1%;
+}
+
+.bike img {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.entry {
+  position: relative;
+  animation: entry 1100ms var(--ease-velocity) backwards;
+}
+
+/* Contact shadows, placed on the two tire patches of the cutout. */
+.shadow,
+.contactRear,
+.contactFront {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.shadow {
+  left: 9%;
+  top: 80%;
+  width: 78%;
+  height: 15%;
+  rotate: 12deg;
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.82), rgb(0 0 0 / 0.5) 45%, transparent);
+}
+
+.contactRear {
+  left: 9%;
+  top: 78.6%;
+  width: 21%;
+  height: 4.4%;
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.95), rgb(0 0 0 / 0.6) 50%, transparent);
+}
+
+.contactFront {
+  left: 57%;
+  top: 92.4%;
+  width: 26%;
+  height: 5.2%;
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.95), rgb(0 0 0 / 0.6) 50%, transparent);
+}
+
+/* Reflections only exist inside the bike's own outline, so its shape is never altered. */
+.sheen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  mask: var(--mask) 0 0 / 100% 100% no-repeat;
+  mix-blend-mode: color-dodge;
+  pointer-events: none;
+}
+
+/*
+ * Dodging with mid grey multiplies the exposure of what is underneath, so highlights bloom and
+ * the carbon stays black. The gradient is clear well before the corners of its box.
+ */
+.sweep,
+.glint {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 60%;
+  background: linear-gradient(105deg, transparent 33%, rgb(142 142 139 / 0.55) 44%, rgb(142 142 139) 50%, rgb(142 142 139 / 0.55) 56%, transparent 67%);
+}
+
+.sweep {
+  transform: translateX(180%);
+  animation: sweep 1300ms 450ms cubic-bezier(0.45, 0, 0.3, 1) backwards;
+}
+
+.glint {
+  width: 80%;
+  background: linear-gradient(105deg, transparent 28%, rgb(105 105 102) 50%, transparent 72%);
+}
+
+.specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  padding: 0.75rem var(--gutter) 0;
+  font-size: 0.875rem;
+  color: var(--color-steel);
+}
+
+/* Wide: one full-bleed frame, type on the left and the bike lit from the right. */
+@media (min-width: 64rem) and (min-aspect-ratio: 11/10) {
+  .hero {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-height: 100svh;
+    padding-top: var(--header);
+  }
+
+  .copy {
+    position: relative;
+    z-index: 1;
+    align-self: center;
+    justify-self: start;
+    padding-block: 1.5rem;
+  }
+
+  .title {
+    font-size: clamp(5rem, min(12vw, 23svh), 18rem);
+  }
+
+  .lead {
+    margin-top: clamp(1.25rem, 3.4svh, 2.25rem);
+  }
+
+  .scene {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .stage {
+    inset: -2% -2% 0;
+  }
+
+  .stage img {
+    object-position: 100% 62%;
+  }
+
+  .falloff {
+    background:
+      linear-gradient(to right, rgb(10 10 10 / 0.72), transparent 46%),
+      linear-gradient(to bottom, rgb(10 10 10 / 0.7), transparent 20%),
+      linear-gradient(to top, var(--color-black), transparent 16%);
+  }
+
+  .bike {
+    position: absolute;
+    right: max(-1vw, (100vw - 175svh) / 2 - 8vw);
+    bottom: 3svh;
+    width: min(63vw, 112svh);
+    margin: 0;
+    transform-origin: 60% 80%;
+  }
+
+  .specs {
+    position: relative;
+    z-index: 1;
+    padding-block: 0 2rem;
+    color: rgb(245 245 243 / 0.72);
+  }
+
+  .specs li {
+    animation: settle 550ms 320ms var(--ease-velocity) backwards;
+  }
+
+  .specs li:nth-child(2) {
+    animation-delay: 370ms;
+  }
+
+  .specs li:nth-child(3) {
+    animation-delay: 420ms;
+  }
+
+  .specs li:nth-child(n + 4) {
+    animation-delay: 470ms;
+  }
+}
+
+/* Keep in sync with HELD in hero-scene.tsx. The next section slides over a frame that stays put. */
+@media (min-width: 64rem) and (min-aspect-ratio: 11/10) and (min-height: 40rem) and (prefers-reduced-motion: no-preference) {
+  .hero {
+    position: sticky;
+    top: 0;
+    height: 100svh;
+  }
+
+  .stage {
+    /* Room for the upward drift. */
+    bottom: -4%;
+  }
+}
+
+/* Short windows: everything still fits above the fold. */
+@media (min-width: 64rem) and (min-aspect-ratio: 11/10) and (max-height: 45rem) {
+  .title {
+    font-size: clamp(4.5rem, min(12vw, 18.5svh), 18rem);
+  }
+
+  .copy {
+    padding-block: 0.75rem;
+  }
+
+  .specs {
+    padding-bottom: 1.25rem;
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(105%);
+  }
+}
+
+@keyframes settle {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}
+
+@keyframes unveil {
+  from {
+    transform: translateX(-10%);
+  }
+}
+
+@keyframes entry {
+  from {
+    transform: translateX(-7%);
+  }
+}
+
+@keyframes sweep {
+  from {
+    transform: translateX(-100%);
+  }
+}
