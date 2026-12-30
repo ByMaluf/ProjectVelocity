@@ -19,5 +19,4 @@ export function useMediaQuery(query: string): boolean {
   );
 }
 
-/** Wide screens whose user has not asked for reduced motion. */
 export const RICH_MOTION = "(min-width: 64rem) and (prefers-reduced-motion: no-preference)";

@@ -4,25 +4,20 @@ import { useEffect, useRef, useState, type RefObject } from "react";
 
 const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
 
-/** Share of the stage on screen that starts the film, and the lower one that stops it. */
+/** Share of the stage on screen that starts and stops the film. */
 const ENTER = 0.5;
 const LEAVE = 0.15;
 
-/** The film asks for about 5 Mbit/s: on a slow or metered connection it waits to be asked for. */
+/** The film needs about 5 Mbit/s. */
 function hasRoomyConnection() {
   const { connection } = navigator as Navigator & { connection?: { saveData: boolean; effectiveType: string } };
   return !connection || (!connection.saveData && connection.effectiveType === "4g");
 }
 
 /**
- * Plays a silent film while its stage is on screen. Nothing is downloaded until the stage is
- * near. With reduced motion or a limited connection the film only starts by hand.
- *
- * What the visitor chose, what the film may do by itself and what is on screen are kept apart,
- * and `mayPlay` is the only place where they meet. So no event can undo a pause made by hand.
- *
- * Expects the first frame to be painted under the video: the video stays transparent until it
- * can show that same frame, so the handover is not noticeable.
+ * Plays a silent film while its stage is on screen, and downloads it only when the stage is near.
+ * `mayPlay` is the one place that combines the visitor's choice, autoplay and visibility, so no
+ * event can undo a manual pause. The first frame must already be painted under the video.
  */
 export function useFilm(src: string, stage: RefObject<HTMLElement | null>) {
   const video = useRef<HTMLVideoElement>(null);
@@ -37,19 +32,17 @@ export function useFilm(src: string, stage: RefObject<HTMLElement | null>) {
     if (!film || !stage.current) return;
 
     const calm = window.matchMedia(REDUCED_MOTION);
-    /** Pressed by hand. A pause lasts until play is pressed. */
     let choice: "play" | "pause" | null = null;
     let onStage = false;
-    /** The browser did not let the film start by itself. */
+    /** The browser blocked autoplay. */
     let refused = false;
-    /** What the control says. At the end of the film it is not the same as `film.paused`. */
+    /** What the control says. At the end of the film it differs from `film.paused`. */
     let shown = false;
     let roomy: boolean | undefined;
 
     // The connection is judged once, when the film is first needed: a later estimate must not stop one already here.
     const startsAlone = () => !calm.matches && !refused && (roomy ??= hasRoomyConnection());
     const mayPlay = () => onStage && !document.hidden && (choice ? choice === "play" : startsAlone());
-    /** From here on the film needs a new press to play, unless it may start by itself. A pause stays. */
     const forgetPlay = () => {
       if (choice === "play") choice = null;
     };
@@ -68,16 +61,11 @@ export function useFilm(src: string, stage: RefObject<HTMLElement | null>) {
     const start = () => {
       load();
       film.play().catch((error: DOMException) => {
-        // Some phones only start a film by hand, for example to save battery.
         if (error.name === "NotAllowedError") refused = true;
       });
     };
 
-    /**
-     * By itself the film only starts when the browser expects to reach the end without stopping,
-     * or when the browser will not load any further until it plays, as phones do. Until then the
-     * photo stays: it looks better than a film that stutters.
-     */
+    /** Enough data to reach the end, or all the browser will load before playing, as phones do. */
     const flowsFreely = () => film.readyState === film.HAVE_ENOUGH_DATA || film.networkState === film.NETWORK_IDLE;
 
     const sync = () => {
@@ -89,14 +77,14 @@ export function useFilm(src: string, stage: RefObject<HTMLElement | null>) {
     press.current = () => {
       choice = shown ? "pause" : "play";
       if (choice === "play") {
-        // Whoever reached the button sees enough of the stage, and a press is what the browser was waiting for.
+        // Reaching the button means the stage is in view, and a press lifts the autoplay block.
         onStage = true;
         refused = false;
       }
       sync();
     };
 
-    /** Keeps the last frame on top while the first shot arrives under it, along the slope of the cut. */
+    /** Holds the last frame on top while the first shot arrives under it. */
     const dissolve = () => {
       const still = cover.current;
       const context = still?.getContext("2d");
@@ -146,12 +134,12 @@ export function useFilm(src: string, stage: RefObject<HTMLElement | null>) {
     film.addEventListener("canplaythrough", sync, { signal });
     film.addEventListener("suspend", sync, { signal });
     film.addEventListener("play", () => show(true), { signal });
-    // The end is also a pause. The next listener decides what it means.
+    // The end also fires a pause. The next listener handles it.
     film.addEventListener("pause", () => film.ended || show(false), { signal });
     film.addEventListener(
       "ended",
       () => {
-        // With reduced motion it plays once.
+        // Reduced motion plays it once.
         if (calm.matches) forgetPlay();
         const again = mayPlay();
         if (again) dissolve();
@@ -172,7 +160,7 @@ export function useFilm(src: string, stage: RefObject<HTMLElement | null>) {
     calm.addEventListener(
       "change",
       () => {
-        // The preference is newer than the press, so it wins. A press after it plays the film.
+        // The newer preference wins over an earlier press.
         if (calm.matches) forgetPlay();
         sync();
       },

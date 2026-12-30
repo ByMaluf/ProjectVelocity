@@ -7,7 +7,6 @@ const SPRING = { stiffness: 220, damping: 18, mass: 0.4 };
 /** Share of the pointer's distance from the center that the control follows. */
 const PULL = 0.16;
 
-/** Leans a main call to action toward a mouse. Touch, keyboard and reduced motion are unaffected. */
 export function Magnetic({ children }: { children: ReactNode }) {
   const x = useSpring(0, SPRING);
   const y = useSpring(0, SPRING);

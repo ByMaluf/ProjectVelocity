@@ -5,7 +5,6 @@ import { cn } from "@/lib/cn";
 import type { BikeSummary } from "@/lib/summary";
 import styles from "./bike-card.module.css";
 
-/** Proportion of the card photo. */
 const FRAME = 4 / 3;
 
 interface BikePhotoProps {
@@ -14,7 +13,6 @@ interface BikePhotoProps {
   eager: boolean;
 }
 
-/** Front three-quarter view, with the side profile behind the slash on hover and focus. */
 function BikePhoto({ bike, sizes, eager }: BikePhotoProps) {
   const { side } = bike.images;
   return (

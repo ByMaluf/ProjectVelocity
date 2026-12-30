@@ -9,7 +9,6 @@ import { IconButton } from "@/components/ui/icon-button";
 import { cn } from "@/lib/cn";
 import type { BikeSummary } from "@/lib/summary";
 
-/** Phone and tablet selector: swipe, arrows or indicators. */
 export function LineupCarousel({ bikes }: { bikes: BikeSummary[] }) {
   const [viewport, embla] = useEmblaCarousel({ align: "start", containScroll: "trimSnaps" });
   const [active, setActive] = useState(0);

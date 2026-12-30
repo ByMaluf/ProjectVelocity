@@ -16,10 +16,10 @@ const LINE_OFFSET = 3;
 /** GSAP rounds pixel values to integers, so the normalized path needs a fine scale. */
 const PATH_LENGTH = 1000;
 
-/** Share of the whole scroll taken by one cut. The rest of each chapter holds still to be read. */
+/** Share of the whole scroll taken by one cut. */
 const CUT = 0.13;
 
-/** Slow camera move of each chapter: scale at its start and end. Always above 1.1, see DRIFT. */
+/** Camera scale at the start and end of each chapter. Below 1.1, DRIFT would show the borders. */
 const CAMERA: [number, number][] = [
   [1.12, 1.18],
   [1.2, 1.12],
@@ -27,19 +27,12 @@ const CAMERA: [number, number][] = [
   [1.2, 1.12],
 ];
 
-/** How far a photo slides against the cut, in % of its width. The camera scale hides the borders. */
+/** How far a photo slides against the cut, in % of its width. */
 const DRIFT = { incoming: 9, outgoing: -4 };
 
 /**
- * Four chapters, one DOM. By default they stack as a normal article. On wide screens CSS
- * reserves a tall track from the first paint and holds the panel with `position: sticky`, so
- * nothing shifts when the script arrives and fast scrolling never makes the panel jump, which
- * a scripted pin does. If GSAP fails to load, the stacked layout returns.
- *
- * The scroll drives the cuts directly: a slanted edge, parallel to the frame, brings in the
- * next photo and becomes the frame's own edge. Stopping halfway leaves a clean split of two
- * photos, never a double exposure. Only the text plays on its own time, since half a sentence
- * is not worth looking at.
+ * Stacks as a normal article by default. On wide screens the panel is held with `position: sticky`
+ * instead of a scripted pin, which jumps on fast scrolling. If GSAP fails to load, the stack returns.
  */
 export function EngineeringStory({ chapters }: { chapters: Feature[] }) {
   const track = useRef<HTMLDivElement>(null);
@@ -63,7 +56,6 @@ export function EngineeringStory({ chapters }: { chapters: Feature[] }) {
         const [photos, cameras, shades, edges, fills] = [all("photo"), all("camera"), all("shade"), all("edge"), all("fill")];
         const count = photos.length;
 
-        /** The path follows the header edge, then turns down the slanted photo edge. */
         const drawPath = () => {
           const photo = photos[0];
           if (!photo || !line.current) return;
@@ -74,7 +66,7 @@ export function EngineeringStory({ chapters }: { chapters: Feature[] }) {
         };
         drawPath();
 
-        // Approach: the line is drawn and the first photo opens while the panel comes into place.
+        // While the panel comes into place.
         gsap
           .timeline({
             defaults: { ease: "none", duration: 1 },
@@ -83,7 +75,6 @@ export function EngineeringStory({ chapters }: { chapters: Feature[] }) {
           .fromTo(line.current, { strokeDashoffset: PATH_LENGTH }, { strokeDashoffset: 0 }, 0)
           .fromTo(photos[0]!, { "--cut": "38%" }, { "--cut": "0%", ease: "sine.out" }, 0);
 
-        // Story: progress 0 to 1 over the whole track, one quarter per chapter.
         const story = gsap.timeline({
           defaults: { ease: "none" },
           scrollTrigger: {

@@ -10,16 +10,12 @@ interface Variant {
   duration: number;
 }
 
-/** The slash of the logo, used as the edge of every image reveal. */
 const CLOSED = "polygon(0% 0%, 0% 0%, -20% 100%, 0% 100%)";
 const OPEN = "polygon(0% 0%, 120% 0%, 100% 100%, 0% 100%)";
 
 const VARIANTS = {
-  /** Reading content: a short lift. */
   rise: { from: { opacity: "0", transform: "translateY(1.25rem)" }, to: { opacity: 1, transform: "translateY(0rem)" }, duration: 0.65 },
-  /** Lists of names: they arrive along the direction of travel. */
   shift: { from: { opacity: "0", transform: "translateX(-3.5rem)" }, to: { opacity: 1, transform: "translateX(0rem)" }, duration: 0.85 },
-  /** Photographs: uncovered by a slanted edge. */
   wipe: { from: { clipPath: CLOSED }, to: { clipPath: OPEN }, duration: 1.05 },
 } satisfies Record<string, Variant>;
 

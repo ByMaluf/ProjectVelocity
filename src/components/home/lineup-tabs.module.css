@@ -1,4 +1,3 @@
-/* The new photo is uncovered from the side where the model's line meets the frame. */
 .layer {
   position: absolute;
   inset: 0;
@@ -9,7 +8,6 @@
   animation: uncover 760ms var(--ease-velocity) backwards;
 }
 
-/* The picture drifts against the edge, as if the camera moved to the next bike. */
 .layer[data-from] img {
   animation: travel 900ms var(--ease-velocity) backwards;
 }

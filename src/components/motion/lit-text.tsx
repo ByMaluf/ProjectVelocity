@@ -6,10 +6,6 @@ import { cn } from "@/lib/cn";
 import { useMediaQuery } from "@/lib/use-media-query";
 import styles from "./lit-text.module.css";
 
-/**
- * A slanted light crosses the words with the scroll, as it does the bike in the hero.
- * Plain solid text on the server and with reduced motion.
- */
 export function LitText({ children }: { children: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const enabled = useMediaQuery("(prefers-reduced-motion: no-preference)");

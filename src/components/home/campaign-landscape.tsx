@@ -14,17 +14,12 @@ import { useFilm } from "./use-film";
 
 const LINES = ["Beyond", "the road."];
 
-/** Scroll range in which the frame opens, from the first sight of the section to just before it fills the screen. */
+/** Scroll range in which the frame opens. */
 const OPENING = [0.06, 0.42];
 
-/** The same crop for the poster, the film and its last frame: the bike stays whole in 4:3, the helmet in wide windows. */
+/** The poster, the film and its last frame must share one crop. It keeps the bike whole in 4:3 and the helmet in wide windows. */
 const MEDIA = "absolute inset-0 size-full object-cover object-[56%_12%]";
 
-/**
- * Full-bleed film. It enters in the slanted frame the engineering story ended with, and the
- * frame opens to the edges while the light goes from studio to daylight. The scroll only drives
- * that opening and the title: the film runs at its own pace, and its camera is the only one moving.
- */
 export function CampaignLandscape({ film, titleId }: { film: AssetFilm; titleId: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const stage = useRef<HTMLDivElement>(null);
@@ -34,13 +29,13 @@ export function CampaignLandscape({ film, titleId }: { film: AssetFilm; titleId:
 
   const top = useTransform(scrollYProgress, OPENING, [47, 0]);
   const bottom = useTransform(scrollYProgress, OPENING, [33, -14]);
-  // Once open there is no clip at all: cutting a film on every frame has a cost.
-  // Always bound to the element: Motion does not clear a clip it lets go of, and the film would stay cut on a rotated tablet.
+  // Always bound: Motion does not clear a clip it lets go of, and the film would stay cut on a rotated tablet.
+  // "none" once open, because cutting a film on every frame has a cost.
   const clipPath = useTransform(() => (rich && top.get() > 0 ? `polygon(${top.get()}% 0%, 100% 0%, 100% 100%, ${bottom.get()}% 100%)` : "none"));
   const edgeX = useTransform(bottom, (value) => `${value}%`);
   const night = useTransform(scrollYProgress, [0.06, 0.4], [0.82, 0]);
   const titleY = useTransform(scrollYProgress, [0.2, 0.8], ["18%", "-18%"]);
-  // The lines meet from opposite sides. The longer one comes from the margin, so it never leans on the rider.
+  // The longer line comes from the margin, so it never leans on the rider.
   const firstX = useTransform(scrollYProgress, [0.12, 0.42], ["20%", "0%"]);
   const margin = useTransform(scrollYProgress, [0.12, 0.42], [-0.8, 0]);
   const secondX = useTransform(margin, (value) => `calc(var(--gutter) * ${value})`);
@@ -81,7 +76,6 @@ export function CampaignLandscape({ film, titleId }: { film: AssetFilm; titleId:
           </m.div>
         )}
         <div className={styles.ground} />
-        {/* Beside the bike in every shot. Where the film is taller than the window, it stays in sight. */}
         {!failed && (
           <div data-js-only className="pointer-events-none absolute inset-y-0 right-(--gutter) z-10 flex flex-col pt-4 lg:justify-end lg:pt-0 lg:pb-[5vw]">
             <IconButton

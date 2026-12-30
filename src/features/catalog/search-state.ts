@@ -40,7 +40,6 @@ export class SearchState {
     this.notify();
   }
 
-  /** Writes a pending change at once, e.g. before the visitor leaves the field. */
   readonly flush = () => {
     clearTimeout(this.timer);
     if (!this.dirty) return;
@@ -49,7 +48,6 @@ export class SearchState {
     this.write(this.live);
   };
 
-  /** Drops a pending write, e.g. when Back is pressed before it happens. */
   readonly cancel = () => {
     clearTimeout(this.timer);
     this.dirty = false;

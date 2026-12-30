@@ -69,7 +69,6 @@
 /* Keep in sync with PINNED in engineering-story.tsx. */
 @media (min-width: 64rem) and (min-height: 34rem) and (min-aspect-ratio: 11/10) and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
   .track:not([data-stacked]) {
-    /* One screen for the panel, the rest is travel. */
     height: 380svh;
 
     .panel {
@@ -87,10 +86,7 @@
       display: block;
     }
 
-    /*
-     * The left edge leans like the head tube, where the bike's own Vector Line turns down.
-     * --cut moves that same edge from the right border (100%) to its resting place (0%).
-     */
+    /* --cut moves the slanted edge from the right border (100%) to its resting place (0%). */
     .photo,
     .edges {
       position: absolute;
@@ -187,7 +183,6 @@
       pointer-events: auto;
     }
 
-    /* The title turns like a page of a counter: up when moving on, down when going back. */
     .title {
       overflow: clip;
       padding-block: 0.12em;
@@ -235,7 +230,6 @@
       transform: translateY(1.25rem);
     }
 
-    /* Navigation and progress in one: each chapter owns a stretch of the rail. */
     .nav {
       position: absolute;
       bottom: 2rem;

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: canonical("/technology"),
 };
 
-/** Column spans by number of photos, so each system gets its own rhythm. */
+/** Column spans by number of photos. */
 const SPANS: Record<number, string[]> = {
   1: ["lg:col-span-12"],
   2: ["lg:col-span-7", "lg:col-span-5"],

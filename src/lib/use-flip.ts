@@ -5,9 +5,8 @@ import { useLayoutEffect, useRef, type RefObject } from "react";
 const EASING = "cubic-bezier(0.22, 1, 0.36, 1)";
 
 /**
- * Animates the children of a list to their new places when `order` changes, and brings in the
- * ones that were not there. It only runs transforms and opacity, through the Web Animations
- * API, and starts from wherever a running animation left each item. Children need `data-flip`.
+ * Moves list items to their new places when `order` changes, starting from wherever a running
+ * animation left them. Children need `data-flip`.
  */
 export function useFlip(list: RefObject<HTMLElement | null>, order: string) {
   const places = useRef<Map<string, { left: number; top: number }> | null>(null);

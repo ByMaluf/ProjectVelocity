@@ -15,21 +15,19 @@ const HELD = "(min-width: 64rem) and (min-aspect-ratio: 11/10) and (min-height: 
 
 const POINTER = { stiffness: 60, damping: 20, mass: 0.6 };
 const TITLE = ["Built", "for", "Motion."];
-/** How far each line has traveled when the next section covers the hero, in % of its width. */
+/** How far each line travels while the hero is covered, in % of its width. */
 const LINE_TRAVEL = [-7, -20, -12];
 
 interface HeroSceneProps {
   stage: AssetImage;
   bike: AssetImage;
-  /** Small copy of the bike cutout, used as a mask for the light. */
   mask: string;
   specs: string[];
 }
 
 /**
- * Three owners, one property each: CSS plays the entrance from the first paint, and Motion adds
- * scroll and pointer depth on separate wrappers, so they never write to the same element.
- * On wide screens the frame is held while the next section rises over it.
+ * CSS plays the entrance and Motion adds scroll and pointer depth on separate wrappers, so they
+ * never write to the same element.
  */
 export function HeroScene({ stage, bike, mask, specs }: HeroSceneProps) {
   const held = useMediaQuery(HELD);
@@ -44,7 +42,6 @@ export function HeroScene({ stage, bike, mask, specs }: HeroSceneProps) {
   const pointerY = useSpring(0, POINTER);
   const presence = useSpring(0, POINTER);
 
-  // The farther a layer is, the less it moves. The stage goes against the bike.
   const stageX = useTransform(pointerX, (x) => `${x * -0.5}%`);
   const stageY = useTransform(exit, [0, 1], ["0%", "-3%"]);
   const lightX = useTransform(pointerX, (x) => `${x * 9}%`);

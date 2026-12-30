@@ -27,11 +27,7 @@ interface Layer {
   direction: 1 | -1;
 }
 
-/**
- * Desktop selector. The model names are the tabs; a line runs from the active one to its photo.
- * Each choice adds a photo that is uncovered over the others, so changing your mind halfway
- * never cuts an animation: the next photo simply lands on top.
- */
+/** Each choice stacks a new photo on top, so changing your mind halfway never cuts an animation. */
 export function LineupTabs({ bikes }: { bikes: BikeSummary[] }) {
   const [layers, setLayers] = useState<Layer[]>([{ id: 0, index: 0, direction: 1 }]);
   const { id: latest, index: active, direction } = layers.at(-1)!;
@@ -45,7 +41,7 @@ export function LineupTabs({ bikes }: { bikes: BikeSummary[] }) {
     if (index === active) return;
     setLayers([...layers, { id: latest + 1, index, direction: index > active ? 1 : -1 }]);
   };
-  /** Once a photo is fully uncovered, everything below it can go. */
+  /** Drops the photos covered by this one. */
   const settle = (id: number) => setLayers((current) => current.filter((layer) => layer.id >= id));
 
   const onKeyDown = (event: KeyboardEvent) => {

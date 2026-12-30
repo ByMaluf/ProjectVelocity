@@ -123,7 +123,6 @@ test("turning reduced motion on stops the film, and turning it off starts it aga
   await setReducedMotion(page, false);
   await expectMoving(page);
 
-  // The same for a film that was started by hand before the preference changed.
   await control(page, "Pause").click();
   await control(page, "Play").click();
   await expectMoving(page);
@@ -196,7 +195,6 @@ test("with reduced motion the film is a photo until play is pressed, and plays o
   await expect.poll(() => time(page)).toBe(0);
   expect(await paused(page)).toBe(true);
 
-  // Leaving the section ends what was asked for.
   await control(page, "Play").click();
   await expectMoving(page);
   await scrollToFilm(page, 2);
@@ -336,7 +334,6 @@ for (const [width, height] of [
     test.skip(test.info().project.name === "mobile", "sizes are set explicitly");
     await page.setViewportSize({ width, height });
     await page.goto("/");
-    // From the opening of the frame to the film leaving: the title moves with the scroll.
     for (const away of [0.5, 0.25, 0, -0.25]) {
       await scrollToFilm(page, away);
       await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
@@ -365,7 +362,6 @@ for (const [width, height] of [
     await scrollToFilm(page);
     const button = page.getByRole("button", { name: / film$/ });
     await expect(button).toBeInViewport({ ratio: 1 });
-    // A click that nothing covers.
     await button.click({ trial: true });
   });
 }

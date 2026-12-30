@@ -26,7 +26,6 @@ const ROUTES = [
 
 const overflow = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 
-/** Brings every lazy image and reveal into its final state. */
 async function scrollThrough(page: Page) {
   await page.evaluate(async () => {
     for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight * 0.8) {
@@ -67,7 +66,6 @@ test("every internal link resolves", async ({ page, request }) => {
   const links = new Set<string>();
   const ids = new Map<string, string[]>();
   for (const route of ROUTES) {
-    // One visit per page answers both questions, and neither needs the photos.
     await page.goto(route, { waitUntil: "domcontentloaded" });
     const found = await page.evaluate(() => ({
       links: [...document.querySelectorAll<HTMLAnchorElement>("a[href]")].map(({ href }) => href),

@@ -92,7 +92,6 @@ const takeMotion = (page: Page) =>
     return seen;
   });
 
-/** Passes through the whole page, so entrances tied to the scroll have their chance to play. */
 const scrollThrough = (page: Page) =>
   page.evaluate(async () => {
     for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight * 0.6) {
@@ -101,7 +100,7 @@ const scrollThrough = (page: Page) =>
     }
   });
 
-/** Starts each kind of motion a visitor can cause. Reports, with its final state on screen, what should have moved. */
+/** Starts each kind of motion a visitor can cause and reports what should have moved. */
 async function explore(page: Page, report: (step: string, moves: RegExp) => Promise<void>) {
   await page.goto("/");
   if (isMobile()) {
@@ -250,7 +249,6 @@ test.describe("home", () => {
     // The sequence arrives in its own chunk, after the page is readable.
     await expect(page.locator("[data-photo]").last()).toHaveAttribute("style", /--cut/);
 
-    /** Everything the sequence draws, once it has caught up with the scroll. */
     const frameAt = async (progress: number, steps = 1) => {
       await page.evaluate(
         async ([to, count]) => {
@@ -318,7 +316,6 @@ test.describe("home", () => {
     const panel = page.getByRole("tabpanel");
     await expect(tabs.nth(1)).toHaveAttribute("aria-selected", "true");
     await expect(panel.getByRole("link")).toHaveText("Explore Rift");
-    // The photos under the last one are gone, not hidden and piling up.
     const shown = panel.locator("img:not([alt=''])");
     await expect(shown).toHaveCount(1);
     await expect(shown).toHaveAttribute("alt", /Rift/);
@@ -332,7 +329,6 @@ test.describe("home", () => {
       await page.setViewportSize({ width: 1180, height: 820 });
       await page.goto("/");
       const film = page.locator("video");
-      /** What is left of an element after every opacity and clip above it. */
       const seen = (target: Locator) =>
         target.evaluate((element) => {
           let opacity = 1;
@@ -345,7 +341,6 @@ test.describe("home", () => {
           return { opacity, clips };
         });
 
-      // The hero is leaving and the film has not opened yet: both are at their most hidden.
       const button = page.getByRole("main").getByRole("link", { name: "Explore bikes" });
       const specs = page.getByRole("list", { name: "Aero Vector highlights" });
       await expect.poll(async () => (await seen(film)).clips.length).toBeGreaterThan(0);
@@ -357,7 +352,6 @@ test.describe("home", () => {
       await expect.poll(async () => (await seen(button)).opacity).toBe(1);
       await expect.poll(async () => (await seen(specs)).opacity).toBe(1);
 
-      // And back: the sequence of the wide layout still works.
       await page.setViewportSize({ width: 1180, height: 820 });
       await page.emulateMedia({ reducedMotion: "no-preference" });
       await expect.poll(async () => (await seen(film)).clips.length).toBeGreaterThan(0);
