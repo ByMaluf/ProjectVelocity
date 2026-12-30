@@ -6,7 +6,6 @@ import { EASE } from "./motion-provider";
 
 const HIDDEN = "translateY(112%)";
 
-/** Headline whose words rise out of the baseline. Same rule as Reveal: only when below the fold. */
 export function RiseText({ children }: { children: string }) {
   const ref = useRef<HTMLSpanElement>(null);
 

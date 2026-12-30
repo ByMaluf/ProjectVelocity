@@ -11,7 +11,6 @@ import { cn } from "@/lib/cn";
 
 const ARROWS: Record<string, number> = { ArrowLeft: -1, ArrowRight: 1 };
 
-/** The eight official views as a film strip. Slides keep their own proportions on wide screens. */
 export function ProductGallery({ images, name }: { images: AssetImage[]; name: string }) {
   const [viewport, embla] = useEmblaCarousel({ align: "center", containScroll: "keepSnaps" });
   const [index, setIndex] = useState(0);
@@ -89,7 +88,6 @@ export function ProductGallery({ images, name }: { images: AssetImage[]; name: s
 
       {/* Out of reach until the strip can move, so an early tap is not lost. */}
       <div data-js-only inert={!embla} className="shell mt-5 inert:opacity-30">
-        {/* Position in the film strip. */}
         <div aria-hidden className="h-0.5 overflow-hidden bg-line">
           <div className="h-full origin-left bg-lime transition-transform duration-500 ease-velocity" style={{ transform: `scaleX(${(index + 1) / count})` }} />
         </div>

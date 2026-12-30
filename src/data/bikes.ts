@@ -6,7 +6,6 @@ export type Material = "carbon" | "aluminum";
 
 export interface Feature {
   id: string;
-  /** Short label used in navigation and captions. */
   label: string;
   title: string;
   body: string;
@@ -22,11 +21,8 @@ export interface SpecGroup {
 
 export interface Bike {
   slug: BikeSlug;
-  /** Product line, e.g. "Aero". */
   line: string;
-  /** Model name, e.g. "Vector". */
   model: string;
-  /** Full official name. */
   name: string;
   category: CategorySlug;
   categoryLabel: string;
@@ -35,7 +31,6 @@ export interface Bike {
   material: Material;
   materialLabel: string;
   finish: { name: string; swatch: string };
-  /** The one detail that identifies this bike at a glance. */
   signature: { value: string; label: string };
   highlights: string[];
   features: Feature[];

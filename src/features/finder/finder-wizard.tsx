@@ -37,7 +37,6 @@ const STEPS: { key: Key; question: string }[] = [
   { key: "priority", question: "What matters first?" },
 ];
 
-/** Steps move along the direction of travel: forward to the left, back to the right. */
 const STEP_MOTION: Variants = {
   enter: (direction: number) => ({ opacity: 0, x: direction * 48 }),
   center: { opacity: 1, x: 0, transition: { duration: 0.45 } },

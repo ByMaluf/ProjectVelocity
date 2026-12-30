@@ -17,7 +17,6 @@ export interface Story {
   cover: AssetImage;
   /** Keeps the subject in frame when the cover is cropped, both to a wide banner and to a phone. */
   coverPosition: string;
-  /** Image used in listings, where the crop differs from the article cover. */
   teaser: AssetImage;
   sections: StorySection[];
   bike: BikeSlug;

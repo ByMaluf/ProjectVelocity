@@ -8,9 +8,8 @@ const BASE = "relative inline-flex size-11 shrink-0 items-center justify-center 
  * one that comes later in the style sheet wins, whatever the order in the markup.
  */
 const VARIANTS = {
-  /** On the dark surfaces of the interface. */
   plain: "hoverable:hover:bg-white/10",
-  /** On photos and films: readable over snow or sky, and a black gap keeps the focus ring apart from them. */
+  /** Readable over snow or sky. The black gap keeps the focus ring apart from the image. */
   media:
     "border border-line-strong bg-black/65 hoverable:hover:border-white hoverable:hover:bg-black/90 focus-visible:shadow-[0_0_0_0.25rem_var(--color-black)]",
 };
@@ -23,7 +22,6 @@ interface IconButtonProps extends ComponentProps<"button"> {
   variant?: keyof typeof VARIANTS;
 }
 
-/** Icon-only control. `aria-label` is required so it always has a name. */
 export function IconButton({ variant = "plain", className, type = "button", ...props }: IconButtonProps) {
   return <button type={type} className={cn(BASE, VARIANTS[variant], className)} {...props} />;
 }

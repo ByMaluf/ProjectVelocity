@@ -3,7 +3,6 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
-/** Transparent over the first screen, opaque graphite once content starts moving under it. */
 export function HeaderFrame({ children }: { children: ReactNode }) {
   const [solid, setSolid] = useState(false);
 

@@ -1,9 +1,6 @@
 /*
- * Page transitions, driven by React's <ViewTransition> on top of the View Transitions API.
- * Browsers without it, reduced motion and history navigation simply change page.
- *
- * Kinds: the default "cut" between unrelated pages, "morph" when a photo continues on the next
- * page, "filter" between views of the catalog.
+ * Page transitions, driven by React's <ViewTransition>. Kinds: "cut" (default), "morph" when a
+ * photo continues on the next page, "filter" between views of the catalog.
  */
 
 :root {
@@ -19,7 +16,6 @@
   background: var(--color-black);
 }
 
-/* The header is the fixed point of every navigation. */
 ::view-transition-group(site-header) {
   z-index: 100;
   animation: none;
@@ -42,7 +38,7 @@
   animation: page-in var(--cut-time) var(--cut-ease) both;
 }
 
-/* The same edge, a hair ahead of the page and in lime. */
+/* The lime line of that edge. */
 ::view-transition-image-pair(.page-in) {
   background: var(--color-lime);
   animation: page-edge var(--cut-time) var(--cut-ease) both;

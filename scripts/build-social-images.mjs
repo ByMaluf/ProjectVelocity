@@ -24,7 +24,6 @@ await Promise.all(
   }),
 );
 
-// Site preview: the same stage, cutout and logo as the home hero.
 const stage = sharp(path("assets/campaigns/home/web/home-aero-stage.webp")).resize(WIDTH, HEIGHT, { fit: "cover" });
 const bike = await sharp(path("assets/campaigns/home/web/home-aero-cutout.webp")).trim().resize({ height: 590 }).toBuffer({ resolveWithObject: true });
 const logo = await sharp(path("assets/brand/velocity-logo.svg"), { density: 300 }).resize({ width: 330 }).toBuffer({ resolveWithObject: true });

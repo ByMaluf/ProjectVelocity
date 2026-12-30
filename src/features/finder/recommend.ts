@@ -61,7 +61,6 @@ export function prioritiesFor(energy: Energy | undefined): Priority[] {
   return energy === "assist" ? ["assist", "daily", "control", "speed"] : ["speed", "control", "daily"];
 }
 
-/** Deterministic: energy decides first, then terrain. Priority explains the match. */
 export function recommend({ terrain, energy, priority }: Answers): Recommendation {
   const slug = energy === "assist" ? "e-line-pulse" : BY_TERRAIN[terrain];
   const reasons =

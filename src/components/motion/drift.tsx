@@ -4,7 +4,7 @@ import { m, useScroll, useTransform } from "motion/react";
 import { useRef, type ReactNode } from "react";
 import { RICH_MOTION, useMediaQuery } from "@/lib/use-media-query";
 
-/** Moves a block a little slower than the page, to set it on another plane. Distance in rem. */
+/** `distance` is in rem. */
 export function Drift({ children, distance, className }: { children: ReactNode; distance: number; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const rich = useMediaQuery(RICH_MOTION);

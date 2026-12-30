@@ -100,7 +100,6 @@ export interface AssetImage {
   alt: string;
 }
 
-/** The eight official views of a bike, in manifest order. */
 export function getMasters(slug: BikeSlug): AssetImage[] {
   const sources: Record<string, StaticImageData> = MASTERS[slug];
   return manifest.models[slug].map(({ id, alt }) => {
@@ -133,7 +132,6 @@ export function getCampaign(id: CampaignId): AssetImage {
 
 export interface AssetFilm {
   id: string;
-  /** Public address of the file. */
   src: string;
   /** First frame of the film, so one can take the place of the other. */
   poster: StaticImageData;

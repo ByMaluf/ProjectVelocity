@@ -5,13 +5,9 @@ import { useRef } from "react";
 import { cn } from "@/lib/cn";
 import { RICH_MOTION, useMediaQuery } from "@/lib/use-media-query";
 
-/** Steepest tilt of the edge, in degrees. */
 const TILT = 4.6;
 
-/**
- * Leading edge of a section: a blade that tilts as it rises over the previous one and is level
- * by the time it reaches the top. The parent needs `relative isolate` and the same background.
- */
+/** The parent needs `relative isolate` and the same background. */
 export function SectionEdge({ pivot, tone }: { pivot: "left" | "right"; tone: "black" | "graphite" }) {
   const ref = useRef<HTMLDivElement>(null);
   const rich = useMediaQuery(RICH_MOTION);

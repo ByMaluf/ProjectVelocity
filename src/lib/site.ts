@@ -9,7 +9,6 @@ export const SITE_DESCRIPTION =
   "Four distinct bicycles for road, trail, city and electric riding. Velocity is a fictional portfolio project.";
 export const DEMO_NOTICE = "Velocity is a fictional portfolio project. No real orders or payments.";
 
-/** Who made the project. Shown in the footer, on the About page and in the metadata. */
 export const AUTHOR = { name: "Brenno Maluf", url: "https://portfolio-by-maluf.vercel.app/" } as const;
 
 export function canonical(path: string): { canonical: string } | undefined {

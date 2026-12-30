@@ -7,7 +7,6 @@ import { ArrowLink } from "@/components/ui/arrow-link";
 import { STORIES } from "@/data/stories";
 import { cn } from "@/lib/cn";
 
-/** Two articles at different scales and offsets, rather than a card grid. */
 const LAYOUT = [
   { item: "md:col-span-5 lg:col-span-7", ratio: "aspect-[4/3]", sizes: "(min-width: 64rem) 54vw, (min-width: 48rem) 60vw, 100vw", drift: 0 },
   { item: "md:col-span-3 md:mt-40 lg:col-span-4 lg:col-start-9", ratio: "aspect-[4/3] md:aspect-[5/6]", sizes: "(min-width: 48rem) 50vw, 100vw", drift: 3 },

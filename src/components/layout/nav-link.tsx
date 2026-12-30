@@ -20,7 +20,6 @@ export function NavLink({ href, children }: { href: Route; children: ReactNode }
   );
 }
 
-/** Underline that is drawn on hover and stays, in lime, on the current section. */
 export function NavMark({ active }: { active: boolean }) {
   return (
     <span

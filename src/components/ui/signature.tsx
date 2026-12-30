@@ -3,7 +3,6 @@ import logo from "@assets/author/bymaluf-logo.svg";
 import { cn } from "@/lib/cn";
 import { AUTHOR } from "@/lib/site";
 
-/** Credit for the person behind the project. The logo is the author's own file, untouched. */
 export function Signature({ className }: { className?: string }) {
   return (
     <a

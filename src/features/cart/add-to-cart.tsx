@@ -30,7 +30,6 @@ export function AddToCart({ slug, model }: { slug: BikeSlug; model: string }) {
           setConfirming(true);
         }}
       >
-        {/* The label turns to a confirmation and back; the button keeps its name and size. */}
         <span className="grid overflow-clip">
           <span className={cn(label, confirming && "-translate-y-[130%]")}>Add to demo cart</span>
           <span aria-hidden className={cn(label, "flex items-center justify-center gap-2", !confirming && "translate-y-[130%]")}>

@@ -1,8 +1,6 @@
 @import "tailwindcss";
 @import "./transitions.css";
 
-/* ------------------------------------------------------------------ tokens */
-
 @theme {
   /* Brand palette only: Tailwind's default colors are removed on purpose. */
   --color-*: initial;
@@ -51,7 +49,6 @@
     }
   }
 
-  /* Headline rising out of its baseline. The parent clips it. */
   @keyframes title {
     from {
       transform: translateY(112%);
@@ -65,7 +62,6 @@
     }
   }
 
-  /* Photo uncovered by the slash of the logo. */
   @keyframes cut {
     from {
       clip-path: polygon(0% 0%, 0% 0%, -20% 100%, 0% 100%);
@@ -93,8 +89,6 @@
   --section: clamp(5rem, 11vw, 10rem);
   color-scheme: dark;
 }
-
-/* -------------------------------------------------------------------- base */
 
 @layer base {
   html {
@@ -148,8 +142,6 @@
   }
 }
 
-/* --------------------------------------------------------------- utilities */
-
 @utility display {
   font-family: var(--font-display);
   font-weight: 700;
@@ -157,13 +149,11 @@
   letter-spacing: -0.01em;
 }
 
-/* 90rem editorial container. */
 @utility shell {
   width: min(100% - var(--gutter) * 2, 90rem);
   margin-inline: auto;
 }
 
-/* 4 / 8 / 12 column grid from the design system. */
 @utility page-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -182,7 +172,6 @@
   padding-block: var(--section);
 }
 
-/* Text link with an underline that redraws on hover. */
 @utility link-line {
   background-image: linear-gradient(currentColor, currentColor);
   background-repeat: no-repeat;
@@ -198,8 +187,6 @@
     }
   }
 }
-
-/* ----------------------------------------------------------------- dialogs */
 
 @layer components {
   .sheet {
@@ -258,8 +245,6 @@
     display: none !important;
   }
 }
-
-/* ---------------------------------------------------------- reduced motion */
 
 @media (prefers-reduced-motion: reduce) {
   *,

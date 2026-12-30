@@ -21,7 +21,6 @@ test("engineering story pins and moves through four chapters with the scroll", a
     await expect(nav).toBeInViewport();
   }
 
-  // The chapter buttons are a shortcut to the same scroll positions.
   await buttons.nth(3).click();
   await expect(buttons.nth(3)).toHaveAttribute("aria-current", "step");
   await expect(page.getByRole("heading", { name: "Every shift counts." })).toBeInViewport();
@@ -78,7 +77,6 @@ test("names of the other models are easy to read and still step back from the ch
   test.skip(isMobile(), "desktop only");
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/");
-  /** WCAG contrast between the color on screen and the background of the section. */
   const contrast = (model: string) =>
     page.getByRole("tab", { name: model }).evaluate((tab) => {
       const luminance = (color: string) => {

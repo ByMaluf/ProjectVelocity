@@ -1,4 +1,3 @@
-/* Mobile first: copy, then the complete bike on its own stage. */
 .hero {
   position: relative;
   isolation: isolate;
@@ -28,12 +27,7 @@
   margin-top: -0.06em;
 }
 
-/*
- * Entrance, one sequence: the studio light opens from the right (veil), the bike rolls in,
- * the title rises line by line, then the copy, the actions and the figures. A reflection
- * crosses the frame at the end. The delays are short on purpose: the sequence may not make the
- * first screen complete later than a plain page would be.
- */
+/* Short on purpose: the entrance may not make the first screen complete later than a plain page would. */
 .line > span {
   display: inline-block;
   animation: rise 800ms var(--ease-velocity) backwards;
@@ -85,7 +79,6 @@
   object-position: 82% 100%;
 }
 
-/* A soft pool of light on the backdrop that leans toward the pointer. */
 .light {
   position: absolute;
   inset: -12%;
@@ -100,7 +93,6 @@
     linear-gradient(to top, var(--color-black), transparent 22%);
 }
 
-/* Darkness with a slanted edge. The right side is lit from the first frame and the light opens to the left. */
 .veil {
   position: absolute;
   inset: 0 auto 0 0;
@@ -136,7 +128,7 @@
   animation: entry 1100ms var(--ease-velocity) backwards;
 }
 
-/* Contact shadows, placed on the two tire patches of the cutout. */
+/* Placed on the two tire patches of the cutout. */
 .shadow,
 .contactRear,
 .contactFront {
@@ -211,7 +203,6 @@
   color: var(--color-steel);
 }
 
-/* Wide: one full-bleed frame, type on the left and the bike lit from the right. */
 @media (min-width: 64rem) and (min-aspect-ratio: 11/10) {
   .hero {
     display: grid;
@@ -292,7 +283,7 @@
   }
 }
 
-/* Keep in sync with HELD in hero-scene.tsx. The next section slides over a frame that stays put. */
+/* Keep in sync with HELD in hero-scene.tsx. */
 @media (min-width: 64rem) and (min-aspect-ratio: 11/10) and (min-height: 40rem) and (prefers-reduced-motion: no-preference) {
   .hero {
     position: sticky;
@@ -306,7 +297,6 @@
   }
 }
 
-/* Short windows: everything still fits above the fold. */
 @media (min-width: 64rem) and (min-aspect-ratio: 11/10) and (max-height: 45rem) {
   .title {
     font-size: clamp(4.5rem, min(12vw, 18.5svh), 18rem);

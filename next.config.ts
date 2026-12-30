@@ -1,11 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Every internal href is checked at compile time: no dead links.
   typedRoutes: true,
   reactStrictMode: true,
   poweredByHeader: false,
-  // CLAUDE.md is the agent guide for this repository.
   agentRules: false,
   experimental: { agentUpgrade: false },
   images: {
